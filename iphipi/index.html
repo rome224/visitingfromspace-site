@@ -399,6 +399,12 @@
   .eyebrow:before,.hero .when:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.2);flex-shrink:0}
   .dark .eyebrow,.band .eyebrow,.contact .eyebrow{background:rgba(255,255,255,.1);color:#cfe0ff}
   .dark .eyebrow:before,.band .eyebrow:before,.contact .eyebrow:before{background:#5b9bf5;box-shadow:0 0 0 4px rgba(91,155,245,.25)}
+  .pmodes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+  .pmodes div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 1px 2px rgba(10,30,80,.04),0 8px 24px rgba(10,30,80,.05)}
+  .pmodes h3{font-size:16px}.pmodes p{margin:0;font-size:14px}
+  @media (max-width:640px){.pmodes{grid-template-columns:1fr}}
+  .mm{grid-template-columns:repeat(5,1fr)}
+  @media (max-width:640px){.mm{grid-template-columns:repeat(3,1fr)}}
   </style>
 </head>
 <body>
@@ -414,7 +420,7 @@
   <header class="hero" id="top">
     <div class="when">World debut at CES 2027</div>
     <h1>IPHIPI debuts the AI assistant that lives in your <span class="b nw">earbuds and glasses.</span></h1>
-    <p class="lede">You don’t have to type or open an app. It listens in the background while you go about your day, picks up the things you say you’ll do, and then it does them for you. You can try it live at CES.</p>
+    <p class="lede">It listens in the background while you go about your day, picks up the things you say you’ll do, and then it does them for you. You can try it live at CES.</p>
     <p class="tagl">Heard, <span>then done.</span></p>
     <div class="ctas"><a class="btn" href="#contact">Book an interview</a><a class="link" href="#news">See what’s new</a></div>
     <div class="stage"><img src="images/hero-earbuds.jpg" alt="IPHIPI earbuds"></div>
@@ -431,28 +437,28 @@
     <div class="reveal">
       <p class="eyebrow">What’s new at CES 2027</p>
       <h2>What IPHIPI is launching<br><span class="b">at CES 2027.</span></h2>
-      <p class="lede">IPHIPI has been building quietly, in stealth. CES 2027 is its first public launch.</p>
+      <p class="lede">IPHIPI has been building quietly, in stealth. At CES 2027, it launches IPHIPI Agent for the first time. It’s an everyday AI assistant that lives outside your phone, in the earbuds and glasses you wear. It’s always available and built to meet privacy rules around the world.</p>
     </div>
     <div class="news two">
-      <div class="card reveal"><span class="tag">For device makers</span><h3>The IPHIPI AI assistant</h3><p style="margin:0;font-size:14.5px">Companies that make earbuds and glasses can build IPHIPI into their products and give it their own name. Their customers get an assistant that hears what they say they’ll do and gets it done. It works through IPHIPI’s Action Agent app, which runs on their iPhone or Android phone.</p></div>
-      <div class="card reveal"><span class="tag">For device makers</span><h3>AI Mic Pro</h3><p style="margin:0;font-size:14.5px">Removes background noise for earbuds and glasses, so callers hear you clearly, even in loud places or environments with strong wind. Companies can use it with IPHIPI’s assistant or their own.</p></div>
+      <div class="card reveal"><span class="tag">For device makers</span><h3>IPHIPI Agent</h3><p style="margin:0;font-size:14.5px">Companies that make earbuds and glasses can build IPHIPI into their products and give it their own name. Their customers get an assistant that hears what they say they’ll do and gets it done. It comes built in. It works through the brand’s own app on an iPhone or Android phone. Available from January 2027.</p></div>
+      <div class="card reveal"><span class="tag">For device makers</span><h3>AI Mic Pro</h3><p style="margin:0;font-size:14.5px">A 3-mic AI voice pickup system for earbuds, glasses and pendants. It cuts background noise, other people’s voices and wind, so callers hear you clearly. It uses IPHIPI’s patent-pending sensor fusion technology. Companies can use it with IPHIPI Agent, their own assistant or another company’s.</p></div>
     </div>
     <div class="micnums card reveal">
       <div class="lbl">AI Mic Pro, by the numbers</div>
-      <div><b>85 dB</b><span>of background noise removed</span></div>
-      <div><b>25 dB</b><span>of nearby voices removed</span></div>
-      <div><b>40 km/h</b><span>wind handled</span></div>
+      <div><b>85 dB</b><span>Up to 85 dB of background noise reduced</span></div>
+      <div><b>25 dB</b><span>About 25 dB of other voices reduced</span></div>
+      <div><b>40 km/h</b><span>Works in wind up to 40 km/h</span></div>
     </div>
 
     <div class="xc reveal">
       <h3>The IPHIPI Experience Center</h3>
       <div class="where">Booked appointments only<br>Venetian Tower, Hospitality · Venetian Palazzo Hospitality Suites · January 6 to 9</div>
-      <p style="margin:0">Each visit lasts 45 minutes. That’s 30 minutes in the Experience Center, then time to talk with the team. There will be five live demos:</p>
+      <p style="margin:0">Reporters wear IPHIPI-powered earbuds and glasses and watch the assistant hear what’s happening and act on it, before they ask. Each visit lasts 45 minutes. That’s 30 minutes in the Experience Center, then time to talk with the team. There will be five live demos:</p>
       <div class="demos">
-        <div class="demo"><span class="n">01</span><div><h4>A real meeting</h4>During a meeting, you say, “I’ll send you the notes.” When the meeting ends, the email is already written for you.</div></div>
-        <div class="demo"><span class="n">02</span><div><h4>A real coffee</h4>Watch IPHIPI staff order coffee by voice at the Starbucks inside The Venetian.</div></div>
+        <div class="demo"><span class="n">01</span><div><h4>A real meeting</h4>During a meeting, you say, “I’ll send you the specs by Friday.” It stays quiet while you talk. When the meeting ends, the email is already written for you.</div></div>
+        <div class="demo"><span class="n">02</span><div><h4>A real coffee</h4>IPHIPI staff order your coffee by voice at the Starbucks inside The Venetian. It tells you when it’s ready, and you never touch your phone.</div></div>
         <div class="demo"><span class="n">03</span><div><h4>Privacy, live</h4>Change privacy settings by voice, and turn listening off with one phrase.</div></div>
-        <div class="demo"><span class="n">04</span><div><h4>Live translation</h4>Join a conversation and hear each speaker in your own language.</div></div>
+        <div class="demo"><span class="n">04</span><div><h4>Live translation</h4>Join a conversation and hear each speaker in your own language, with live captions on screen.</div></div>
         <div class="demo"><span class="n">05</span><div><h4>A museum guide</h4>Walk the Sistine Chapel, the Louvre and the Colosseum in camera glasses.</div></div>
       </div>
       <div class="kit">
@@ -470,7 +476,7 @@
     <div class="reveal">
       <p class="eyebrow">The problem</p>
       <h2>Right now, your AI only works<br><span class="b">when your phone is in your hand.</span></h2>
-      <p class="lede">Today’s AI lives in apps, chats and browsers. It only helps when you stop, unlock your phone and type. But most of the moments that matter happen when your hands are full.</p>
+      <p class="lede">Today’s AI assistants wait for you to ask. You have to stop, unlock your phone and type. But most of the moments that matter happen when your hands are full.</p>
     </div>
     <div class="compare reveal">
       <div class="card">
@@ -496,20 +502,20 @@
     <div class="reveal">
       <p class="eyebrow">The solution</p>
       <h2>It hears what you say you’ll do,<br><span class="b">then does it.</span></h2>
-      <p class="lede">Just talk like you always do. IPHIPI takes care of the rest. It writes the email, puts it on your calendar, adds it to your list or reminds you later. You just say “yes.”</p>
+      <p class="lede">Just talk like you always do. IPHIPI takes care of the rest. It writes the email, puts it on your calendar, adds it to your list or reminds you later. You just say “yes.” It helps with work, home, family, travel and fitness.</p>
     </div>
     <video class="bigvid reveal" controls preload="metadata" playsinline poster="videos/iphipi-opening-poster.jpg" src="videos/iphipi-opening.mp4" style="margin-top:20px"></video>
     <div class="strip six card reveal" style="margin-top:18px">
       <div><span class="n">01</span><h3>Keeps your promises</h3><p>It turns what you say into reminders, emails and calendar events.</p></div>
       <div><span class="n">02</span><h3>Does tasks for you</h3><p>Ask it to answer a text or reorder your groceries. It writes the text the way you talk and orders the groceries you usually buy. It always checks with you before it spends money.</p></div>
       <div><span class="n">03</span><h3>Knows the right moment</h3><p>It speaks up when it’s useful and stays quiet in meetings or at dinner.</p></div>
-      <div><span class="n">04</span><h3>Gets to know you</h3><p>Your usual orders, your addresses and how you write. “Order my usual” just works.</p></div>
-      <div><span class="n">05</span><h3>Hears through noise</h3><p>Even on a loud train, it can hear you whisper.</p></div>
+      <div><span class="n">04</span><h3>Gets to know you</h3><p>Your usual orders, your addresses, how you write and your daily routines. It also knows where you are and what time it is. The more you use it, the better it gets.</p></div>
+      <div><span class="n">05</span><h3>Hears just you</h3><p>In just-you mode, other people’s voices and background noise are filtered out right on the device.</p></div>
       <div><span class="n">06</span><h3>Protects your privacy</h3><p>Your data stays on your phone. Your passwords and cards are locked away where the AI can’t see them. Recordings of your voice are never saved.</p></div>
     </div>
     <p class="sub reveal">How it works, <span class="b">in four steps.</span></p>
     <div class="steps" style="margin-top:20px">
-      <div class="step reveal"><span class="n">1</span><h3>Put them on</h3><p>Get earbuds or glasses with IPHIPI built in. Pair them with your phone and open the Action Agent app.</p></div>
+      <div class="step reveal"><span class="n">1</span><h3>Put them on</h3><p>Get earbuds or glasses with IPHIPI built in. Pair them with your phone and open the brand’s app.</p></div>
       <div class="step reveal"><span class="n">2</span><h3>Say hello</h3><p>Say its name to turn it on. Then choose your privacy setting and connect your calendar, email and shopping apps.</p></div>
       <div class="step reveal"><span class="n">3</span><h3>Live your day</h3><p>Just talk like normal. Say “I’ll send it Friday” or “We’re out of milk,” and it takes care of it. Say “yes” to confirm.</p></div>
       <div class="step reveal"><span class="n">4</span><h3>Get your recap</h3><p>Each evening, it sums up what got done and what still needs your OK.</p></div>
@@ -520,7 +526,14 @@
     <div class="reveal">
       <p class="eyebrow">Privacy</p>
       <h2>Your data stays <span class="b">on your phone.</span></h2>
+      <p class="lede">It asks permission like a polite guest. In a private conversation, it asks you to get the other person’s OK before it listens to them.</p>
     </div>
+    <div class="pmodes reveal">
+      <div><h3>Just you</h3><p>It hears only you. Other voices are filtered out.</p></div>
+      <div><h3>Conversation</h3><p>It includes others only with their permission.</p></div>
+      <div><h3>Off</h3><p>One phrase stops listening completely.</p></div>
+    </div>
+    <p class="reveal" style="margin:16px 0 0;font-size:14.5px">Listening indicators let you and the people nearby know when it’s on.</p>
     <video class="bigvid reveal" controls preload="metadata" playsinline poster="videos/iphipi-privacy-poster.jpg" src="videos/iphipi-privacy.mp4" style="margin-top:20px"></video>
   </section>
 
@@ -533,7 +546,7 @@
       <div class="cap reveal"><video controls preload="metadata" playsinline poster="videos/iphipi-meeting-notes-poster.jpg" src="videos/iphipi-meeting-notes.mp4"></video><div class="body"><div class="t"><h3>Meeting Notes</h3><span class="dtag">Earbuds · Glasses</span></div>Remembers who said what in a meeting. Then it writes the follow-up email, sends the invites and sets your reminders.</div></div>
       <div class="cap reveal"><video controls preload="metadata" playsinline poster="videos/iphipi-video-guide-poster.jpg" src="videos/iphipi-video-guide.mp4"></video><div class="body"><div class="t"><h3>Video Guide</h3><span class="dtag">Camera glasses</span></div>Look at a painting, a building or a sign, and it tells you about it. It can also translate signs and give you directions.</div></div>
       <div class="cap reveal"><video controls preload="metadata" playsinline poster="videos/iphipi-travel-translator-poster.jpg" src="videos/iphipi-travel-translator.mp4"></video><div class="body"><div class="t"><h3>Travel Translator</h3><span class="dtag">Earbuds · Phone</span></div>Talk with someone who speaks another language. You hear them in your earbuds, and they hear you through your phone, right away.</div></div>
-      <div class="cap reveal"><video controls preload="metadata" playsinline poster="videos/iphipi-gym-coach-poster.jpg" src="videos/iphipi-gym-coach.mp4"></video><div class="body"><div class="t"><h3>Health and Gym Coach</h3><span class="dtag">Ring · Earbuds</span></div>Plans your workout, counts your reps, checks how far you move and coaches you out loud while you exercise.</div></div>
+      <div class="cap reveal"><video controls preload="metadata" playsinline poster="videos/iphipi-gym-coach-poster.jpg" src="videos/iphipi-gym-coach.mp4"></video><div class="body"><div class="t"><h3>Health and Gym Coach</h3><span class="dtag">Ring · Earbuds</span></div>Plans your workout, counts your reps, checks your form and coaches you out loud while you exercise.</div></div>
     </div>
   </section>
 
@@ -546,26 +559,23 @@
     </div>
     <div class="stat4m card reveal">
       <b>4 million</b>
-      <div><p style="margin:0">Brands have already signed early deals to put IPHIPI in up to 4 million devices over the next two years, in India and other countries. And IPHIPI hasn’t even launched yet.</p></div>
+      <div><p style="margin:0">Brands have signed early agreements to put IPHIPI in up to 4 million devices over the next two years, in India and other countries. And IPHIPI hasn’t even launched yet.</p></div>
     </div>
     <p class="dhead reveal" style="margin:34px 0 14px">Where IPHIPI fits</p>
     <div class="uses">
-      <div class="card reveal"><h3>Consumer audio brands</h3>Low-cost AI earbuds, glasses and pendants for people trying AI for the first time, in their own language.</div>
-      <div class="card reveal"><h3>Museums and tour operators</h3>Camera glasses become a tour guide. They tell visitors about what they’re looking at, in their own language.</div>
-      <div class="card reveal"><h3>Car showrooms</h3>A customer looks at a car and just asks, “How far can it go on one charge?”</div>
+      <div class="card reveal"><h3>Consumer audio brands</h3>Affordable AI earbuds, glasses and pendants for people trying AI for the first time, in their own language.</div>
+      <div class="card reveal"><h3>Museums and tour operators</h3>Camera glasses become a tour guide. They tell visitors about what they’re looking at, in their own language. Venues can offer tours in every language without a guide for each one.</div>
+      <div class="card reveal"><h3>Car showrooms</h3>A customer looks at a car and asks, “How does this compare to last year’s model?” Service advisors can also log damage and notes by voice, with no clipboard.</div>
+    </div>
+    <p class="dhead reveal" style="margin:34px 0 14px">How a brand builds with IPHIPI</p>
+    <div class="uses">
+      <div class="card reveal"><h3>Plan it together</h3>IPHIPI’s team helps choose the product, the market, the languages and the skills it needs. Brands pick IPHIPI-certified chips or bring their own hardware.</div>
+      <div class="card reveal"><h3>Make it their own</h3>Each brand sets its own wake word, voice, app and AI model. It works with any leading AI model and keeps costs down.</div>
+      <div class="card reveal"><h3>Test, launch and grow</h3>IPHIPI tunes and tests it on the real product, then certifies it for launch. Brands keep their customers and data, add new features with updates and can earn subscription revenue.</div>
     </div>
     <div class="logos reveal">
-      <p>IPHIPI works with top earbud, glasses and pendant makers, and with the companies that make the chips inside them, like Qualcomm and Syntiant.</p>
-      <div class="names"><span>Qualcomm</span><span>HME</span><span>Mivi</span><span>Syntiant</span></div>
-    </div>
-    <div class="dhead reveal">Earbuds, headsets and helmets from IPHIPI’s partners</div>
-    <div class="devices reveal">
-      <img src="images/clean-device-headset.jpg" alt="Headset">
-      <img src="images/clean-device-clip.jpg" alt="Open-ear earbuds">
-      <img src="images/clean-device-helmet.jpg" alt="Helmet with built-in microphones">
-      <img src="images/clean-device-tws-1.jpg" alt="Wireless earbuds">
-      <img src="images/clean-device-tws-2.jpg" alt="Wireless earbuds">
-      <img src="images/clean-device-tws-3.jpg" alt="Wireless earbuds">
+      <p>IPHIPI works with</p>
+      <div class="names"><span>Qualcomm</span><span>Jio</span><span>Baseus</span><span>HME</span><span>Mivi</span><span>Syntiant</span></div>
     </div>
   </section>
 
@@ -586,9 +596,9 @@
     </div>
     <div class="story" style="grid-template-columns:1fr;margin-top:20px">
       <div class="reveal">
-        <p style="font-weight:600;color:var(--ink);font-size:17px">We started IPHIPI in 2023, convinced that AI running right on small devices would change everyday products. India showed us where to start.</p>
+        <p style="font-weight:600;color:var(--ink);font-size:17px">We started IPHIPI in Hyderabad, India, in 2023, convinced that AI running right on small devices would change everyday products. India showed us where to start.</p>
         <p>Earbuds were selling like hot cakes there. But in one of the noisiest countries in the world, everyone had the same complaint. Callers couldn’t hear them. So we built an ultra-low-power AI chip into earbuds to cut out the noise and make them truly hands-free.</p>
-        <p style="margin:0">Then AI assistants arrived, and the team saw the next step. Most AI only helps people sitting at a screen. IPHIPI set out to help everyone else, the people whose hands are full and whose phones are in their pockets.</p>
+        <p style="margin:0">Then AI assistants arrived, and the team saw the next step. Most AI only helps people sitting at a screen. IPHIPI set out to help everyone else, the people whose hands are full and whose phones are in their pockets. The mission is to give everyone access to super-intelligence on the go, through the devices they already wear.</p>
       </div>
     </div>
     <div class="qbox reveal" style="margin-top:40px">“The next billion AI users won’t type. <span>They’ll speak, in their own language.”</span><small>Pankaj Joshi, Founder and CEO, IPHIPI</small></div>
@@ -602,12 +612,12 @@
       </div>
     </div>
     <div class="team">
-      <div class="member card reveal"><img class="avatar" src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande"><h3>Ashrith Deshpande</h3><div class="role">CTO</div><p>14+ years in Apple audio systems engineering. 20+ US audio patents.</p></div>
+      <div class="member card reveal"><img class="avatar" src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande"><h3>Ashrith Deshpande</h3><div class="role">CTO</div><p>Audio engineer who has worked at Apple and Logitech. 14+ years in Apple audio systems engineering. 20+ US audio patents.</p></div>
       <div class="member card reveal"><div class="avatar">WZ</div><h3>Wanpeng Zhang</h3><div class="role">Co-Founder and CBO</div><p>11 years at Broadcom and 8 at LSI Logic. Former Head of China, SOITEC.</p></div>
       <div class="member card reveal"><div class="avatar">DG</div><h3>Dhruv Gupta</h3><div class="role">COO</div><p>Stanford Design Fellow. Leads commercialization and global operations.</p></div>
       <div class="member card reveal"><div class="avatar">SK</div><h3>Sasank Kottapalli</h3><div class="role">Co-Founder</div><p>AI Architect. A leader in on-device speech technology.</p></div>
       <div class="member card reveal"><div class="avatar">KD</div><h3>Kuldeep Daram</h3><div class="role">Co-Founder</div><p>AI Architect and Head of Data Science, specializing in on-device AI and systems engineering.</p></div>
-      <div class="member card reveal" style="background:var(--navy);border-color:var(--navy)"><h3 style="color:#fff;font-size:20px;line-height:1.25;margin-top:4px">Meet the team at CES 2027.</h3><p style="color:#c3d4f5;margin:8px 0 16px">Interviews with Pankaj and Ashrith are available all week.</p><a class="link" style="color:#fff" href="#contact">Book an interview</a></div>
+      <div class="member card reveal" style="background:var(--navy);border-color:var(--navy)"><h3 style="color:#fff;font-size:20px;line-height:1.25;margin-top:4px">Meet the team at CES 2027.</h3><p style="color:#c3d4f5;margin:8px 0 16px">Interviews with Pankaj and Ashrith are available during CES.</p><a class="link" style="color:#fff" href="#contact">Book an interview</a></div>
     </div>
   </section>
 
@@ -634,12 +644,6 @@
       <a href="images/hero-pankaj.jpg" target="_blank"><img src="images/hero-pankaj.jpg" alt="Pankaj Joshi" style="object-position:top"></a>
       <a href="images/ashrith-deshpande.jpg" target="_blank"><img src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande headshot"></a>
       <a href="images/clean-iphipi-earbuds.jpg" target="_blank"><img src="images/clean-iphipi-earbuds.jpg" alt="IPHIPI earbuds"></a>
-      <a href="images/clean-device-headset.jpg" target="_blank"><img src="images/clean-device-headset.jpg" alt="Headset"></a>
-      <a href="images/clean-device-clip.jpg" target="_blank"><img src="images/clean-device-clip.jpg" alt="Open-ear earbuds"></a>
-      <a href="images/clean-device-helmet.jpg" target="_blank"><img src="images/clean-device-helmet.jpg" alt="Helmet with built-in microphones"></a>
-      <a href="images/clean-device-tws-1.jpg" target="_blank"><img src="images/clean-device-tws-1.jpg" alt="Wireless earbuds"></a>
-      <a href="images/clean-device-tws-2.jpg" target="_blank"><img src="images/clean-device-tws-2.jpg" alt="Wireless earbuds"></a>
-      <a href="images/clean-device-tws-3.jpg" target="_blank"><img src="images/clean-device-tws-3.jpg" alt="Wireless earbuds"></a>
       <a href="images/iphipi-logo-white.png" target="_blank" style="background:#001a44;display:flex;align-items:center;justify-content:center;padding:24px"><img src="images/iphipi-logo-white.png" alt="IPHIPI logo" style="height:auto;object-fit:contain"></a>
     </div>
   </section>
