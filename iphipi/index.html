@@ -72,6 +72,8 @@
   .stage{position:relative;margin:8px auto 0;max-width:360px;padding-bottom:28px}
   .stage:before{content:"";position:absolute;left:10%;right:10%;bottom:6%;height:40%;background:radial-gradient(ellipse,rgba(37,99,235,.18),rgba(37,99,235,0) 70%);filter:blur(10px)}
   .stage img{position:relative;width:100%;mix-blend-mode:multiply}
+  .stage.glasses{max-width:580px;padding-bottom:20px}
+  .stage.glasses img{mix-blend-mode:normal;filter:drop-shadow(0 18px 22px rgba(0,26,68,.18))}
 
   .pillars{padding-top:56px}
   .strip{display:grid;grid-template-columns:repeat(5,1fr);overflow:hidden}
@@ -186,7 +188,7 @@
   .founder .q{font-size:20px;line-height:1.35;font-weight:600;color:var(--ink);letter-spacing:-.015em;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
   .team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
   .member{padding:22px}
-  .avatar{width:44px;height:44px;border-radius:50%;background:#e8eefb;color:var(--navy);font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;object-fit:cover}
+  .avatar{width:72px;height:72px;border-radius:50%;background:#e8eefb;color:var(--navy);font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;object-fit:cover}
   .member h3{font-size:16px;margin-bottom:2px}
   .member .role{font-size:12px;margin-bottom:8px}
   .member p{font-size:13px;margin:0;line-height:1.5}
@@ -341,6 +343,7 @@
     .compare .card{margin-bottom:14px}
     .storyimg{min-height:0;height:320px}
     .stage{max-width:250px}
+    .stage.glasses{max-width:92%}
   }
   @media (max-width:380px){.hero h1{font-size:30px}}
 
@@ -423,7 +426,7 @@
     <p class="lede">It listens in the background while you go about your day, picks up the things you say you’ll do, and then it does them for you. You can try it live at CES.</p>
     <p class="tagl">Heard, <span>then done.</span></p>
     <div class="ctas"><a class="link" href="#news">See what’s new</a></div>
-    <div class="stage"><img src="images/hero-earbuds.jpg" alt="IPHIPI earbuds"></div>
+    <div class="stage glasses"><img src="images/hero-glasses.png" alt="IPHIPI smart glasses"></div>
   </header>
 
   <section class="white forall">
@@ -612,10 +615,10 @@
     </div>
     <div class="team">
       <div class="member card reveal"><img class="avatar" src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande"><h3>Ashrith Deshpande</h3><div class="role">CTO</div><p>Audio engineer who has worked at Apple and Logitech. 14+ years in Apple audio systems engineering. 20+ US audio patents.</p></div>
-      <div class="member card reveal"><div class="avatar">WZ</div><h3>Wanpeng Zhang</h3><div class="role">Co-Founder and CBO</div><p>11 years at Broadcom and 8 at LSI Logic. Former Head of China, SOITEC.</p></div>
-      <div class="member card reveal"><div class="avatar">DG</div><h3>Dhruv Gupta</h3><div class="role">COO</div><p>Stanford Design Fellow. Leads commercialization and global operations.</p></div>
-      <div class="member card reveal"><div class="avatar">SK</div><h3>Sasank Kottapalli</h3><div class="role">Co-Founder</div><p>AI Architect. A leader in on-device speech technology.</p></div>
-      <div class="member card reveal"><div class="avatar">KD</div><h3>Kuldeep Daram</h3><div class="role">Co-Founder</div><p>AI Architect and Head of Data Science, specializing in on-device AI and systems engineering.</p></div>
+      <div class="member card reveal"><img class="avatar" src="images/wanpeng-zhang.jpg" alt="Wanpeng Zhang"><h3>Wanpeng Zhang</h3><div class="role">Co-Founder and CBO</div><p>11 years at Broadcom and 8 at LSI Logic. Former Head of China, SOITEC.</p></div>
+      <div class="member card reveal"><img class="avatar" src="images/dhruv-gupta.jpg" alt="Dhruv Gupta"><h3>Dhruv Gupta</h3><div class="role">COO</div><p>Stanford Design Fellow. Leads commercialization and global operations.</p></div>
+      <div class="member card reveal"><img class="avatar" src="images/sasank-kottapalli.jpg" alt="Sasank Kottapalli"><h3>Sasank Kottapalli</h3><div class="role">Co-Founder</div><p>AI Architect. A leader in on-device speech technology.</p></div>
+      <div class="member card reveal"><img class="avatar" src="images/kuldeep-daram.jpg" alt="Kuldeep Daram"><h3>Kuldeep Daram</h3><div class="role">Co-Founder</div><p>AI Architect and Head of Data Science, specializing in on-device AI and systems engineering.</p></div>
       <div class="member card reveal" style="background:var(--navy);border-color:var(--navy)"><h3 style="color:#fff;font-size:20px;line-height:1.25;margin-top:4px">Meet the team at CES 2027.</h3><p style="color:#c3d4f5;margin:8px 0 16px">Interviews with Pankaj and Ashrith are available during CES.</p></div>
     </div>
   </section>
@@ -639,8 +642,18 @@
       <p style="margin:18px 0 0"><a class="btn" href="IPHIPI-CES-2027-Press-Fact-Sheet.pdf" download target="_blank">Download the press fact sheet (PDF)</a></p>
     </div>
     <div class="mm reveal">
-      <a href="images/pankaj-joshi.jpg" target="_blank"><img src="images/pankaj-joshi.jpg" alt="Pankaj Joshi headshot" style="object-position:top"></a>
-      <a href="images/ashrith-deshpande.jpg" target="_blank"><img src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande headshot"></a>
+      <a href="images/pankaj-joshi-full.jpg" target="_blank"><img src="images/pankaj-joshi.jpg" alt="Pankaj Joshi headshot"></a>
+      <a href="images/ashrith-deshpande-full.jpg" target="_blank"><img src="images/ashrith-deshpande.jpg" alt="Ashrith Deshpande headshot"></a>
+      <a href="images/wanpeng-zhang-full.jpg" target="_blank"><img src="images/wanpeng-zhang.jpg" alt="Wanpeng Zhang headshot"></a>
+      <a href="images/dhruv-gupta-full.jpg" target="_blank"><img src="images/dhruv-gupta.jpg" alt="Dhruv Gupta headshot"></a>
+      <a href="images/sasank-kottapalli-full.jpg" target="_blank"><img src="images/sasank-kottapalli.jpg" alt="Sasank Kottapalli headshot"></a>
+      <a href="images/kuldeep-daram-full.jpg" target="_blank"><img src="images/kuldeep-daram.jpg" alt="Kuldeep Daram headshot"></a>
+      <a href="images/iphipi-glasses-1.jpg" target="_blank"><img src="images/iphipi-glasses-1.jpg" alt="IPHIPI smart glasses"></a>
+      <a href="images/iphipi-glasses-2.jpg" target="_blank"><img src="images/iphipi-glasses-2.jpg" alt="IPHIPI smart glasses"></a>
+      <a href="images/iphipi-phone-1.jpg" target="_blank"><img src="images/iphipi-phone-1.jpg" alt="IPHIPI feature phone"></a>
+      <a href="images/iphipi-phone-2.jpg" target="_blank"><img src="images/iphipi-phone-2.jpg" alt="IPHIPI feature phone"></a>
+      <a href="images/iphipi-phone-3.jpg" target="_blank"><img src="images/iphipi-phone-3.jpg" alt="IPHIPI feature phone"></a>
+      <a href="images/iphipi-phone-4.jpg" target="_blank"><img src="images/iphipi-phone-4.jpg" alt="IPHIPI feature phone"></a>
       <a href="images/clean-iphipi-earbuds.jpg" target="_blank"><img src="images/clean-iphipi-earbuds.jpg" alt="IPHIPI earbuds"></a>
       <a href="images/clean-device-headset.jpg" target="_blank"><img src="images/clean-device-headset.jpg" alt="Headset"></a>
       <a href="images/clean-device-clip.jpg" target="_blank"><img src="images/clean-device-clip.jpg" alt="Open-ear earbuds"></a>
