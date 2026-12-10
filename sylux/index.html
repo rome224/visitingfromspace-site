@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>SYLUX at CES 2027 | Press Page</title>
+<meta name="description" content="SYLUX makes its CES debut with infrared cameras and AI that see people in complete darkness. LVCC West Hall, Booth 5500.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#17181b; --night:#0d0d10; --coal:#1c1d22; --coal-2:#26272e;
+    --red:#a12440; --red-hot:#d0344f; --amber:#f2a33a;
+    --text:#3d3f47; --muted:#70737d; --line:#e6e3e4; --bg:#f6f4f3; --white:#fff;
+    --heat:linear-gradient(90deg,#3b1d5a,#a12440 45%,#e0603a 75%,#f2a33a);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:#2a2b30;font-family:"Source Sans 3",-apple-system,"Segoe UI",Arial,sans-serif;color:var(--text);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .page{max-width:960px;margin:24px auto;background:var(--bg);overflow:hidden;box-shadow:0 0 70px rgba(0,0,0,.5)}
+  @media (max-width:960px){.page{margin:0 auto}}
+  img{max-width:100%;display:block}
+  a{color:var(--red)}
+  section{padding:84px 64px;position:relative}
+  p{margin:0 0 14px}
+  h1,h2,h3,h4{font-family:Sora,Arial,sans-serif;color:var(--ink);margin:0;letter-spacing:-.02em;font-weight:600}
+  h2{font-size:40px;line-height:1.12;margin-bottom:16px}
+  h2 span,h1 span{color:var(--red)}
+  h3{font-size:18px;line-height:1.3;margin-bottom:6px}
+  .dark{background:var(--night);color:#c3c5cc}
+  .dark h2,.dark h3,.dark h4{color:#fff}
+  .dark h2 span{color:var(--red-hot)}
+  .white{background:#fff}
+  .lede{font-size:19px;line-height:1.55;max-width:720px}
+  .dark .lede{color:#b9bcc5}
+  /* section label: target mark like the SYLUX logo */
+  .label{display:inline-flex;align-items:center;gap:10px;font-family:Sora,Arial,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 16px}
+  .label:before{content:"";width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,var(--red) 0 2.5px,transparent 3px 4.5px,var(--red) 5px 7px);flex-shrink:0}
+  .dark .label{color:#ff8a9c}
+  .dark .label:before{background:radial-gradient(circle,#ff8a9c 0 2.5px,transparent 3px 4.5px,#ff8a9c 5px 7px)}
+  .src{display:block;font-size:12.5px;color:var(--muted);margin-top:8px}
+  .dark .src{color:#8b8e98}
+  .cap{font-size:13.5px;color:var(--muted);margin-top:10px}
+  .dark .cap{color:#8b8e98}
+
+  /* top bar */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:30px 48px;background:var(--night);border-bottom:1px solid #2a2b31;position:relative}
+  .top:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--heat)}
+  .top .lg img{height:38px;width:auto}
+  .top .ces{text-align:right;font-family:Sora,Arial,sans-serif;font-size:13.5px;font-weight:600;color:#fff;line-height:1.5}
+  .top .ces span{display:block;font-weight:400;color:#b9bcc5}
+
+  /* hero */
+  .hero{background:radial-gradient(ellipse at 50% 115%,rgba(208,52,79,.45),rgba(208,52,79,0) 55%),radial-gradient(ellipse at 15% 0%,rgba(59,29,90,.55),rgba(59,29,90,0) 50%),var(--night);padding:72px 64px 0;color:#c3c5cc}
+  .badge{display:inline-block;font-family:Sora,Arial,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--red);padding:8px 14px;border-radius:6px;margin-bottom:24px}
+  .hero h1{font-size:52px;line-height:1.08;color:#fff;max-width:820px;margin-bottom:22px}
+  .hero h1 span{color:#ff8a9c}
+  .hero .lede{color:#d2d4da;font-size:20px}
+  .hero .plus{font-size:16px;color:#f6c27f;margin:6px 0 0;max-width:720px}
+  .hero .tag{font-family:Sora,Arial,sans-serif;font-size:22px;font-weight:600;color:#fff;margin:26px 0 0;letter-spacing:-.01em}
+  .stage{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:18px;align-items:end;margin-top:44px;padding:0 10px}
+  .stage figure{margin:0;text-align:center}
+  .stage .pad{background:radial-gradient(ellipse at 50% 60%,#f3efee 0%,#d9d3d3 60%,#b9b1b2 100%);border-radius:14px 14px 0 0;padding:26px 22px 18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+  .stage img{margin:0 auto;max-height:200px;width:auto}
+  .stage figcaption{font-family:Sora,Arial,sans-serif;font-weight:700;letter-spacing:.18em;font-size:13px;color:var(--ink);margin-top:14px}
+  .stage figure.mid .pad{padding-top:34px}
+  .stage figure.mid img{max-height:236px}
+
+  /* what's new */
+  .big3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+  .bcard{background:#fff;border-radius:12px;padding:24px;border-top:4px solid var(--red);box-shadow:0 1px 2px rgba(23,24,27,.05),0 10px 28px rgba(23,24,27,.07)}
+  .bcard .t{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+  .bcard p{font-size:15px;margin:0}
+  .also{margin-top:42px}
+  .also h3{font-size:22px;margin-bottom:6px}
+  .alist{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;margin-top:14px}
+  .arow{padding:16px 0;border-top:1px solid var(--line)}
+  .arow h4{font-size:16px;margin-bottom:3px}
+  .arow .w{font-size:13px;font-weight:600;color:var(--red);display:block;margin-bottom:4px}
+  .arow p{font-size:15px;margin:0}
+  .booth{margin-top:44px;background:var(--coal);border-radius:16px;padding:40px;color:#c3c5cc;position:relative;overflow:hidden}
+  .booth:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--heat)}
+  .booth h3{color:#fff;font-size:28px;margin-bottom:6px}
+  .booth .where{color:#f6c27f;font-weight:600;margin-bottom:22px}
+  .exp{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:6px 0 24px}
+  .exp div{border-top:1px solid #3a3b43;padding-top:14px;font-size:15px}
+  .exp b{display:block;color:#fff;font-family:Sora,Arial,sans-serif;font-weight:600;font-size:15.5px;margin-bottom:4px}
+  .exp .n{color:#ff8a9c;font-family:Sora,Arial,sans-serif;font-size:13px;font-weight:700;display:block;margin-bottom:6px}
+  .avail{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid #3a3b43;padding-top:18px;font-size:15px}
+  .avail b{color:#fff}
+
+  /* problem */
+  .story2{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:start;margin-top:30px}
+  .picture{border-left:4px solid var(--red);padding:4px 0 4px 22px;font-size:17px;color:var(--ink)}
+  .picture p:last-child{margin:0}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stats div{padding:24px 22px 22px 0}
+  .stats div+div{padding-left:22px;border-left:1px solid var(--line)}
+  .stats b{display:block;font-family:Sora,Arial,sans-serif;font-size:40px;font-weight:600;letter-spacing:-.03em;color:var(--red);line-height:1.05;margin-bottom:8px}
+  .stats span{font-size:14.5px;color:var(--text);display:block}
+  .rule{margin-top:26px;background:var(--bg);border-radius:12px;padding:20px 24px;font-size:16px;color:var(--ink)}
+  .rule b{color:var(--red)}
+  .photo{border-radius:12px;overflow:hidden}
+  .photo img{width:100%}
+  .duo{display:grid;grid-template-columns:1fr 1fr;font-family:Sora,Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-top:8px;color:var(--muted)}
+  .duo span+span{padding-left:10px}
+
+  /* solution */
+  .solgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:10px}
+  .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#2f3038;border:1px solid #2f3038;border-radius:14px;overflow:hidden;margin-top:40px}
+  .feats div{background:var(--coal);padding:24px 22px}
+  .feats .n{font-family:Sora,Arial,sans-serif;font-size:13px;font-weight:700;color:#ff8a9c;display:block;margin-bottom:10px}
+  .feats h3{font-size:16.5px}
+  .feats p{font-size:15px;margin:0}
+  .note{margin-top:22px;font-size:15.5px;color:#b9bcc5;max-width:820px}
+  .sub{font-family:Sora,Arial,sans-serif;font-size:24px;font-weight:600;color:#fff;margin:56px 0 0;letter-spacing:-.02em}
+  .sub span{color:#ff8a9c}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:22px;counter-reset:s}
+  .step{position:relative;padding-top:54px}
+  .step:before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:2px solid var(--red-hot);color:#fff;font-family:Sora,Arial,sans-serif;font-weight:600;display:flex;align-items:center;justify-content:center;background:var(--night)}
+  .step:after{content:"";position:absolute;top:20px;left:48px;right:-16px;height:2px;background:linear-gradient(90deg,var(--red-hot),rgba(208,52,79,.15))}
+  .step:last-child:after{display:none}
+  .step p{font-size:15px;margin:0}
+  .bg-line{margin-top:28px;padding:18px 22px;border-radius:12px;background:var(--coal);color:#fff;font-size:16px}
+
+  /* cameras */
+  .cams{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+  .cam{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .cam .im{background:radial-gradient(ellipse at 50% 55%,#fbfafa,#e7e2e2);height:190px;display:flex;align-items:center;justify-content:center;padding:22px}
+  .cam .im img{max-height:146px;width:auto}
+  .cam .bd{padding:20px 22px 22px}
+  .cam h3{letter-spacing:.14em;font-size:17px}
+  .cam .d{font-size:15px;margin:2px 0 14px}
+  .cam dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:13.5px}
+  .cam dd{white-space:nowrap}
+  .cam dt{color:var(--muted)}
+  .cam{display:flex;flex-direction:column}.cam .bd{flex:1;display:flex;flex-direction:column}.cam dl{margin-top:auto!important}
+  .cam dd{margin:0;color:var(--ink);font-weight:600;text-align:right}
+
+  /* uses */
+  .uses{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+  .use{border-radius:12px;background:var(--bg);padding:22px}
+  .use p{font-size:15px;margin:0}
+  .use.img{padding:0;overflow:hidden;background:var(--coal)}
+  .use.img img{width:100%;height:100%;object-fit:cover}
+  .start{margin-top:22px;font-size:16px;color:var(--ink)}
+
+  /* partners */
+  .pgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:28px}
+  .pgrid span{display:flex;align-items:center;justify-content:center;text-align:center;height:76px;background:#fff;border:1px solid var(--line);border-radius:10px;font-family:Sora,Arial,sans-serif;font-weight:600;font-size:15.5px;color:var(--ink);padding:8px;line-height:1.2}
+
+  /* numbers band */
+  .numbers{background:var(--heat);padding:64px}
+  .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;color:#fff}
+  .nums b{display:block;font-family:Sora,Arial,sans-serif;font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1}
+  .nums span{display:block;font-size:15px;margin-top:10px;color:#fff;opacity:.92}
+  .stds{text-align:center;color:#fff;margin-top:34px;font-size:15.5px}
+  .numbers .src{color:rgba(255,255,255,.8);text-align:center}
+
+  /* quote */
+  .quote{background:var(--night);padding:72px 64px;text-align:center}
+  .quote q{display:block;font-family:Sora,Arial,sans-serif;font-size:30px;line-height:1.28;font-weight:600;color:#fff;letter-spacing:-.02em;max-width:780px;margin:0 auto;quotes:"\201C" "\201D"}
+  .quote q span{color:#ff8a9c}
+  .quote small{display:block;margin-top:16px;color:#8b8e98;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+
+  /* story */
+  .storyp{columns:2;column-gap:40px;margin-top:26px}
+  .storyp p{break-inside:avoid}
+  .wide{margin-top:30px}
+  .leader{display:grid;grid-template-columns:210px 1fr;gap:30px;align-items:center;margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px}
+  .mono{width:150px;height:150px;border-radius:50%;background:var(--heat);display:flex;align-items:center;justify-content:center;font-family:Sora,Arial,sans-serif;font-size:48px;font-weight:600;color:#fff;letter-spacing:.02em}
+  .leader .role{color:var(--red);font-weight:700;font-size:14px;margin:2px 0 10px}
+  .leader blockquote{margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-family:Sora,Arial,sans-serif;font-size:18px;line-height:1.4;color:var(--ink)}
+  .leader blockquote small{display:block;font-family:"Source Sans 3",Arial,sans-serif;font-size:13.5px;color:var(--muted);margin-top:8px}
+
+  .team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+  .team>div{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .team img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block;background:#eef1f6}
+  .team .tb{padding:14px 16px 16px}
+  .team h4{font-family:Sora,Arial,sans-serif;font-size:16px;margin:0;color:var(--ink)}
+  .team .role{color:var(--red);font-weight:700;font-size:13px;margin:3px 0 8px;line-height:1.3}
+  .team p{font-size:14px;line-height:1.45;margin:0}
+  .teamh{font-family:Sora,Arial,sans-serif;font-size:19px;margin:40px 0 0;color:var(--ink)}
+  .cmp{width:100%;border-collapse:collapse;margin-top:16px;font-size:14.5px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .cmp th,.cmp td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.4;color:var(--ink)}
+  .cmp thead th{background:var(--red);color:#fff;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  .cmp tbody th{font-family:Sora,Arial,sans-serif;font-size:14px;white-space:nowrap}
+  .cmp tr.ir{background:#fbeff1}
+  .cmp tr.ir th{color:var(--red)}
+  .cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+  @media (max-width:900px){.team{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.cmp{font-size:13.5px}.cmp th,.cmp td{padding:9px 10px}.cmp tbody th{white-space:normal}}
+  @media (max-width:380px){.team{grid-template-columns:1fr}}
+
+  /* contact */
+  .contact{background:radial-gradient(ellipse at 90% 0%,rgba(161,36,64,.45),rgba(161,36,64,0) 55%),var(--night)}
+  .topics{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+  .topics span{border:1px solid #44454e;border-radius:999px;padding:8px 14px;font-size:14.5px;color:#e3e4e8}
+  .reply{margin-top:30px;padding:20px 24px;border-radius:12px;background:var(--coal);color:#fff;font-size:16.5px}
+
+  /* multimedia */
+  .mm{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+  .mm a{display:block;aspect-ratio:1;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#fff}
+  .mm img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .mm a:hover img{transform:scale(1.04)}
+  .mm a.fit img{object-fit:contain;padding:16px;background:radial-gradient(ellipse at 50% 55%,#fbfafa,#e7e2e2)}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-family:Sora,Arial,sans-serif;font-weight:600;font-size:15px;padding:13px 22px;border-radius:8px}
+  .btn:hover{background:#861c34}
+  .footer{background:var(--night);color:#9b9ea8;padding:40px 64px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;position:relative}
+  .footer:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--heat)}
+  .footer img{height:30px;width:auto}
+  .footer .tl{font-family:Sora,Arial,sans-serif;color:#fff;font-weight:600;font-size:18px;margin-top:10px}
+
+  @media (max-width:900px){
+    section,.quote{padding:68px 36px}
+    .numbers{padding:56px 36px}
+    .hero{padding:60px 36px 0}
+    .hero h1{font-size:44px}
+    h2{font-size:34px}
+    .top{padding:24px 28px}
+    .big3,.cams,.uses{grid-template-columns:1fr 1fr}
+    .feats{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr;row-gap:30px}
+    .step:nth-child(2):after{display:none}
+    .pgrid{grid-template-columns:repeat(3,1fr)}
+    .exp{grid-template-columns:1fr 1fr}
+    .story2,.solgrid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16.5px}
+    section,.quote{padding:56px 20px}
+    .numbers{padding:48px 20px}
+    .hero{padding:44px 20px 0}
+    .hero h1{font-size:34px}
+    .hero .lede{font-size:18px}
+    .lede{font-size:17.5px}
+    h2{font-size:29px}
+    .top{padding:18px 18px}
+    .top .lg img{height:28px}
+    .top .ces{font-size:11.5px}
+    .stage{gap:8px;padding:0;margin-top:34px}
+    .stage .pad{padding:14px 8px 10px}
+    .stage img{max-height:96px}
+    .stage figure.mid img{max-height:112px}
+    .stage figcaption{font-size:11px;letter-spacing:.12em}
+    .big3,.cams,.uses,.alist,.feats,.exp,.storyp,.steps{grid-template-columns:1fr;columns:1}
+    .step:after{display:none}
+    .stats{grid-template-columns:1fr}
+    .stats div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+    .stats div{padding:20px 0}
+    .pgrid{grid-template-columns:1fr 1fr}
+    .pgrid span{height:62px;font-size:14.5px}
+    .booth{padding:28px 22px}
+    .booth h3{font-size:24px}
+    .nums{grid-template-columns:1fr;gap:30px}
+    .nums b{font-size:48px}
+    .quote q{font-size:23px}
+    .leader{grid-template-columns:1fr;padding:22px;gap:18px}
+    .mono{width:96px;height:96px;font-size:32px}
+    .mm{grid-template-columns:1fr 1fr}
+    .footer{padding:32px 20px}
+  }
+  @media (max-width:380px){
+    .hero h1{font-size:30px}
+    h2{font-size:26px}
+    .top .lg img{height:22px}
+    .top .ces{font-size:10.5px}
+    .pgrid{grid-template-columns:1fr}
+  }
+  .heroimg{margin:40px -64px 0;}
+  .heroimg img{width:100%}
+  .bimg{margin:-24px -24px 18px;height:150px;overflow:hidden;border-radius:8px 8px 0 0}
+  .bimg img{width:100%;height:100%;object-fit:cover}
+  .bcard{display:flex;flex-direction:column}
+  .bcard .t{align-self:flex-start}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .hs{width:210px;height:242px;object-fit:cover;border-radius:12px}
+  @media (max-width:900px){.heroimg{margin:34px -36px 0}.nums{grid-template-columns:1fr 1fr!important;row-gap:34px}}
+  @media (max-width:640px){.heroimg{margin:30px -20px 0}.hs{width:100%;height:auto;max-width:260px}.nums{grid-template-columns:1fr!important}}
+  .hero .bignum{font-family:Sora,Arial,sans-serif;color:#fff;font-size:17px;margin:14px 0 0}
+  .hero .bignum b{font-size:34px;color:#f6c27f;margin-right:6px;letter-spacing:-.02em}
+  .hero .plus a{color:#fff;font-weight:600;margin-left:6px}
+  .hero .plus a:after{content:" ↓"}
+  .punch{font-family:Sora,Arial,sans-serif;font-weight:600;color:var(--red);font-size:19px;margin:6px 0 0}
+  #hook h2{font-size:34px}
+  .mm figure{margin:0}
+  .mm figcaption{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.35}
+  @media (max-width:640px){.hero{display:flex;flex-direction:column}.hero .heroimg{order:-1;margin:-44px -20px 26px}#hook h2{font-size:27px}}
+  .vids{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .vids figure{margin:0}
+  .vids video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;display:block}
+  .vids figcaption{font-size:14.5px;color:var(--text);margin-top:10px}
+  .vids figcaption b{display:block;font-family:Sora,Arial,sans-serif;color:var(--ink);font-size:15.5px;margin-bottom:2px}
+  @media (max-width:640px){.vids{grid-template-columns:1fr}}
+  @media print{#video{display:none!important}}
+  .sizzle{margin:36px 0 0}
+  .sizzle video{width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;display:block;box-shadow:0 18px 44px rgba(23,24,27,.22)}
+  .sizzle figcaption{font-size:14.5px;color:var(--muted);margin-top:10px}
+  @media print{.sizzle{display:none!important}}
+  @media (max-width:640px){.hero .badge{align-self:flex-start}}
+  .boothimg{margin:0 0 22px}
+  .boothimg img{width:100%;border-radius:10px}
+  .boothimg figcaption{font-size:13px;color:#8b8e98;margin-top:8px}
+  .numbers .nums{grid-template-columns:repeat(3,1fr)!important;max-width:760px;margin:0 auto}
+  .numbers .nums b{white-space:nowrap}
+  .numbers .nums b small{font-size:.55em;margin-left:4px;letter-spacing:0}
+  @media (max-width:640px){.numbers .nums{grid-template-columns:1fr!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="top">
+    <a class="lg" href="https://www.sylux.com" target="_blank" rel="noopener"><img src="images/sylux-logo-white.png" alt="SYLUX"></a>
+    <div class="ces">CES 2027 · Las Vegas, January 6 to 9<span>LVCC West Hall · Booth 5500</span></div>
+  </header>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="badge">CES debut · 2027</div>
+    <h1>SYLUX makes its CES debut with infrared cameras and AI that <span>see people in complete darkness.</span></h1>
+    <p class="lede">Its cameras see heat, not light, so they can spot people in fog, glare and total darkness.</p>
+    <p class="bignum"><b>8x</b> farther than low beams when it comes to recognizing a person on the road.</p>
+    <p class="plus">SYLUX also has 2 new products and 7 partner showcases at CES. <a href="#news">See what’s new</a></p>
+    <p class="tag">Sense Beyond.</p>
+    <div class="heroimg"><img src="images/sylux-cameras-drone-car.jpg" alt="SYLUX Core, Plus and Prime infrared cameras with a drone and a car"></div>
+  </header>
+
+  <!-- HOOK -->
+  <section class="white" id="hook">
+    <p class="label">Introducing SYLUX</p>
+    <div class="story2" style="margin-top:0">
+      <div>
+        <h2>Your headlights only reach so far. <span>Danger doesn’t stop there.</span></h2>
+        <p>You’re driving home on a dark, rainy night. Someone in dark clothes steps into the road, and by the time your headlights reach them, it may be too late.</p>
+        <p>A normal car camera wouldn’t help much, because it needs light too. SYLUX cameras, on the other hand, see body heat, so that person shows up clearly even in total darkness. SYLUX’s AI goes a step further, telling the car what it’s looking at, how far away it is and which way it’s moving. All of this gives the car time to react, and that can save lives.</p>
+      </div>
+      <div>
+        <div class="pair"><div class="photo"><img src="images/night-road-headlights-only.jpg" alt="Dark rainy road at night lit only by headlights"></div><div class="photo"><img src="images/night-road-sylux-infrared.jpg" alt="The same road in infrared with a person detected"></div></div>
+        <div class="duo"><span>Headlights only</span><span>SYLUX infrared + CDAT</span></div>
+        <p class="cap">The same night road. Images from SYLUX.</p>
+      </div>
+    </div>
+    <figure class="sizzle"><video controls preload="metadata" playsinline poster="videos/sylux-sizzle-poster.jpg" src="videos/sylux-sizzle.mp4"></video><figcaption>SYLUX in two minutes. Watch its cameras at work at night, in fog, rain and snow, in tunnels and in construction zones.</figcaption></figure>
+  </section>
+
+  <!-- WHAT'S NEW -->
+  <section id="news">
+    <p class="label">What’s new at CES 2027</p>
+    <h2>Infrared is no longer just <span>night vision.</span></h2>
+    <p class="lede">SYLUX believes infrared technology will play a big part in car safety, self-driving vehicles and lifesaving tools across many industries. Here’s what it’s bringing to CES.</p>
+    <div class="big3">
+      <div class="bcard"><div class="bimg"><img src="images/infrared-dashboard-display.jpg" alt="Infrared view with detection labels shown on a car dashboard display"></div><span class="t">With NVIDIA</span><h3>Infrared on NVIDIA DRIVE AGX Thor</h3><p>SYLUX’s cameras and AI will run live at CES on two NVIDIA AI computers, DRIVE AGX Thor and Jetson Orin. To make that work, SYLUX wrote the software that connects an infrared camera to DRIVE AGX Thor.</p></div>
+      <div class="bcard"><div class="bimg"><img src="images/sylux-evaluation-kit.jpg" alt="SYLUX infrared evaluation kit with camera, compute box and display"></div><span class="t">New products</span><h3>SenseLab and VisionX</h3><p>Two new products make it easier for other companies to start using infrared cameras. SenseLab is a test kit with a camera, a computer, a screen and SYLUX’s AI. Now a company can try infrared cameras before building them into its product. VisionX adds infrared cameras to vehicles, drones and equipment that companies already have.</p></div>
+      <div class="bcard"><div class="bimg"><img src="images/drone-infrared.jpg" alt="Drone in flight at dusk"></div><span class="t">New market</span><h3>Drones</h3><p>SYLUX cameras are small, light and use very little power, which is perfect for drones. Paired with SYLUX’s AI, they’re designed to help a drone find its way, avoid obstacles and search for people in the dark or in poor visibility. It’s a growing market, worth $2.1 billion in 2025 and forecast to reach $6.1 billion by 2034.</p><span class="src">Market figures from Market.us.</span></div>
+    </div>
+
+    <div class="also">
+      <h3>Also at Booth 5500</h3>
+      <div class="alist">
+        <div class="arow"><h4>Thermal In-Cabin Sensing</h4><span class="w">With indie Semiconductor and emotion3D</span><p>Infrared cameras inside the car keep track of the driver and passengers, including whether they’re wearing seat belts. They work in any cabin lighting, even in the dark.</p></div>
+        <div class="arow"><h4>Advanced Sensor Fusion</h4><span class="w">With Arcadyan</span><p>Infrared cameras and radar work as a team. Together, they do a better job of spotting things, telling what they are and judging how far away they are.</p></div>
+        <div class="arow"><h4>Owl Site Thermal</h4><span class="w">With JSX</span><p>It helps police, first responders and search and rescue teams find people in complete darkness, without shining a light.</p></div>
+        <div class="arow"><h4>IntelliSpot</h4><span class="w">With SL Corporation</span><p>It’s a smart spotlight. When infrared detection spots a pedestrian or an animal, the spotlight shines right on them, even where normal headlights struggle.</p></div>
+        <div class="arow"><h4>Intelligent Infrastructure</h4><span class="w">Smart roads</span><p>Infrared detection at roads and intersections spots pedestrians, cyclists and vehicles in any light. It’s designed to make those places safer.</p></div>
+        <div class="arow"><h4>Simulation and AI training</h4><span class="w">With Synopsys and CloudFactory</span><p>Synopsys tests infrared technology in computer simulations, and CloudFactory labels infrared images to train the AI.</p></div>
+      </div>
+    </div>
+
+    <div class="booth">
+      <h3>See it live at Booth 5500</h3>
+      <div class="where">Las Vegas Convention Center, West Hall · A 2,100 square foot booth · January 6 to 9</div>
+      <figure class="boothimg"><img src="images/sylux-booth-5500-design.jpg" alt="Planned design for SYLUX Booth 5500"><figcaption>The planned design for Booth 5500. Image from SYLUX.</figcaption></figure>
+      <p>The booth is an experience, not just a product display. Reporters can film the difference between what people see, what a normal camera sees and what a SYLUX camera sees.</p>
+      <div class="exp">
+        <div><span class="n">01</span><b>The Sense Beyond Experience</b>Watch SYLUX cameras pick out people and objects in complete darkness, fog and glare.</div>
+        <div><span class="n">02</span><b>See Yourself in Infrared</b>Step in front of an infrared camera and watch the AI pick you out live. It’s a unique photo and video moment.</div>
+        <div><span class="n">03</span><b>Partners on hand</b>Talk with SYLUX and its partners, and film the live demos.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="white" id="problem">
+    <p class="label">The problem</p>
+    <h2>Most U.S. pedestrian deaths <span>happen in the dark.</span></h2>
+    <div class="photo" style="margin-top:24px"><img src="images/infrared-crosswalk.jpg" alt="Infrared view of people and cyclists on a crosswalk"></div>
+    <p class="cap">People on a crosswalk, seen in infrared. Image from SYLUX.</p>
+    <div class="stats">
+      <div><b>3 in 4</b><span>U.S. pedestrian deaths happen in the dark.</span></div>
+      <div><b>7,314</b><span>pedestrians were killed in U.S. traffic crashes in 2023.</span></div>
+      <div><b>1.19 million</b><span>people die in road crashes worldwide each year, and 20 to 50 million more are hurt.</span></div>
+    </div>
+    <span class="src">U.S. figures from the National Highway Traffic Safety Administration (NHTSA). Worldwide figures from the World Health Organization.</span>
+    <div class="rule">A U.S. federal safety rule called <b>FMVSS 127</b> will require new cars and light trucks to brake on their own for pedestrians, day and night. The deadline is September 2029, and in November 2026 NHTSA proposed moving it to September 2031. When NHTSA adopted the rule in 2024, it estimated the rule would save more than 360 lives and prevent 24,000 injuries a year.</div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="dark" id="solution">
+    <p class="label">The solution</p>
+    <div class="solgrid">
+      <div>
+        <h2>It sees heat, <span>not light.</span></h2>
+        <p class="lede" style="margin:0">People, animals and cars all give off heat, even in pitch darkness. SYLUX’s small infrared cameras see that heat, and its own AI, called CDAT, makes sense of it. The name stands for Classification, Distance, Action and Tracking, which are the four things it does.</p>
+      </div>
+      <div>
+        <div class="photo"><img src="images/cdat-detection-forest-road.jpg" alt="Infrared view of a forest road with people and a deer detected"></div>
+        <p class="cap">CDAT picks out people and a deer on a forest road. Image from SYLUX.</p>
+      </div>
+    </div>
+    <div class="feats">
+      <div><span class="n">01</span><h3>Sees what others miss</h3><p>SYLUX cameras pick out people, animals and vehicles with no light at all. Unlike normal cameras, they aren’t blinded by oncoming headlights or direct sun, and they keep working in fog, rain, snow and smoke.</p></div>
+      <div><span class="n">02</span><h3>Understands what it sees</h3><p>CDAT names what’s in view, from pedestrians and cyclists to animals and road hazards. It also measures how far away each one is and predicts where it’s going, so safety systems can respond earlier. It even works with video from normal cameras.</p></div>
+      <div><span class="n">03</span><h3>Small and low power</h3><p>The Core camera is smaller than a golf ball and lighter than a tennis ball. With its lens heater off, it uses less than one watt, which is less than a typical LED nightlight.</p></div>
+    </div>
+    <p class="note">Depending on the camera and what it’s looking at, SYLUX cameras can spot things more than 300 meters away. They don’t need any light or send out any signals, and they work alongside normal cameras, radar and laser sensors (LiDAR) rather than replacing them.</p>
+
+    <p class="sub">How infrared <span>compares.</span></p>
+    <table class="cmp">
+      <thead><tr><th>Technology</th><th>Good at</th><th>Limits</th></tr></thead>
+      <tbody>
+        <tr><th>Headlights</th><td>Basic light for driving.</td><td>They only reach so far, and glare from oncoming cars cuts what drivers see.</td></tr>
+        <tr><th>Normal cameras</th><td>Rich detail and color.</td><td>They struggle in complete darkness, in glare and in fog, rain or snow.</td></tr>
+        <tr><th>Radar</th><td>Works well in bad weather.</td><td>It shows less detail and has trouble picking out pedestrians.</td></tr>
+        <tr><th>LiDAR</th><td>Measures distance precisely in 3D.</td><td>Rain and fog weaken it, and it costs more and uses more power.</td></tr>
+        <tr class="ir"><th>Infrared</th><td>Works in total darkness and in daylight. It isn’t blinded by glare, and it handles fog, rain and snow better than normal cameras and LiDAR.</td><td>It can’t see color.</td></tr>
+      </tbody>
+    </table>
+    <span class="src">Comparison from SYLUX.</span>
+
+    <p class="sub">How it works, <span>in four steps.</span></p>
+    <div class="steps">
+      <div class="step"><h3>Install</h3><p>A small SYLUX camera goes into a car, a drone, a roadside unit or another safety system.</p></div>
+      <div class="step"><h3>Connect</h3><p>It plugs into a computer running CDAT right there in the car, drone or system, so it doesn’t need the internet.</p></div>
+      <div class="step"><h3>See and sort</h3><p>The camera picks up heat, and CDAT names each thing it finds, measures how far away it is and predicts its next move.</p></div>
+      <div class="step"><h3>Respond</h3><p>The system can warn the driver, help brake, guide a drone, turn on smart lighting or alert emergency crews.</p></div>
+    </div>
+    <div class="bg-line">Drivers don’t have to do anything. It all happens in the background, day and night.</div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="white" id="video">
+    <p class="label">See it in action</p>
+    <h2>Watch it <span>work.</span></h2>
+    <div class="vids">
+      <figure><video controls preload="metadata" playsinline poster="videos/sylux-drone-poster.jpg" src="videos/sylux-drone.mp4"></video><figcaption><b>Drones</b>In this SYLUX drone video, a hot pipe stands out in the infrared view at an industrial site. Later, people show up in a dark field.</figcaption></figure>
+      <figure><video controls preload="metadata" playsinline poster="videos/sylux-computex-2026-poster.jpg" src="videos/sylux-computex-2026.mp4"></video><figcaption><b>SYLUX at COMPUTEX 2026</b>This recap of SYLUX at the Taipei show includes the booth, Richard Seoane on camera and SYLUX cars on the road.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- CAMERAS -->
+  <section id="cameras">
+    <p class="label">The cameras</p>
+    <h2>Three cameras, <span>one AI.</span></h2>
+    <p class="lede">All three cameras will be at CES, and all three run CDAT. They differ in how sharp and how wide their view is, so companies can choose the one that fits their needs and budget. SYLUX offers systems from Level 2, where the car helps the driver, up to Level 5, where the car drives itself.</p>
+    <div class="cams">
+      <div class="cam"><div class="im"><img src="images/sylux-core-camera.png" alt="SYLUX Core infrared camera"></div><div class="bd"><h3>CORE</h3><p class="d">It’s the starter camera, with the basic version of CDAT. It’s made for Level 2 driver assistance and the U.S. FMVSS 127 rule.</p><dl><dt>Pixels</dt><dd>320 x 240</dd><dt>Viewing angle</dt><dd>32° or custom</dd><dt>Size (mm)</dt><dd>25.9 x 24.3 x 33.6</dd><dt>Weight</dt><dd>36 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
+      <div class="cam"><div class="im"><img src="images/sylux-plus-camera.png" alt="SYLUX Plus infrared camera"></div><div class="bd"><h3>PLUS</h3><p class="d">It has a sharper image, sees farther and is more certain about what it spots. It’s made for Level 3 driving and UN ECE rules.</p><dl><dt>Pixels</dt><dd>640 x 480</dd><dt>Viewing angle</dt><dd>45° or custom</dd><dt>Size (mm)</dt><dd>31.3 x 29.7 x 39.3</dd><dt>Weight</dt><dd>48 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
+      <div class="cam"><div class="im"><img src="images/sylux-prime-camera.png" alt="SYLUX Prime infrared camera"></div><div class="bd"><h3>PRIME</h3><p class="d">It’s the top camera, with the full version of CDAT. It’s made for Level 4 driving and the highest level of safety.</p><dl><dt>Pixels</dt><dd>1280 x 1024</dd><dt>Viewing angle</dt><dd>60° or custom</dd><dt>Size (mm)</dt><dd>35 x 35 x 45</dd><dt>Weight</dt><dd>65 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
+    </div>
+    <p class="start">Core and Plus meet car-industry quality and safety standards (AEC-Q100, ISO/TS 16949 and ASIL B). All three are sealed against high-pressure water (IPX9K) and work from -40 to 85 °C.</p>
+    <span class="src">Size is length by width by depth, without mounting ears or connector. Power is with the lens heater off. Specs from the SYLUX product overview.</span>
+  </section>
+
+  <!-- WHO IT'S FOR -->
+  <section class="white" id="uses">
+    <p class="label">Who it’s for</p>
+    <h2>Built for cars, <span>and far beyond.</span></h2>
+    <div class="solgrid" style="margin-top:24px">
+      <div>
+        <p class="lede">Car safety is at the heart of SYLUX’s business. But the same cameras can also help a rescue drone find a missing person at night or keep people safe at a busy intersection.</p>
+        <p>Other uses include police work, firefighting, power line checks, robots, motorcycles, ATVs, trucks, trains, mining and buses.</p>
+        <p class="start" style="margin:0">Companies start with the SenseLab kit. Next, they test it in their own product with help from SYLUX engineers, and then they move to production.</p>
+      </div>
+      <div class="photo"><img src="images/sylux-suv-side.jpg" alt="Black SYLUX branded SUV"></div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section id="partners">
+    <p class="label">Partners</p>
+    <h2>Working with <span>global technology partners.</span></h2>
+    <div class="pgrid"><span>NVIDIA</span><span>Qualcomm</span><span>indie Semiconductor</span><span>emotion3D</span><span>Synopsys</span><span>SL Corporation</span><span>Arcadyan</span><span>CloudFactory</span><span>JSX</span><span>Compal Electronics</span></div>
+  </section>
+
+  <section class="numbers">
+    <div class="nums">
+      <div><b>200+<small>m</small></b><span>away, CDAT can recognize a pedestrian in very dim light (0.2 lux).</span></div>
+      <div><b>&lt;5%</b><span>error when CDAT measures how far away things are.</span></div>
+      <div><b>8</b><span>patent applications filed, covering vehicle safety, infrared sensing, AI and combining sensors.</span></div>
+    </div>
+    <p class="stds">SYLUX’s technology is designed to support safety rules and ratings in the U.S., Europe and worldwide, including FMVSS 127, UNECE R152, Euro NCAP and IIHS.</p>
+    <span class="src">All figures from SYLUX.</span>
+  </section>
+
+  <div class="quote"><q>For decades, the two greatest barriers to widespread infrared adoption have been size and cost. <span>At SYLUX, we have addressed both.</span></q><small>Richard Seoane, Founding CEO and President</small></div>
+
+  <!-- STORY -->
+  <section class="white" id="story">
+    <p class="label">Our story</p>
+    <h2>It started with <span>a 2000 Cadillac.</span></h2>
+    <div class="storyp">
+      <p style="font-weight:600;color:var(--ink);font-size:17.5px">When our founding CEO, Richard Seoane, first worked with infrared technology, it was mostly used by the military. He saw that it could do much more, especially to protect people and save lives.</p>
+      <p>He went on to lead the engineering for the night vision system on the 2000 Cadillac DeVille, the world’s first infrared night vision system in a car sold to the public. It showed how infrared cameras could help drivers spot people, animals and hazards beyond their headlights.</p>
+      <p>But those early systems were big and expensive, so they stayed mostly in premium cars. We started SYLUX in 2026 to change that.</p>
+      <p>Today we pair small, low-power infrared cameras with our own AI, at a cost comparable to normal car safety cameras. Even our name says what we do. SY stands for System, and LUX stands for low or no light.</p>
+      <p>We’re powered by Compal Electronics, a global electronics maker with more than 40 years of engineering and manufacturing experience. We’re headquartered in Goleta, California, with research centers in Goleta, Timisoara and Taipei and teams across the U.S., Europe and Asia.</p>
+      <p>CES 2027 is our official CES debut as an independent company.</p>
+    </div>
+    <div class="wide">
+      <div class="photo"><img src="images/sylux-data-car.jpg" alt="Silver SYLUX branded car"></div>
+      <p class="cap">SYLUX data collection cars record day, night, bad weather and low-visibility driving in the U.S., Europe and Asia.</p>
+    </div>
+    <div class="leader">
+      <img class="hs" src="images/richard-seoane.jpg" alt="Richard Seoane, Founding CEO and President of SYLUX">
+      <div>
+        <h3 style="font-size:22px">Richard Seoane</h3>
+        <div class="role">Founding CEO and President</div>
+        <p>Richard has 33 years of experience in infrared technology and more than 31 years in the auto industry. He has worked with many of the world’s biggest carmakers, helping them take new systems from design to worldwide launch. Before SYLUX, he was a vice president at Magna and Veoneer and a general manager at Autoliv. His past roles include Vice President of Global Operations. Earlier in his career, he worked at L-3 Communications, Raytheon and Texas Instruments.</p>
+        <p style="margin:0">He’s also an inventor, with a U.S. patent for a thermal system that spots high body temperature inside a car. Richard speaks at industry events, including AutoSens, Driving Vision News and Automotive World Japan.</p>
+        <blockquote>“My ultimate goal is to see infrared technology integrated into every vehicle.”<small>Richard Seoane</small></blockquote>
+      </div>
+    </div>
+    <h3 class="teamh">The leadership team</h3>
+    <div class="team">
+      <div><img src="images/stuart-klapper.jpg" alt="Stuart Klapper"><div class="tb"><h4>Stuart Klapper</h4><div class="role">Executive Vice President, Business Development</div><p>Stuart has more than 40 years of experience in thermal sensing for cars. He led the first infrared system to reach production cars. He also held senior leadership roles at Magna, Veoneer and Autoliv.</p></div></div>
+      <div><img src="images/alex-kormos.jpg" alt="Alex Kormos"><div class="tb"><h4>Alex Kormos</h4><div class="role">Executive Vice President, Camera Engineering</div><p>Alex has more than 35 years of hands-on experience creating infrared sensing technology. His patents cover aerospace, security and car uses, and he was Director of Engineering at Magna and Veoneer.</p></div></div>
+      <div><img src="images/cosmin-gheorghiu.jpg" alt="Cosmin Gheorghiu"><div class="tb"><h4>Cosmin Gheorghiu</h4><div class="role">Chief Technology Officer, Algorithms and Applications</div><p>Cosmin has more than 20 years of experience in car vision and night vision systems. He was Director of Applications Engineering at Veoneer, and he has taken advanced vision technology from idea to production for carmakers around the world.</p></div></div>
+      <div><img src="images/leonard-magro.jpg" alt="Leonard Magro"><div class="tb"><h4>Leonard Magro</h4><div class="role">Chief Financial Officer</div><p>Leonard has more than 25 years of experience in car electronics, global manufacturing and technology. He was Regional CFO for the Americas at Veoneer, leading finance for a region with more than $350 million in yearly revenue.</p></div></div>
+    </div>
+  </section>
+
+  <!-- MEDIA CONTACT -->
+  <section class="contact dark" id="contact">
+    <p class="label">Media contact</p>
+    <h2>Interviews <span>at CES 2027.</span></h2>
+    <p class="lede">Reporters can interview Richard Seoane, Founding CEO and President, as well as SYLUX leaders and technical experts. Live demos run at the Las Vegas Convention Center, West Hall, Booth 5500, January 6 to 9.</p>
+    <p style="margin:26px 0 0;color:#fff;font-weight:600">Learn about</p>
+    <div class="topics"><span>The future of infrared sensing and AI safety</span><span>The NVIDIA DRIVE AGX Thor work</span><span>Infrared cameras for drones and self-driving systems</span><span>Why darkness is still a safety gap</span><span>Making infrared technology practical for the mass market</span><span>Richard’s path from car night vision to SYLUX</span><span>How SYLUX tackled size and cost</span><span>Why safety shouldn’t wait for regulation</span></div>
+  </section>
+
+  <!-- MULTIMEDIA -->
+  <section class="white" id="multimedia">
+    <p class="label">Multimedia</p>
+    <h2 style="font-size:34px">Photos for press.</h2>
+    <p style="color:var(--muted)">Click any image to open the full-size file.</p>
+    <p style="margin:18px 0 0"><a class="btn" href="SYLUX-CES-2027-Press-Fact-Sheet.pdf" download target="_blank">Download the press fact sheet (PDF)</a></p>
+    <div class="mm">
+      <figure><a href="images/richard-seoane-full.jpg" target="_blank"><img src="images/richard-seoane.jpg" alt="Richard Seoane, Founding CEO and President"></a><figcaption>Richard Seoane, Founding CEO and President</figcaption></figure>
+      <figure><a href="images/stuart-klapper.jpg" target="_blank"><img src="images/stuart-klapper.jpg" alt="Stuart Klapper"></a><figcaption>Stuart Klapper, EVP, Business Development</figcaption></figure>
+      <figure><a href="images/alex-kormos.jpg" target="_blank"><img src="images/alex-kormos.jpg" alt="Alex Kormos"></a><figcaption>Alex Kormos, EVP, Camera Engineering</figcaption></figure>
+      <figure><a href="images/cosmin-gheorghiu.jpg" target="_blank"><img src="images/cosmin-gheorghiu.jpg" alt="Cosmin Gheorghiu"></a><figcaption>Cosmin Gheorghiu, CTO</figcaption></figure>
+      <figure><a href="images/leonard-magro.jpg" target="_blank"><img src="images/leonard-magro.jpg" alt="Leonard Magro"></a><figcaption>Leonard Magro, CFO</figcaption></figure>
+      <figure><a href="images/sylux-team-cars.jpg" target="_blank"><img src="images/sylux-team-cars.jpg" alt="SYLUX team members with SYLUX cars"></a><figcaption>SYLUX team members with SYLUX cars</figcaption></figure>
+      <figure><a href="images/sylux-team-member-car.jpg" target="_blank"><img src="images/sylux-team-member-car.jpg" alt="A SYLUX team member at work on a SYLUX car"></a><figcaption>A SYLUX team member at work on a SYLUX car</figcaption></figure>
+      <figure><a href="images/sylux-cameras-drone-car.jpg" target="_blank"><img src="images/sylux-cameras-drone-car.jpg" alt="Core, Plus and Prime cameras"></a><figcaption>Core, Plus and Prime cameras</figcaption></figure>
+      <figure><a class="fit" href="images/sylux-core-camera.png" target="_blank"><img src="images/sylux-core-camera.png" alt="Core camera"></a><figcaption>Core camera</figcaption></figure>
+      <figure><a class="fit" href="images/sylux-plus-camera.png" target="_blank"><img src="images/sylux-plus-camera.png" alt="Plus camera"></a><figcaption>Plus camera</figcaption></figure>
+      <figure><a class="fit" href="images/sylux-prime-camera.png" target="_blank"><img src="images/sylux-prime-camera.png" alt="Prime camera"></a><figcaption>Prime camera</figcaption></figure>
+      <figure><a href="images/sylux-evaluation-kit.jpg" target="_blank"><img src="images/sylux-evaluation-kit.jpg" alt="Evaluation kit"></a><figcaption>Evaluation kit</figcaption></figure>
+      <figure><a href="images/sylux-ir-visionx-case.jpg" target="_blank"><img src="images/sylux-ir-visionx-case.jpg" alt="VisionX kit"></a><figcaption>VisionX kit</figcaption></figure>
+      <figure><a href="images/night-road-sylux-infrared.jpg" target="_blank"><img src="images/night-road-sylux-infrared.jpg" alt="Infrared view, night road"></a><figcaption>Infrared view, night road</figcaption></figure>
+      <figure><a href="images/cdat-detection-forest-road.jpg" target="_blank"><img src="images/cdat-detection-forest-road.jpg" alt="CDAT detection"></a><figcaption>CDAT detection</figcaption></figure>
+      <figure><a href="images/cdat-detection-city-street.jpg" target="_blank"><img src="images/cdat-detection-city-street.jpg" alt="CDAT detection on a city street"></a><figcaption>CDAT detection, city street</figcaption></figure>
+      <figure><a href="images/infrared-crosswalk.jpg" target="_blank"><img src="images/infrared-crosswalk.jpg" alt="Infrared view, crosswalk"></a><figcaption>Infrared view, crosswalk</figcaption></figure>
+      <figure><a href="images/infrared-tunnel-exit.jpg" target="_blank"><img src="images/infrared-tunnel-exit.jpg" alt="Infrared view, tunnel exit"></a><figcaption>Infrared view, tunnel exit</figcaption></figure>
+      <figure><a href="images/drone-infrared.jpg" target="_blank"><img src="images/drone-infrared.jpg" alt="Drone"></a><figcaption>Drone</figcaption></figure>
+      <figure><a href="images/sylux-suv-road.jpg" target="_blank"><img src="images/sylux-suv-road.jpg" alt="SYLUX data collection SUV"></a><figcaption>SYLUX data collection SUV</figcaption></figure>
+      <figure><a href="images/sylux-test-cars.jpg" target="_blank"><img src="images/sylux-test-cars.jpg" alt="SYLUX data collection cars"></a><figcaption>SYLUX data collection cars</figcaption></figure>
+      <figure><a href="images/sylux-car-vtti.jpg" target="_blank"><img src="images/sylux-car-vtti.jpg" alt="SYLUX car at the Virginia Tech Transportation Institute"></a><figcaption>SYLUX car at the Virginia Tech Transportation Institute</figcaption></figure>
+      <figure><a href="images/sylux-thermal-sensor-car.jpg" target="_blank"><img src="images/sylux-thermal-sensor-car.jpg" alt="Thermal sensor on a SYLUX car"></a><figcaption>Thermal sensor on a SYLUX car</figcaption></figure>
+      <figure><a class="fit" href="images/sylux-logo.png" target="_blank"><img src="images/sylux-logo.png" alt="SYLUX logo"></a><figcaption>SYLUX logo</figcaption></figure>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div><a href="https://www.sylux.com" target="_blank" rel="noopener"><img src="images/sylux-logo-white.png" alt="SYLUX"></a><div class="tl">Sense Beyond</div></div>
+    <div>SYLUX, Inc. · Goleta, California</div>
+  </footer>
+</div>
+</body>
+</html>
