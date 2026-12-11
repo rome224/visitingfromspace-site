@@ -195,6 +195,8 @@
   @media (max-width:640px){.cmp{font-size:13.5px}.cmp th,.cmp td{padding:9px 10px}.cmp tbody th{white-space:normal}}
   @media (max-width:380px){.team{grid-template-columns:1fr}}
 
+  .soon{display:inline-block;vertical-align:middle;margin-left:8px;font-size:11px;letter-spacing:.08em;background:var(--red);color:#fff;border-radius:999px;padding:3px 9px;font-family:"Source Sans 3",Arial,sans-serif}
+
   /* contact */
   .contact{background:radial-gradient(ellipse at 90% 0%,rgba(161,36,64,.45),rgba(161,36,64,0) 55%),var(--night)}
   .topics{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -339,9 +341,9 @@
         <p>A normal car camera wouldn’t help much, because it needs light too. SYLUX cameras, on the other hand, see body heat, so that person shows up clearly even in total darkness. SYLUX’s AI goes a step further, telling the car what the camera sees, how far away it is and which way it’s moving. All of this gives the car time to react, and that can save lives.</p>
       </div>
       <div>
-        <div class="pair"><div class="photo"><img src="images/night-road-headlights-only.jpg" alt="Dark rainy road at night lit only by headlights"></div><div class="photo"><img src="images/night-road-sylux-infrared.jpg" alt="The same road in infrared with a person detected"></div></div>
+        <div class="pair"><div class="photo"><img src="images/night-road-headlights-only.jpg" alt="Dark rainy road at night lit only by headlights"></div><div class="photo"><img src="images/ir-animal.jpg" alt="SYLUX infrared view of a deer on a dark road, detected by CDAT at 41.6 meters"></div></div>
         <div class="duo"><span>Headlights only</span><span>SYLUX infrared + CDAT</span></div>
-        <p class="cap">The same night road. Images from SYLUX.</p>
+        <p class="cap">Images from SYLUX.</p>
       </div>
     </div>
     <figure class="sizzle"><video controls preload="metadata" playsinline poster="videos/sylux-sizzle-poster.jpg" src="videos/sylux-sizzle.mp4"></video><figcaption>SYLUX in two minutes. Watch its cameras at work at night, in fog, rain and snow, in tunnels and in construction zones.</figcaption></figure>
@@ -387,8 +389,8 @@
   <section class="white" id="problem">
     <p class="label">The problem</p>
     <h2>Most U.S. pedestrian deaths <span>happen in the dark.</span></h2>
-    <div class="photo" style="margin-top:24px"><img src="images/infrared-crosswalk.jpg" alt="Infrared view of people and cyclists on a crosswalk"></div>
-    <p class="cap">People on a crosswalk, seen in infrared. Image from SYLUX.</p>
+    <div class="photo" style="margin-top:24px"><img src="images/ir-pedestrians.jpg" alt="SYLUX infrared view of a crowd of people crossing a street, each one detected"></div>
+    <p class="cap">SYLUX picks out each person in a crowd crossing the street. Image from SYLUX.</p>
     <div class="stats">
       <div><b>3 in 4</b><span>U.S. pedestrian deaths happen after dark.</span></div>
       <div><b>7,314</b><span>pedestrians were killed in U.S. traffic crashes in 2023.</span></div>
@@ -455,11 +457,11 @@
   <section id="cameras">
     <p class="label">The cameras</p>
     <h2>Three cameras, <span>one AI.</span></h2>
-    <p class="lede">All three cameras will be at CES, and all three run CDAT. They differ in how sharp and how wide their view is, so companies can choose the one that fits their needs and budget. SYLUX offers systems from Level 2, where the car helps the driver, up to Level 5, where the car drives itself.</p>
+    <p class="lede">SYLUX will showcase its Core and Plus infrared cameras at CES, with Prime coming soon. All three cameras are designed to work with SYLUX’s CDAT™ AI perception software, offering different resolutions and fields of view to meet varying performance, application, and budget requirements. SYLUX technology is designed to support a wide range of driving automation levels, from Level 2 driver assistance to Level 5 fully autonomous driving.</p>
     <div class="cams">
       <div class="cam"><div class="im"><img src="images/sylux-core-camera.png" alt="SYLUX Core infrared camera"></div><div class="bd"><h3>CORE</h3><p class="d">It’s the starter camera, with the basic version of CDAT. It’s made for Level 2 driver assistance and the U.S. FMVSS 127 rule.</p><dl><dt>Pixels</dt><dd>320 x 240</dd><dt>Viewing angle</dt><dd>32° or custom</dd><dt>Size (mm)</dt><dd>25.9 x 24.3 x 33.6</dd><dt>Weight</dt><dd>36 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
       <div class="cam"><div class="im"><img src="images/sylux-plus-camera.png" alt="SYLUX Plus infrared camera"></div><div class="bd"><h3>PLUS</h3><p class="d">It has a sharper image, sees farther and is more certain about what it spots. It’s made for Level 3 driving and UN ECE rules.</p><dl><dt>Pixels</dt><dd>640 x 480</dd><dt>Viewing angle</dt><dd>45° or custom</dd><dt>Size (mm)</dt><dd>31.3 x 29.7 x 39.3</dd><dt>Weight</dt><dd>48 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
-      <div class="cam"><div class="im"><img src="images/sylux-prime-camera.png" alt="SYLUX Prime infrared camera"></div><div class="bd"><h3>PRIME</h3><p class="d">It’s the top camera, with the full version of CDAT. It’s made for Level 4 driving and the highest level of safety.</p><dl><dt>Pixels</dt><dd>1280 x 1024</dd><dt>Viewing angle</dt><dd>60° or custom</dd><dt>Size (mm)</dt><dd>35 x 35 x 45</dd><dt>Weight</dt><dd>65 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
+      <div class="cam"><div class="im"><img src="images/sylux-prime-camera.png" alt="SYLUX Prime infrared camera"></div><div class="bd"><h3>PRIME <span class="soon">Coming soon</span></h3><p class="d">It’s the top camera, with the full version of CDAT. It’s made for Level 4 driving and the highest level of safety.</p><dl><dt>Pixels</dt><dd>1280 x 1024</dd><dt>Viewing angle</dt><dd>60° or custom</dd><dt>Size (mm)</dt><dd>35 x 35 x 45</dd><dt>Weight</dt><dd>65 g</dd><dt>Power</dt><dd>Under 1 W</dd></dl></div></div>
     </div>
     <p class="start">Core and Plus meet car-industry quality and safety standards (AEC-Q100, ISO/TS 16949 and ASIL B). All three are sealed against high-pressure water (IPX9K) and work from -40 to 85 °C.</p>
     <span class="src">Size is length by width by depth, without mounting ears or connector. Power is with the lens heater off. Specs from the SYLUX product overview.</span>
@@ -562,10 +564,12 @@
       <figure><a class="fit" href="images/sylux-prime-camera.png" target="_blank"><img src="images/sylux-prime-camera.png" alt="Prime camera"></a><figcaption>Prime camera</figcaption></figure>
       <figure><a href="images/sylux-evaluation-kit.jpg" target="_blank"><img src="images/sylux-evaluation-kit.jpg" alt="Evaluation kit"></a><figcaption>Evaluation kit</figcaption></figure>
       <figure><a href="images/sylux-ir-visionx-case.jpg" target="_blank"><img src="images/sylux-ir-visionx-case.jpg" alt="VisionX kit"></a><figcaption>VisionX kit</figcaption></figure>
-      <figure><a href="images/night-road-sylux-infrared.jpg" target="_blank"><img src="images/night-road-sylux-infrared.jpg" alt="Infrared view, night road"></a><figcaption>Infrared view, night road</figcaption></figure>
+      <figure><a href="images/ir-animal.jpg" target="_blank"><img src="images/ir-animal.jpg" alt="CDAT detection, deer on a road"></a><figcaption>CDAT detection, deer on a road</figcaption></figure>
+      <figure><a href="images/ir-city.jpg" target="_blank"><img src="images/ir-city.jpg" alt="CDAT detection, city traffic"></a><figcaption>CDAT detection, city traffic</figcaption></figure>
       <figure><a href="images/cdat-detection-forest-road.jpg" target="_blank"><img src="images/cdat-detection-forest-road.jpg" alt="CDAT detection"></a><figcaption>CDAT detection</figcaption></figure>
       <figure><a href="images/cdat-detection-city-street.jpg" target="_blank"><img src="images/cdat-detection-city-street.jpg" alt="CDAT detection on a city street"></a><figcaption>CDAT detection, city street</figcaption></figure>
-      <figure><a href="images/infrared-crosswalk.jpg" target="_blank"><img src="images/infrared-crosswalk.jpg" alt="Infrared view, crosswalk"></a><figcaption>Infrared view, crosswalk</figcaption></figure>
+      <figure><a href="images/ir-pedestrians.jpg" target="_blank"><img src="images/ir-pedestrians.jpg" alt="CDAT detection, crowd of pedestrians"></a><figcaption>CDAT detection, crowd of pedestrians</figcaption></figure>
+      <figure><a href="images/ir-2-wheeler.jpg" target="_blank"><img src="images/ir-2-wheeler.jpg" alt="CDAT detection, motorcycles and a car"></a><figcaption>CDAT detection, motorcycles and a car</figcaption></figure>
       <figure><a href="images/infrared-tunnel-exit.jpg" target="_blank"><img src="images/infrared-tunnel-exit.jpg" alt="Infrared view, tunnel exit"></a><figcaption>Infrared view, tunnel exit</figcaption></figure>
       <figure><a href="images/drone-infrared.jpg" target="_blank"><img src="images/drone-infrared.jpg" alt="Drone"></a><figcaption>Drone</figcaption></figure>
       <figure><a href="images/sylux-suv-road.jpg" target="_blank"><img src="images/sylux-suv-road.jpg" alt="SYLUX data collection SUV"></a><figcaption>SYLUX data collection SUV</figcaption></figure>
