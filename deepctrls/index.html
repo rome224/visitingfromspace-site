@@ -202,6 +202,30 @@ p+p{margin-top:12px}
  h2{font-size:24px}
  .nums .big{font-size:40px}
 }
+
+.prod .num .nt{font-family:SG,Arial;font-size:11.5px;font-weight:700;letter-spacing:.6px;color:#06090a;background:var(--g);padding:3px 8px;vertical-align:middle;margin-left:8px;position:relative;top:-4px}
+.prod.isnew{border-color:#2b5a3b}
+.prod .pic .hmg{width:100%;height:100%;display:block;background:radial-gradient(60% 80% at 50% 50%,#0f2a1a,#000 75%)}
+.booth .bd{color:#dfe7e5;font-size:14.5px}
+.who{margin-top:18px;font-weight:600;color:#0b1110 !important}
+.people{background:#0a0f10;border-top:1px solid var(--line)}
+.ppl{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.person{background:var(--panel);border:1px solid var(--line);padding:20px;display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.person img{width:110px;height:110px;object-fit:cover;object-position:top}
+.person .ti{color:var(--g2);font-family:SG,Arial;font-weight:500;font-size:13.5px;margin:4px 0 10px}
+.person p{font-size:14.5px}
+.qs{margin-top:18px;background:linear-gradient(90deg,#0f2a1a,#0d1315);border:1px solid #2b5a3b;padding:22px 24px}
+.qs ul{margin:10px 0 0 18px}
+.qs li{font-size:15px;color:#e6eeec;margin-top:6px}
+.newsl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.nl{display:block;background:#fff;border-left:4px solid #18b04f;padding:18px 20px;box-shadow:0 4px 18px rgba(10,30,20,.07);text-decoration:none}
+.nl .o{font-family:SG,Arial;font-size:12.5px;font-weight:600;color:#0d8a3c}
+.nl .h{font-family:SG,Arial;font-size:16px;font-weight:600;color:#0b1110;margin-top:6px;line-height:1.35}
+@media (max-width:640px){
+ .ppl,.newsl{grid-template-columns:1fr}
+ .person{grid-template-columns:84px 1fr;gap:14px;padding:16px}
+ .person img{width:84px;height:84px}
+}
 </style>
 </head>
 <body>
@@ -220,8 +244,6 @@ p+p{margin-top:12px}
    <h1>DeepCtrls’ AI saved one AI company enough electricity to <span class="a">power 85,000+ U.S. homes for a year.</span></h1>
    <p class="sub">How? Its AI, called PhyAI, adjusts the cooling and power in AI data centers as the servers work harder or slow down, so less energy goes to waste.</p>
    <p class="hsrc">DeepCtrls saved more than 900 million kWh at a leading AI computing infrastructure provider in 2025. The homes figure uses the U.S. Energy Information Administration’s 2024 average of 865 kWh a month per home.</p>
-   <div class="badges"><span>Backed by CATL and Aramco Ventures</span><span>World Economic Forum Technology Pioneer</span><span>2026 IDC China AI 50</span></div>
-   <p class="plus"><a href="#new">See all 4 things DeepCtrls is bringing to CES</a></p>
   </div>
   <figure class="heroimg">
    <img src="images/ai-data-center-cooling.jpg" alt="Cooling pipes and computer racks inside a data center">
@@ -237,7 +259,7 @@ p+p{margin-top:12px}
    <h2>Your cooling never stops, <span class="a">but the controls behind it struggle to keep&nbsp;up.</span></h2>
    <p class="lede">Every AI data center depends on cooling. Chillers, pumps and cooling towers run around the clock to keep those servers from overheating.</p>
    <p>Yet most of that equipment still runs on fixed settings, with each machine managed on its own. Nothing looks at the whole system, so energy gets wasted even when every machine is doing its job.</p>
-   <p>The challenge is growing. The work the servers do keeps rising and falling, and fixed settings can’t keep pace. More data centers are also cooling their chips with liquid, which brings new risks like leaks and hot spots.</p>
+   <p>The challenge is growing. The work the servers do keeps rising and falling, and fixed settings can’t keep pace. More data centers are also cooling their chips with liquid, which brings new risks like leaks.</p>
    <p>DeepCtrls built PhyAI to close that gap. It’s Physical AI, meaning it understands how real equipment behaves. PhyAI combines the laws of physics with live data from the equipment, so it can predict what the system will do next and adjust the controls in real time.</p>
   </div>
   <div>
@@ -250,21 +272,36 @@ p+p{margin-top:12px}
  <div class="wrap">
   <span class="tag">02 · What’s new at CES 2027</span>
   <h2>What DeepCtrls is <span class="a">bringing to CES.</span></h2>
-  <p class="lede">At CES 2027, DeepCtrls is putting PhyAI to work in four ways.</p>
+  <p class="lede">At CES 2027, DeepCtrls is launching two new products. It’s also showing four more ways PhyAI is already at work.</p>
   <div class="prods">
-   <div class="prod cut"><div class="pic cover"><img src="images/liquid-cooling-unit-data-center.jpg" alt="A liquid cooling unit in a data center" style="object-position:center 45%"></div>
-    <div class="body"><div class="num">01</div><h3>Smart Liquid Cooling for AI Data Centers</h3><p>It manages liquid cooling from each chip all the way to the whole building. As the computers work harder or slow down, it adjusts the cooling to match.</p></div></div>
+   <div class="prod cut isnew"><div class="pic"><img src="images/deeppod-module.jpg" alt="DeepPod module graphic from the DeepCtrls flyer"></div>
+    <div class="body"><div class="num">01 <span class="nt">New</span></div><h3>DeepPod Intelligent Infrastructure Module</h3><p>DeepPod puts computing, cooling and power in one ready-made unit that runs itself. It spots problems before they happen, and it can be delivered within two weeks.</p></div></div>
+   <div class="prod cut isnew"><div class="pic"><svg viewBox="0 0 420 178" class="hmg" role="img" aria-label="PhyAI linked to solar panels, home batteries, heat pumps and EV charging">
+     <g fill="none" stroke="#66f08a" stroke-width="1.4" opacity=".55"><path d="M210 89 L88 48"/><path d="M210 89 L88 130"/><path d="M210 89 L332 48"/><path d="M210 89 L332 130"/></g>
+     <g font-family="SG,Arial" font-size="12.5" fill="#e6eeec" text-anchor="middle">
+      <g transform="translate(60 48)"><rect x="-46" y="-22" width="92" height="44" fill="#0d1315" stroke="#2b5a3b"/><text y="5">Solar panels</text></g>
+      <g transform="translate(60 130)"><rect x="-46" y="-22" width="92" height="44" fill="#0d1315" stroke="#2b5a3b"/><text y="5">Home battery</text></g>
+      <g transform="translate(360 48)"><rect x="-46" y="-22" width="92" height="44" fill="#0d1315" stroke="#2b5a3b"/><text y="5">Heat pump</text></g>
+      <g transform="translate(360 130)"><rect x="-46" y="-22" width="92" height="44" fill="#0d1315" stroke="#2b5a3b"/><text y="5">EV charging</text></g>
+     </g>
+     <circle cx="210" cy="89" r="38" fill="#0f2a1a" stroke="#66f08a" stroke-width="2"/>
+     <text x="210" y="95" text-anchor="middle" font-family="SG,Arial" font-weight="700" font-size="17" fill="#fff">PhyAI</text>
+    </svg></div>
+    <div class="body"><div class="num">02 <span class="nt">New</span></div><h3>Home Microgrid</h3><p>Home Microgrid brings PhyAI into the home. It’s an AI system that coordinates a home’s solar panels and battery storage, and it manages heat pumps and EV charging too.</p></div></div>
+   <div class="prod cut"><div class="pic cover"><img src="images/deepchip-liquid-cooling-data-center.jpg" alt="The DeepChip controller linked to a liquid cooling unit in a data center" style="object-position:28% center"></div>
+    <div class="body"><div class="num">03</div><h3>Smart Liquid Cooling for AI Data Centers</h3><p>Its DeepChip controller manages liquid cooling from each chip all the way to the whole building. It predicts when the heat will rise and adjusts the cooling ahead of time. It also warns of leaks before they happen and shows which cabinet is at risk. In one project, DeepChip cut power use by 11.8%.</p></div></div>
    <div class="prod cut"><div class="pic"><img src="images/compute-power-coordination.jpg" alt="Compute and power coordination graphic from the DeepCtrls flyer"></div>
-    <div class="body"><div class="num">02</div><h3>Compute and Power Coordination</h3><p>It balances how much power the computers need with what’s available. It looks at power generation, the grid and stored energy.</p></div></div>
-   <div class="prod cut"><div class="pic"><img src="images/deeppod-module.jpg" alt="DeepPod module graphic from the DeepCtrls flyer"></div>
-    <div class="body"><div class="num">03</div><h3>DeepPod Intelligent Infrastructure Module</h3><p>DeepPod is a ready-made unit that runs itself. It spots problems before they happen, and it’s built to be set up fast.</p></div></div>
-   <div class="prod cut"><div class="pic cover"><img src="images/deepbot-edge-agent.jpg" alt="DeepBot Edge Agent device"></div>
-    <div class="body"><div class="num">04</div><h3>DeepBot Edge Agent</h3><p>DeepBot is a plug-in device that runs PhyAI right on site. It watches the equipment and keeps fine-tuning its settings. Traditional rule-based systems take 1 to 3 months to set up. DeepBot just plugs in and is ready in 1 to 2 days.</p></div></div>
+    <div class="body"><div class="num">04</div><h3>Compute and Power Coordination</h3><p>It balances how much power the computers need with what’s available. It looks at power generation, the grid and stored energy.</p></div></div>
+   <div class="prod cut"><div class="pic" style="background:#0d141a"><img src="images/deepbot-edge-agent-device.jpg" alt="DeepBot Edge Agent device"></div>
+    <div class="body"><div class="num">05</div><h3>DeepBot Edge Agent</h3><p>DeepBot is a plug-in device that runs PhyAI right on site. Traditional rule-based systems take 1 to 3 months to set up, but DeepBot is ready in 1 to 2 days. At Hive Energy Technology, it cut energy use by 12%, and it pays for itself in less than 2 years.</p></div></div>
+   <div class="prod cut"><div class="pic cover"><img src="images/deepsys-control-system.jpg" alt="The DeepCtrls AI control system screen for a cooling plant"></div>
+    <div class="body"><div class="num">06</div><h3>DeepSYS System Optimization Agent</h3><p>DeepSYS runs whole systems, like a building’s heating and cooling or its compressed air. It finds the setup that uses the least total energy while staying within safety limits. With one click, teams can compare it with normal operation and see the savings within 10 minutes.</p></div></div>
   </div>
   <div class="booth cut">
    <div class="t">
     <h3>See it at Booth 40367</h3>
     <div class="w">LVCC South Hall 3 · January 6 to 9, 2027</div>
+    <p class="bd">Stop by for product demos and technical briefings during the show.</p>
    </div>
    <img src="images/deepctrls-booth-ces-2027.jpg" alt="DeepCtrls booth design from its CES 2027 flyer">
   </div>
@@ -275,13 +312,13 @@ p+p{margin-top:12px}
  <div class="wrap">
   <span class="tag">03 · Why it matters</span>
   <h2>It’s already <span class="a">saving real energy.</span></h2>
-  <p class="lede">Here’s what DeepCtrls has delivered so far.</p>
+  <p class="lede">Here’s what it has delivered for some of the biggest names in tech.</p>
   <div class="stats">
-   <div class="stat"><div class="big">12%</div><p>less energy used at Hive Energy Technology after it added DeepBot. That’s 1.7 million kWh of electricity saved every year.</p></div>
-   <div class="stat"><div class="big">16%</div><p>less energy for liquid cooling in a DeepCtrls test project. Temperatures usually stayed within half a degree Celsius of the target.</p></div>
-   <div class="stat"><div class="big">&lt;2<small>years</small></div><p>for DeepBot to pay for itself in savings. Traditional rule-based systems take 3 to 5 years.</p></div>
+   <div class="stat"><div class="big">15.52%</div><p>energy savings at Tencent’s Qingyuan Qingxin Cloud Data Center, where DeepCtrls runs the energy-saving controls.</p></div>
+   <div class="stat"><div class="big">24%+</div><p>less energy for heating and cooling at the National Supercomputing Center in Wuxi. That saves more than 4 million kWh a year.</p></div>
+   <div class="stat"><div class="big">4,240<small>tons</small></div><p>of carbon emissions cut each year at a ByteDance data center. That’s as much carbon as more than 130,000 trees would absorb.</p></div>
   </div>
-  <p class="src">The 12% and payback figures are from DeepCtrls’ DeepBot page, and 16% is from its DeepChip page.</p>
+  <p class="who">Customers include TSMC, NVIDIA, CATL, LG, Foxconn, Tencent and ByteDance.</p>
  </div>
 </section>
 
@@ -291,9 +328,9 @@ p+p{margin-top:12px}
   <h2>Why it’s <span class="a">different.</span></h2>
   <div class="feats">
    <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg></div><h3>Decisions you can explain</h3><p>Many other control tools run online and give little reason for what they do. PhyAI is built on how the equipment really works, so the people running a data center can see why it makes each choice.</p></div>
-   <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Millions of options in minutes</h3><p>It can test millions of ways to run the equipment in under two minutes. Then it picks the best one.</p></div>
+   <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Millions of options in minutes</h3><p>It can test millions of ways to run the equipment in under two minutes, then pick the best one. Its models of the equipment are accurate to within 3%, so that choice holds up in real life.</p></div>
    <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Works even offline</h3><p>Because DeepBot runs PhyAI on site, it keeps working even when the internet is down. Tools that run online need the internet to work.</p></div>
-   <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Runs itself, safely</h3><p>PhyAI keeps adjusting the equipment by itself. It does this while keeping the whole system safe and reliable.</p></div>
+   <div class="feat"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Runs itself, safely</h3><p>PhyAI keeps adjusting the equipment by itself while keeping the whole system safe. In a test at the Infinaxis data center, the international testing firm NV5 Mission Critical staged equipment failures. Temperature and humidity stayed within the required limits the whole time.</p></div>
   </div>
  </div>
 </section>
@@ -321,9 +358,9 @@ p+p{margin-top:12px}
   <div class="nums">
    <div><div class="big">390+</div><div class="l">customers</div></div>
    <div><div class="big">110+</div><div class="l">patents and IP rights</div></div>
-   <div><div class="big">300,000+</div><div class="l">connected devices</div></div>
+   <div><div class="big">200+</div><div class="l">physics-based equipment models</div></div>
   </div>
-  <p class="src">Figures from the DeepCtrls CES 2027 flyer.</p>
+  <p class="src">Figures from DeepCtrls.</p>
  </div>
 </section>
 
@@ -333,28 +370,45 @@ p+p{margin-top:12px}
   <h2>It started in 2018 <span class="a">with PhyAI.</span></h2>
   <div class="cols">
    <div>
-    <p class="firstp">We founded DeepCtrls and started building PhyAI that same year.</p>
+    <p class="firstp">We founded DeepCtrls and started building PhyAI that same year, making us one of the earliest teams in the world dedicated to Physical AI research.</p>
     <p>Over the next four years, we turned PhyAI into real products. By 2023, those products were at work in more factories and public sites, with early funding from leading investors behind us.</p>
     <p>In 2024, we took the next step. We built a lineup of AI agents, which are tools that do jobs on their own, and we moved into data centers and markets around the world.</p>
    </div>
    <div>
-    <p>That growth continued in 2026, when we raised a Series B+ funding round.</p>
-    <p>Behind it all is a core team from places like Tsinghua University, Lawrence Berkeley National Laboratory and Tencent. Together, we now serve customers in China, Southeast Asia, the Middle East and North America.</p>
+    <p>That growth continued in 2026. CATL led our Series B+ funding round, with a strategic investment from Aramco Ventures. They joined earlier backers like Tencent Investment and Sequoia China. That same year, the World Economic Forum named us one of 100 Technology Pioneers worldwide.</p>
+    <p>Behind it all is a core team from places like Tsinghua University, Lawrence Berkeley National Laboratory and Tencent. Together, we now serve customers in China, Southeast Asia, the Middle East and North America, with a footprint that includes Los Angeles and Orlando.</p>
     <p><strong style="color:#0b1110">Next, we’re bringing PhyAI to CES 2027.</strong></p>
    </div>
   </div>
  </div>
 </section>
 
+<section class="people">
+ <div class="wrap">
+  <span class="tag">07 · Who to interview</span>
+  <h2>Meet the people <span class="a">behind PhyAI.</span></h2>
+  <div class="ppl">
+   <div class="person cut"><img src="images/li-hui-founder-ceo.jpg" alt="Li Hui, Founder, Chairman and CEO of DeepCtrls">
+    <div><h3>Li Hui</h3><div class="ti">Founder, Chairman and CEO</div><p>Li Hui was a Senior Scientist at the U.S. Lawrence Berkeley National Laboratory before he founded DeepCtrls. He earned his Ph.D. at Tsinghua University and holds more than 40 invention patents. He has won the U.S. AEE National Energy Efficiency Project Award, and Forbes China named him a 2025 Sci-Tech Innovation Figure.</p></div></div>
+   <div class="person cut"><img src="images/yuxin-zhang-coo.jpg" alt="Yuxin Zhang, Partner and COO of DeepCtrls">
+    <div><h3>Yuxin Zhang</h3><div class="ti">Partner and Chief Operating Officer</div><p>Yuxin Zhang leads DeepCtrls’ operations and strategy. Before joining, she worked at Tencent Investment, SoftBank China and a Big Four consulting firm. She has worked on more than 10 climate investments and advised several Fortune 500 companies.</p></div></div>
+  </div>
+ </div>
+</section>
+
 <section class="light">
  <div class="wrap">
-  <span class="tag">07 · Multimedia</span>
+  <span class="tag">08 · Multimedia</span>
   <h2>Photos <span class="a">for press.</span></h2>
   <p>Click any image to open the full-size file.</p>
   <a class="btn" href="DeepCtrls-CES-2027-Press-Fact-Sheet.pdf" download>Download the press fact sheet (PDF)</a>
   <div class="mm">
    <a href="images/deepchip-liquid-cooling-data-center.jpg" target="_blank"><div class="t"><img src="images/deepchip-liquid-cooling-data-center.jpg" alt="DeepCtrls AI module and liquid cooling unit in a data center"></div><div class="l">AI module and liquid cooling unit in a data center</div></a>
-   <a href="images/deepbot-edge-agent.jpg" target="_blank"><div class="t"><img src="images/deepbot-edge-agent.jpg" alt="DeepBot Edge Agent"></div><div class="l">DeepBot Edge Agent</div></a>
+   <a href="images/deepbot-edge-agent-device.jpg" target="_blank"><div class="t"><img src="images/deepbot-edge-agent-device.jpg" alt="DeepBot Edge Agent"></div><div class="l">DeepBot Edge Agent</div></a>
+   <a href="images/deepsys-control-system.jpg" target="_blank"><div class="t"><img src="images/deepsys-control-system.jpg" alt="DeepCtrls AI control system screen"></div><div class="l">DeepSYS control system screen</div></a>
+   <a href="images/li-hui-founder-ceo.jpg" target="_blank"><div class="t"><img src="images/li-hui-founder-ceo.jpg" alt="Li Hui" style="object-position:top"></div><div class="l">Li Hui, Founder, Chairman and CEO</div></a>
+   <a href="images/yuxin-zhang-coo.jpg" target="_blank"><div class="t"><img src="images/yuxin-zhang-coo.jpg" alt="Yuxin Zhang" style="object-position:top"></div><div class="l">Yuxin Zhang, Partner and COO</div></a>
+   <a href="images/deepctrls-brochure-cover.jpg" target="_blank"><div class="t"><img src="images/deepctrls-brochure-cover.jpg" alt="DeepCtrls brochure cover" style="object-position:top"></div><div class="l">DeepCtrls brochure cover</div></a>
    <a href="images/deepctrls-booth-ces-2027.jpg" target="_blank"><div class="t"><img src="images/deepctrls-booth-ces-2027.jpg" alt="DeepCtrls booth design"></div><div class="l">Booth 40367 design</div></a>
    <a href="images/ai-data-center-cooling.jpg" target="_blank"><div class="t"><img src="images/ai-data-center-cooling.jpg" alt="Inside a data center"></div><div class="l">Inside a data center</div></a>
    <a href="images/compute-power-coordination.jpg" target="_blank"><div class="t fit"><img src="images/compute-power-coordination.jpg" alt="Compute and Power Coordination graphic"></div><div class="l">Compute and Power Coordination</div></a>
