@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/hellospace/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hello Space at CES 2027 · Press Page</title>
+<meta name="description" content="At CES 2027, check out the e-bike you never have to plug in. Hello Space, LVCC South Hall 2, Booth 35266.">
+<style>
+@font-face{font-family:Unb;src:url("fonts/sora-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Unb;src:url("fonts/sora-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Unb;src:url("fonts/sora-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Ins;src:url("fonts/instrument-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Ins;src:url("fonts/instrument-sans-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Ins;src:url("fonts/instrument-sans-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Ins;src:url("fonts/instrument-sans-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:JBM;src:url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:JBM;src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+:root{--vi:#8b5cf6;--vid:#6d28d9;--grad:linear-gradient(100deg,#22d3ff,#8b5cf6);--paper:#f6f5ff;--white:#fff;--ink:#0e0d1c;--mute:#5a5e6c;--line:#d6d9e0;--ind:#060c22;--ind2:#0e1a40;--iline:#22305e;--itxt:#c5cde8;--cy:#22d3ff;--cyd:#0a7fae}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:#dfe2e8;font-family:Ins,Arial,sans-serif;color:#2b2d3a;font-size:16.5px;line-height:1.62}
+img{max-width:100%;display:block}
+a{color:inherit}
+.mono{font-family:JBM,ui-monospace,Menlo,monospace}
+.page{max-width:960px;margin:28px auto;background:var(--paper);box-shadow:0 24px 60px rgba(14,13,28,.22);overflow:hidden}
+h1,h2,h3{font-family:Unb,Arial,sans-serif;color:var(--ink);font-weight:700}
+h2{font-size:31px;line-height:1.18;letter-spacing:-.8px;margin-bottom:18px}
+h3{font-size:16px;line-height:1.3;letter-spacing:-.1px}
+p+p{margin-top:12px}
+mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139,92,246,.5) 100%);background-size:100% 100%;color:inherit;padding:0 2px}
+.ch:not(.dark) mark{background:linear-gradient(180deg,transparent 58%,transparent 58%),linear-gradient(90deg,rgba(34,211,255,.6),rgba(139,92,246,.45));background-size:100% 100%,100% 40%;background-position:0 0,0 92%;background-repeat:no-repeat}
+.dark mark{background:none;color:var(--cy);padding:0}
+/* chapters */
+.ch{display:grid;grid-template-columns:150px 1fr;gap:36px;padding:70px 56px;border-top:1px solid #e4e0f7;background-color:var(--paper);background-image:radial-gradient(circle at 100% 0%,rgba(139,92,246,.16),transparent 40%),radial-gradient(circle at 0% 100%,rgba(34,211,255,.14),transparent 42%)}
+.rail{position:relative}
+.rail .num{font-family:Unb,Arial;font-weight:700;font-size:56px;line-height:1;letter-spacing:-2px;background:linear-gradient(135deg,#0ab4e6,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rail .lab{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--mute);margin-top:12px;line-height:1.5;border-top:2px solid;border-image:var(--grad) 1;padding-top:10px;max-width:130px}
+.dark{background-color:var(--ind);color:var(--itxt);background-image:url("images/planet.svg"),radial-gradient(ellipse at 92% 0%,rgba(34,211,255,.20),transparent 48%),radial-gradient(ellipse at 10% 95%,rgba(192,38,211,.14),transparent 50%),radial-gradient(ellipse at 0% 100%,rgba(139,92,246,.22),transparent 60%),radial-gradient(1.2px 1.2px at 30px 40px,rgba(255,255,255,.55),transparent 60%),radial-gradient(1px 1px at 150px 120px,rgba(255,255,255,.4),transparent 60%),radial-gradient(1.4px 1.4px at 90px 200px,rgba(34,211,255,.55),transparent 60%),radial-gradient(1px 1px at 210px 60px,rgba(255,255,255,.35),transparent 60%);background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,repeat,repeat,repeat,repeat;background-position:calc(100% + 330px) -340px,0 0,0 0,0 0,0 0,0 0,0 0,0 0;background-size:520px 520px,100% 100%,100% 100%,100% 100%,240px 240px,240px 240px,240px 240px,240px 240px;position:relative}
+.dark.ch:before{content:"";position:absolute;inset:0;background:url("images/stars-tile.svg");background-size:480px 480px;opacity:.5;pointer-events:none}
+.dark.ch>*{position:relative;z-index:1}
+.dark.ch{border-top:0}
+.dark h2,.dark h3{color:#fff}
+.dark .rail .num{background:linear-gradient(135deg,#22d3ff,#b18cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dark .rail .lab{color:#c4bff0}
+.lede{font-size:17.5px;max-width:640px}
+.punch{font-family:Unb,Arial;font-weight:500;font-size:17px;color:var(--ink);margin-top:18px !important;letter-spacing:-.2px}
+/* top bar */
+.top{background:url("images/stars-tile.svg"),radial-gradient(ellipse at 85% 0%,rgba(139,92,246,.22),transparent 60%),linear-gradient(120deg,#050b20 0%,#0b1a45 60%,#2a1a6e 100%);background-size:480px 480px,100% 100%,100% 100%;display:flex;justify-content:space-between;align-items:center;padding:20px 56px;gap:18px;border-bottom:3px solid;border-image:var(--grad) 1}
+.top .logo img{height:32px;width:auto}
+.where{display:flex;align-items:stretch;border:1.5px solid rgba(255,255,255,.7)}
+.where .d{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#d8ccff;padding:8px 14px;line-height:1.45;border-right:1.5px solid rgba(255,255,255,.7)}
+.where .b{font-family:Unb,Arial;font-weight:600;font-size:19px;color:#fff;padding:8px 16px;display:flex;flex-direction:column;justify-content:center;line-height:1.1;background:linear-gradient(100deg,#0ab4e6,#7c3aed)}
+.where .b small{font-family:JBM,monospace;font-weight:500;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:3px}
+/* hero */
+.hero{position:relative;background:var(--ind);overflow:hidden}
+.hero>img.bg{display:block;width:100%;height:600px;object-fit:cover;object-position:50% 42%}
+.hero{background-image:url("images/planet.svg"),url("images/stars-tile.svg"),radial-gradient(ellipse at 20% 100%,rgba(192,38,211,.14),transparent 50%),radial-gradient(ellipse at 100% 100%,rgba(139,92,246,.28),transparent 55%),radial-gradient(ellipse at 0% 90%,rgba(34,211,255,.2),transparent 45%);background-size:560px 560px,480px 480px,100% 100%,100% 100%,100% 100%;background-repeat:no-repeat,repeat,no-repeat,no-repeat,no-repeat;background-position:calc(100% + 200px) calc(100% + 330px),0 0,0 0,0 0,0 0}
+.hero:after{content:"";position:absolute;left:0;right:0;top:330px;height:271px;background:linear-gradient(180deg,rgba(6,12,34,0) 0%,rgba(6,12,34,.7) 55%,rgba(6,12,34,1) 100%);pointer-events:none}
+.hin{position:relative;z-index:2;width:100%;padding:0 56px 46px;margin-top:-118px}
+.hero h1{color:#fff;font-size:52px;line-height:1.08;letter-spacing:-1.6px;max-width:820px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1 mark{background:none;color:var(--cy);padding:0}
+.glow{display:flex;align-items:center;gap:14px;margin:20px 0 18px}
+.glow i{display:block;width:150px;height:3px;background:var(--grad);box-shadow:0 0 16px 2px rgba(34,211,255,.6),0 0 22px 4px rgba(139,92,246,.4)}
+.glow span{font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:#a9a4dc}
+.hrow{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start}
+.hero .sub{font-size:18.5px;color:#dcd9f5;max-width:520px}
+.hero .sub b{color:#fff}
+.relay{position:relative;width:300px;background:rgba(8,18,48,.78);box-shadow:0 0 30px rgba(139,92,246,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(34,211,255,.45);padding:16px 18px;color:#fff}
+.relay .rt{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--cy);margin-bottom:12px;display:flex;justify-content:space-between}
+.bat+.bat{margin-top:12px}
+.bat .nm{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#bcb8e6}
+.bar{height:12px;border:1px solid rgba(255,255,255,.5);margin:5px 0 4px;position:relative;padding:2px}
+.bar i{display:block;height:100%;background:var(--grad);box-shadow:0 0 12px rgba(34,211,255,.8);width:92%;animation:relayA 12s ease-in-out infinite}
+.bat.b .bar i{animation-delay:-6s}
+.st{position:relative;display:block;height:20px;font-size:13.5px}
+.st em{position:absolute;left:0;top:0;font-style:normal;white-space:nowrap}
+.st .s1{animation:lab1 12s linear infinite}
+.st .s2{animation:lab2 12s linear infinite}
+.bat.b .st em{animation-delay:-6s}
+@keyframes relayA{0%{width:92%}44%{width:16%}50%{width:16%}94%{width:92%}100%{width:92%}}
+@keyframes lab1{0%,45%{opacity:1}49%,95%{opacity:0}99%,100%{opacity:1}}
+@keyframes lab2{0%,45%{opacity:0}49%,95%{opacity:1}99%,100%{opacity:0}}
+/* intro */
+.intro{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:start}
+.porthole{position:relative;width:310px;height:310px;margin:10px auto 0}
+.ring{position:absolute;inset:22px;border-radius:50%;padding:6px;background:conic-gradient(from 200deg,#22d3ff,#8b5cf6,#22d3ff);box-shadow:0 0 40px rgba(139,92,246,.45)}
+.ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--paper)}
+.orbit{position:absolute;inset:0;border:1.5px dashed rgba(124,58,237,.45);border-radius:50%;animation:spin 26s linear infinite}
+.orbit i{position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--grad);box-shadow:0 0 14px rgba(34,211,255,.9)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);white-space:nowrap;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#fff;background:linear-gradient(100deg,#0ab4e6,#7c3aed);padding:6px 12px;box-shadow:0 6px 18px rgba(124,58,237,.35)}
+/* what's new */
+.rows{margin-top:26px;border-top:1px solid var(--iline)}
+.row{display:grid;grid-template-columns:54px 1fr 1.25fr;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--iline)}
+.row .i{font-family:Unb,Arial;font-weight:700;color:var(--cy);font-size:20px}
+.row h3{font-size:17px}
+.row h3 small{display:inline-block;font-family:JBM,monospace;font-weight:500;font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;color:#fff;background:linear-gradient(100deg,#0ab4e6,#7c3aed);padding:2px 7px;margin-left:8px;vertical-align:3px}
+.row p{font-size:15.5px;color:#d6d3f2}
+.pass{margin-top:30px;display:grid;grid-template-columns:1fr 230px;background:var(--white);color:var(--ink);box-shadow:0 0 40px rgba(34,211,255,.25),0 0 60px rgba(139,92,246,.25);border-top:5px solid;border-image:var(--grad) 1}
+.pmain{padding:24px 26px}
+.pk{font-family:JBM,monospace;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--cyd);display:flex;justify-content:space-between}
+.pgrid{display:grid;grid-template-columns:1.3fr .8fr 1.2fr;gap:16px;margin:14px 0 14px;border-top:1px dashed #b8bccb;border-bottom:1px dashed #b8bccb;padding:14px 0}
+.pgrid small{display:block;font-family:JBM,monospace;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute)}
+.pgrid b{font-family:Unb,Arial;font-weight:600;font-size:17px;line-height:1.25}
+.pmain p{font-size:15.5px;color:#3a3d4b}
+.pstub{border-left:2px dashed #b8bccb;padding:24px 22px;background:linear-gradient(160deg,#e6f9ff,#efe8ff);position:relative}
+.pstub:before,.pstub:after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:var(--ind)}
+.pstub:before{top:-10px}.pstub:after{bottom:-10px}
+.pstub small{display:block;font-family:JBM,monospace;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.pstub b{display:block;font-size:15.5px;line-height:1.3}
+.pstub>span{display:block;font-size:13.5px;color:var(--mute);margin-bottom:12px;line-height:1.35}
+/* why */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;border-top:3px solid;border-image:var(--grad) 1;border-bottom:1px solid var(--line);background:rgba(255,255,255,.65)}
+.stat{padding:22px 20px 22px 18px}
+.stat+.stat{padding-left:20px;border-left:1px solid var(--line)}
+.stat .big{font-family:Unb,Arial;font-weight:700;font-size:42px;line-height:1;color:var(--vid);letter-spacing:-1.5px}
+.stat p{font-size:14.5px;margin-top:12px;color:var(--mute)}
+.ex{margin-top:30px;max-width:640px}
+.track{margin-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative;padding-top:34px}
+.track:before{content:"";position:absolute;left:8px;right:8px;top:9px;height:2px;background:repeating-linear-gradient(90deg,var(--vi) 0 10px,transparent 10px 16px)}
+.stop{position:relative}
+.stop:before{content:"";position:absolute;top:-33px;left:0;width:18px;height:18px;background:var(--grad);box-shadow:0 0 12px rgba(139,92,246,.5)}
+.stop b{display:block;font-family:JBM,monospace;font-weight:500;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:var(--vid);margin-bottom:6px}
+.stop>span{font-size:15px}
+/* features */
+.ch.wide{grid-template-columns:1fr;gap:8px}
+.ch.wide .rail{display:flex;align-items:baseline;gap:16px}
+.ch.wide .rail .lab{margin:0;border:0;padding:0;max-width:none}
+.fgrid{display:grid;grid-template-columns:270px 1fr;gap:22px;margin-top:24px;align-items:stretch}
+.fgrid .ph{display:flex}
+.fgrid .ph .cham{flex:1;display:flex}
+.flist{display:flex;flex-direction:column;gap:10px}
+.hud{position:relative;padding:14px}
+.cham{padding:3px;background:var(--grad);clip-path:polygon(28px 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%,0 28px);filter:drop-shadow(0 0 18px rgba(139,92,246,.5))}
+.cham img{width:100%;height:100%;min-height:380px;object-fit:cover;clip-path:polygon(27px 0,100% 0,100% calc(100% - 27px),calc(100% - 27px) 100%,0 100%,0 27px)}
+.hud b{position:absolute;width:22px;height:22px;border-color:var(--cy);border-style:solid;border-width:0}
+.hud .c1{top:0;left:0;border-top-width:2px;border-left-width:2px}.hud .c2{top:0;right:0;border-top-width:2px;border-right-width:2px}.hud .c3{bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}.hud .c4{bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
+.hud .chip{bottom:30px}
+.flist>div{flex:1;padding:15px 18px;border:1px solid var(--iline);background:linear-gradient(100deg,rgba(34,211,255,.07),rgba(139,92,246,.12));display:grid;grid-template-columns:190px 1fr;gap:4px 22px;grid-template-rows:auto 1fr;align-content:center}
+.flist h3{align-self:start}
+.flist .i{grid-column:1;grid-row:1}
+.flist h3{grid-column:1;grid-row:2}
+.flist p{grid-column:2;grid-row:1 / span 2;align-self:center}
+.flist .i{font-family:Unb,Arial;font-weight:700;font-size:15px;color:#b18cff}
+.flist h3{font-size:16px;margin-bottom:0}
+.flist p{font-size:14.6px;color:#d6d3f2}
+/* partners */
+.pgrid2{display:grid;grid-template-columns:1fr 1.2fr;gap:0;margin-top:24px;border:1.5px solid var(--ink);background:var(--white);box-shadow:8px 8px 0 rgba(139,92,246,.25)}
+.pcell{padding:24px 24px}
+.pcell+.pcell{border-left:1.5px solid var(--ink)}
+.pcell .k{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cyd)}
+.pcell .yr{font-family:Unb,Arial;font-weight:700;font-size:44px;line-height:1;color:var(--vid);margin:8px 0 12px;letter-spacing:-1px}
+.pcell h3{margin:8px 0 10px}
+.pcell p{font-size:15.3px}
+.fit{margin-top:22px;font-size:15.8px;max-width:700px}
+.uses{margin-top:16px;display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);background:var(--white);width:fit-content;max-width:100%}
+.uses b{font-family:JBM,monospace;font-weight:500;font-size:11.5px;letter-spacing:1.4px;text-transform:uppercase;background:linear-gradient(100deg,#0ab4e6,#7c3aed);color:#fff;padding:9px 14px;display:flex;align-items:center}
+.uses>span{padding:8px 14px;font-weight:600;font-size:14.5px;border-left:1px solid var(--line);color:var(--ink)}
+/* partners v2 */
+.ptn{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;margin-top:26px}
+.ptn1,.ptn2{padding:26px 24px;position:relative}
+.ptn1{background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);color:#ddd8ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
+.ptn1 h3{color:#fff}
+.ptn2{background:#fff;border:2px solid transparent;background-image:linear-gradient(#fff,#fff),var(--grad);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 14px 40px rgba(124,58,237,.15)}
+.ptn .k{font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cy)}
+.ptn2 .k{color:var(--cyd)}
+.ptn .yr{font-family:Unb,Arial;font-weight:700;font-size:46px;line-height:1;letter-spacing:-1.5px;margin:8px 0 12px;color:#fff}
+.ptn2 .yr{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ptn h3{margin-bottom:10px;font-size:17px}
+.ptn p{font-size:15.2px}
+.facts3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.facts3>div{background:rgba(255,255,255,.75);border-top:3px solid;border-image:var(--grad) 1;padding:16px 16px 14px;box-shadow:0 6px 18px rgba(124,58,237,.08)}
+.fk{display:block;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--vid);margin-bottom:8px}
+.facts3 p{font-size:14.8px}
+.usegrid{display:grid;grid-template-columns:auto repeat(4,1fr);gap:12px;margin-top:22px;align-items:stretch}
+.ul{display:flex;align-items:center;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--ink);padding-right:4px}
+.ut{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #e1dcf6;padding:12px 12px}
+.ut svg{flex:none;width:34px;height:34px;padding:7px;background:var(--grad);stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ut b{font-size:14px;line-height:1.25;color:var(--ink)}
+/* v3 components */
+.booth2{margin-top:30px;display:grid;grid-template-columns:auto 1fr 250px;border:2px solid transparent;background-image:linear-gradient(#0b1638,#0b1638),var(--grad);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 0 40px rgba(139,92,246,.35)}
+.bnum{background:var(--grad);padding:22px 26px;display:flex;flex-direction:column;justify-content:center;color:#fff}
+.bnum small{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.9}
+.bnum b{font-family:Unb,Arial;font-weight:700;font-size:44px;line-height:1;letter-spacing:-1.5px}
+.binfo{padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
+.bwhere{font-family:Unb,Arial;font-weight:700;font-size:17px;color:#fff;margin-bottom:8px}
+.binfo p{font-size:15.3px;color:#d6d3f2}
+.bmeet{padding:20px 22px;border-left:1px solid var(--iline);display:flex;flex-direction:column;justify-content:center;gap:12px}
+.bmeet small{font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:#b18cff}
+.pp{display:flex;align-items:center;gap:12px}
+.av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:Unb,Arial;font-weight:700;font-size:13px;color:#fff}
+.pp b{display:block;color:#fff;font-size:14.5px;line-height:1.25}
+.pp em{display:block;font-style:normal;font-size:12.8px;color:#b9b5e0;line-height:1.3}
+.bento{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:26px}
+.sb{background:#fff;padding:22px;box-shadow:0 10px 30px rgba(124,58,237,.10);border:1px solid #e6e1fa;display:flex;gap:16px;align-items:flex-start}
+.sb.big1{grid-row:span 2;flex-direction:column;justify-content:center;background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);border:0;color:#ddd8ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
+.sic{flex:none;width:44px;height:44px;background:var(--grad);display:flex;align-items:center;justify-content:center}
+.sic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sb .big{font-family:Unb,Arial;font-weight:700;font-size:40px;line-height:1;letter-spacing:-1.5px;color:var(--vid)}
+.sb.big1 .big{font-size:64px;color:#fff;margin-top:8px}
+.sb p{font-size:14.8px;margin-top:8px;color:var(--mute)}
+.sb.big1 p{font-size:16px;color:#ddd8ff;margin-top:12px}
+.steps3{display:grid;grid-template-columns:1fr 44px 1fr 44px 1fr;gap:8px;margin-top:26px;align-items:start}
+.st3 .n3{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--grad);color:#fff;font-family:Unb,Arial;font-weight:700;font-size:19px;box-shadow:0 6px 18px rgba(124,58,237,.35);margin-bottom:12px}
+.st3 b{display:block;font-family:Unb,Arial;font-weight:700;font-size:15.5px;color:var(--ink);margin-bottom:6px}
+.st3 .tx{font-size:15px}
+.ar3{padding-top:10px}
+.ar3 svg{width:40px;height:24px;stroke:var(--vi);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.biz{display:grid;grid-template-columns:1.35fr 1fr;margin-top:18px;background:#fff;border:1px solid #e6e1fa;box-shadow:0 10px 30px rgba(124,58,237,.10)}
+.bizt{padding:22px 24px;border-top:3px solid;border-image:var(--grad) 1}
+.bizt p{font-size:15.3px}
+.bizm{padding:20px 22px;background:linear-gradient(160deg,#f1fbff,#f3ecff);display:flex;flex-direction:column;gap:10px}
+.bizm small{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:var(--vid)}
+.bizm .ut{padding:8px 10px}
+.tline{position:relative;margin-top:24px;padding:4px 0}
+.tline:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:linear-gradient(180deg,#22d3ff,#8b5cf6)}
+.tl2{position:relative;width:50%;padding:0 34px 18px}
+.tl2.l{left:0;text-align:right}
+.tl2.r{margin-left:50%}
+.tl2 .dot{position:absolute;top:14px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--vi);z-index:1}
+.tl2.l .dot{right:-8px}.tl2.r .dot{left:-8px}
+.tl2.now .dot{background:var(--grad);border-color:#fff;box-shadow:0 0 0 3px var(--vi),0 0 16px rgba(139,92,246,.7)}
+.tc{background:#fff;border:1px solid #e6e1fa;padding:14px 16px;box-shadow:0 8px 22px rgba(124,58,237,.08);display:inline-block;text-align:left;max-width:100%}
+.tl2 + .tl2{margin-top:-46px}
+.tc b{display:block;font-family:Unb,Arial;font-weight:700;font-size:20px;letter-spacing:-.5px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px}
+.tc p{font-size:14.8px}
+.tl2.now .tc{background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);border:0}
+.tl2.now .tc b{background:none;color:var(--cy);-webkit-text-fill-color:var(--cy)}
+.tl2.now .tc p{color:#fff;font-weight:600}
+.founder{display:grid;grid-template-columns:240px 1fr;gap:34px;align-items:start}
+.fline{width:90px;height:3px;background:var(--grad);box-shadow:0 0 14px rgba(34,211,255,.6);margin-top:4px}
+/* power trainer */
+.pt{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;margin-top:28px}
+.ptwrap{position:relative;padding:0 16px 16px 0;margin-top:8px}
+.ptback{position:absolute;left:16px;top:16px;right:0;bottom:0;background:var(--grad);box-shadow:0 0 50px rgba(139,92,246,.5)}
+.ptpic{position:relative;background:#fff;padding:14px;transform:rotate(-1.5deg)}
+.badge{position:absolute;top:-12px;right:4px;z-index:2;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink);background:#fff;border:2px solid var(--ink);padding:5px 10px;transform:rotate(3deg);box-shadow:4px 4px 0 var(--cy)}
+.specs{margin-top:18px;border-top:1px solid var(--iline)}
+.specs div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--iline);font-size:15px}
+.specs dt{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:#a9a4dc;padding-top:3px}
+.specs dd{color:#fff;font-weight:600}
+.forwho{margin-top:16px;font-size:15px}
+.forwho b{color:#fff}
+/* numbers */
+.numbers{background:linear-gradient(100deg,#0ab4e6,#7c3aed);padding:0 56px;display:grid;grid-template-columns:repeat(3,1fr)}
+.numbers>div{padding:34px 22px 32px}
+.numbers>div+div{border-left:1.5px solid rgba(255,255,255,.4)}
+.numbers .big{white-space:nowrap;font-family:Unb,Arial;font-weight:700;font-size:40px;line-height:1;color:#fff;letter-spacing:-1px}
+.numbers p{margin-top:10px;font-size:14.8px;color:#eef2ff;font-weight:600}
+/* story */
+.years{margin-top:20px;border-left:2px solid;border-image:linear-gradient(180deg,#22d3ff,#8b5cf6) 1}
+.yr2{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:0 0 18px 0;position:relative}
+.yr2:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:#fff;border:2px solid var(--vi)}
+.yr2.now:before{background:var(--grad);border-color:transparent;box-shadow:0 0 12px rgba(139,92,246,.6)}
+.yr2 b{font-family:Unb,Arial;font-weight:700;font-size:16px;color:var(--vid);padding-left:20px;padding-top:2px}
+.yr2 p{font-size:15.8px}
+.yr2.now p{font-weight:700;color:var(--ink)}
+/* founder */
+.founder h2{font-size:38px;margin-bottom:4px}
+.role{font-family:JBM,monospace;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cy);margin-bottom:16px}
+.founder p{font-size:15.6px}
+.team{border:1px solid var(--iline);border-top:3px solid;border-image:var(--grad) 1;padding:20px;background:rgba(34,28,88,.6);box-shadow:0 0 30px rgba(139,92,246,.25)}
+.team b{display:block;font-family:Unb,Arial;font-weight:600;color:#fff;font-size:15px;margin-bottom:8px}
+.team p{font-size:15px}
+/* multimedia */
+.mm{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.mm a:first-child{grid-column:span 2;grid-row:span 2}
+.mm a:first-child .t{aspect-ratio:auto;height:calc(100% - 26px)}
+.mm a{text-decoration:none;display:block}
+.mm .t{aspect-ratio:3/2;overflow:hidden;background:#fff;border:2px solid transparent;background-image:linear-gradient(#fff,#fff),var(--grad);background-origin:border-box;background-clip:padding-box,border-box;transition:transform .2s,box-shadow .2s}
+.mm a:hover .t{transform:translateY(-3px);box-shadow:0 10px 26px rgba(124,58,237,.3)}
+.mm .t img{width:100%;height:100%;object-fit:cover}
+.mm .t.lg{display:flex;align-items:center;justify-content:center;padding:16px}
+.mm .t.lg img{object-fit:contain}
+.mm a>span{display:block;font-family:JBM,monospace;font-size:11px;letter-spacing:.3px;margin-top:8px;color:var(--mute);line-height:1.45}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:linear-gradient(100deg,#0ab4e6,#7c3aed);box-shadow:0 8px 24px rgba(124,58,237,.3);color:#fff;text-decoration:none;font-family:JBM,monospace;font-weight:500;letter-spacing:.8px;font-size:13.5px;text-transform:uppercase;padding:15px 22px}
+.btn>span{color:#fff;font-size:17px}
+.btn:hover{background:var(--ind2)}
+.footer{border-top:3px solid;border-image:var(--grad) 1;background:var(--ink);color:#9a98b8;display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:JBM,monospace;font-size:11.5px;letter-spacing:.6px;padding:20px 56px}
+.footer img{height:22px;width:auto}
+.ponly{display:none}
+.nw{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.orbit{animation:none !important}.bar i,.st em{animation:none !important}.bat.b .bar i{width:30%}.st .s2{opacity:0}}
+/* tablet */
+@media (max-width:900px){
+ .page{margin:0}
+ .ch{grid-template-columns:1fr;gap:18px;padding:56px 32px}
+ .rail{display:flex;align-items:baseline;gap:14px}
+ .rail .num{font-size:34px}
+ .rail .lab{margin-top:0;border-top:0;padding-top:0;max-width:none}
+ .top{padding-left:32px;padding-right:32px}
+ .hin{padding:0 32px 36px}
+ .hero>img.bg{height:480px}
+ .hero:after{top:250px;height:231px}
+ .numbers{padding:0 32px}
+ .hero h1{font-size:38px}
+ .hrow{grid-template-columns:1fr}
+ .intro,.pt,.founder{grid-template-columns:1fr}
+ .booth2{grid-template-columns:auto 1fr}
+ .bmeet{grid-column:span 2;border-left:0;border-top:1px solid var(--iline)}
+ .usegrid{grid-template-columns:repeat(2,1fr)}
+ .ul{grid-column:span 2}
+ .fgrid{grid-template-columns:1fr}
+ .cham img{min-height:0;height:300px}
+ .footer{padding:18px 32px}
+}
+@media (max-width:640px){
+ body{font-size:15.8px}
+ .ch{padding:46px 20px}
+ .top{flex-direction:column;padding:16px 20px}
+ .where .d{font-size:10.5px;padding:7px 10px}
+ .where .b{font-size:16px;padding:7px 12px}
+ .hero>img.bg{height:280px}
+ .hero:after{display:none}
+ .hin{padding:28px 20px 0;margin-top:0}
+ .glow i{width:70px}
+ .hero h1{font-size:30px;letter-spacing:-.6px}
+ .hero .sub{font-size:16.5px}
+ h2{font-size:23px}
+ .relay{width:auto;margin:0 -20px;border:0;border-top:1px solid var(--iline);background:var(--ind2);backdrop-filter:none}
+ .row{grid-template-columns:40px 1fr;gap:4px 12px}
+ .row p{grid-column:2}
+ .pass{grid-template-columns:1fr}
+ .pgrid{grid-template-columns:1fr 1fr}
+ .pgrid div:last-child{grid-column:1/3}
+ .pstub{border-left:0;border-top:2px dashed #b8bccb}
+ .pstub:before,.pstub:after{display:none}
+ .stats{grid-template-columns:1fr}
+ .stat,.stat+.stat{padding:18px 0;border-left:0}
+ .stat+.stat{border-top:1px solid var(--line)}
+ .track{grid-template-columns:1fr;padding-top:0;padding-left:34px;gap:18px}
+ .track:before{left:9px;right:auto;top:6px;bottom:6px;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--ink) 0 10px,transparent 10px 16px)}
+ .stop:before{top:2px;left:-34px}
+ .ptn,.facts3,.biz,.bento{grid-template-columns:1fr}
+ .sb.big1{grid-row:auto}
+ .sb.big1 .big{font-size:48px}
+ .booth2{grid-template-columns:1fr}
+ .bmeet{grid-column:auto}
+ .steps3{grid-template-columns:1fr;gap:4px}
+ .ar3{padding:0 0 0 10px;transform:rotate(90deg);width:40px}
+ .tline:before{left:8px}
+ .tl2,.tl2.l,.tl2.r{width:100%;left:0;margin-left:0;text-align:left;padding:0 0 14px 34px}
+ .tl2 + .tl2{margin-top:0}
+ .tl2.l .dot,.tl2.r .dot{left:0;right:auto}
+ .usegrid{grid-template-columns:1fr 1fr}
+ .ul{grid-column:span 2}
+ .flist>div{grid-template-columns:1fr}
+ .flist p{grid-column:1;grid-row:auto}
+ .pcell+.pcell{border-left:0;border-top:1.5px solid var(--ink)}
+ .uses{flex-direction:column;width:100%}
+ .uses>span{border-left:0;border-top:1px solid var(--line)}
+ .specs div{grid-template-columns:96px 1fr}
+ .numbers{grid-template-columns:1fr;padding:0 20px}
+ .numbers>div{padding:24px 0}
+ .numbers>div+div{border-left:0;border-top:1.5px solid rgba(255,255,255,.4)}
+ .yr2{grid-template-columns:1fr;gap:2px}
+ .mm{grid-template-columns:repeat(2,1fr)}
+ .porthole{width:270px;height:270px}
+ .btn{display:flex;justify-content:center}
+ .footer{flex-direction:column;text-align:center;padding:18px 20px}
+}
+@media (max-width:380px){
+ .ch{padding:40px 16px}
+ .hin{padding:26px 16px 0}
+ .relay{margin:0 -16px}
+ .hero h1{font-size:27px}
+ h2{font-size:21px}
+ .where .d{display:none}
+ .pgrid{grid-template-columns:1fr}
+ .pgrid div:last-child{grid-column:auto}
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+ <a class="logo" href="https://hello-space.co/" target="_blank" rel="noopener"><img src="images/hello-space-logo-white.png" alt="Hello Space logo"></a>
+ <div class="where">
+  <div class="d">CES 2027<br>Las Vegas<br>January 6 to 9</div>
+  <div class="b"><small>LVCC South Hall 2</small>Booth 35266</div>
+ </div>
+</header>
+
+<section class="hero">
+ <img class="bg" src="images/mag-drive-smart-e-bike.jpg" alt="MAG DRIVE® Smart E-Bike">
+ <div class="hin">
+  <h1>At CES 2027, check out the <span class="nw">e-bike</span> <mark>you never have to plug&nbsp;in.</mark></h1>
+  <div class="glow"><i></i><span class="mono">Pedal into deep space.</span></div>
+  <div class="hrow">
+   <p class="sub">How? On the MAG DRIVE® M1, one battery powers the motor while your pedaling recharges the other. Then they swap, with <b>near-zero drag</b> on your legs.</p>
+   <div class="relay mono" aria-hidden="true">
+   <div class="rt"><span>The relay</span><span>MAG DRIVE®</span></div>
+   <div class="bat a"><span class="nm">Battery A</span><div class="bar"><i></i></div><span class="st"><em class="s1">Powering the motor</em><em class="s2">Recharging as you pedal</em></span></div>
+   <div class="bat b"><span class="nm">Battery B</span><div class="bar"><i></i></div><span class="st"><em class="s1">Powering the motor</em><em class="s2">Recharging as you pedal</em></span></div>
+  </div>
+  </div>
+ </div>
+</section>
+
+<section class="ch">
+ <div class="rail"><div class="num">01</div><div class="lab">Introducing the MAG DRIVE® M1</div></div>
+ <div class="intro">
+  <div>
+   <h2>Most <span class="nw">e-bikes</span> need a wall outlet, <mark>but the M1 charges while you ride.</mark></h2>
+   <p>Most <span class="nw">e-bikes</span> follow the same routine. You plug them into a wall, drain the battery, and plug them back in. Even the few bikes that call themselves "regenerative" only catch a tiny trickle of energy when you brake or coast downhill.</p>
+   <p>Hello Space built the MAG DRIVE® M1 to break that routine. Instead of waiting for you to brake, it keeps recharging its batteries the whole time you ride.</p>
+   <p class="punch">The ride itself becomes the charger.</p>
+  </div>
+  <div class="porthole"><div class="orbit"><i></i></div><div class="ring"><img src="images/mag-drive-e-bike-drive-close-up.jpg" alt="Close-up of the drive on the Smart E-bike with the MAG DRIVE® system"></div><span class="chip mono">Smart <span class="nw">E-bike</span> drive</span></div>
+ </div>
+</section>
+
+<section class="ch dark" id="new">
+ <div class="rail"><div class="num">02</div><div class="lab">What's new at CES 2027</div></div>
+ <div>
+  <h2>Three MAG DRIVE® products, <mark>and you can test ride them.</mark></h2>
+  <p class="lede">Hello Space is back at CES to announce its product lineup, ahead of an Indiegogo campaign in 2027.</p>
+  <div class="rows">
+   <div class="row"><span class="i">01</span><h3>MAG DRIVE® M1</h3><p>The self-charging <span class="nw">e-bike</span>, with two batteries that recharge as you ride.</p></div>
+   <div class="row"><span class="i">02</span><h3>MAG DRIVE® Power Trainer 200 <small>New at CES</small></h3><p>A smart trainer that turns the bike you already own into a source of home power.</p></div>
+   <div class="row"><span class="i">03</span><h3>MAG DRIVE® Power Training Bike 200</h3><p>Watch it generate energy live at the booth.</p></div>
+  </div>
+  <div class="booth2">
+   <div class="bnum"><small class="mono">Booth</small><b>35266</b></div>
+   <div class="binfo">
+    <div class="bwhere">LVCC South Hall 2 · January 6 to 9, 2027</div>
+    <p>You can see prototypes of all three products, try them out and take them for a test ride.</p>
+   </div>
+   <div class="bmeet">
+    <small class="mono">Who you'll meet</small>
+    <div class="pp"><span class="av">RC</span><div><b>Rory Conley</b><em>Sales &amp; GTM Executive</em></div></div>
+    <div class="pp"><span class="av">RT</span><div><b>Robert Vincent Tajora</b><em>Research &amp; Development Engineer</em></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ch">
+ <div class="rail"><div class="num">03</div><div class="lab">Why it matters</div></div>
+ <div>
+  <h2>Wall charging costs riders <mark>time, money and safety.</mark></h2>
+  <div class="bento">
+   <div class="sb big1"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><div class="big">$57.5B</div><p>is the expected size of the global <span class="nw">e-bike</span> market in 2026, says Global Market Insights. Virtually every one of those bikes depends on wall outlets.</p></div>
+   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h5l3 8M10 9l2 8M14 6h3"/></svg></span><div><div class="big">65,000</div><p>is the NYC Council's estimate of <span class="nw">e-bike</span> delivery workers in New York City alone.</p></div></div>
+   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.8 2.5-5 .3 1.6 1 2.5 2 3 0-3 .5-5.5.5-8z"/></svg></span><div><div class="big">421</div><p><span class="nw">lithium-ion</span> battery fires hit New York City in 2026, as of November 13. That's up from 292 in 2025, the FDNY says.</p></div></div>
+  </div>
+  <div class="ex">
+   <p>For couriers whose workday happens on a bike, battery downtime cuts directly into earnings. A standard 400 to 600 Wh battery typically takes 3 to 6 hours to charge, and a spare typically costs $300 to $700 in the U.S.</p>
+   <p>Picture a courier riding the M1 for a full shift instead.</p>
+  </div>
+  <div class="steps3">
+   <div class="st3"><span class="n3">1</span><b>Start of shift</b><span class="tx">One battery powers the motor, and the other recharges as the courier pedals.</span></div>
+   <div class="ar3" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2 12h32M26 4l8 8-8 8"/></svg></div>
+   <div class="st3"><span class="n3">2</span><b><span class="nw">Mid-shift</span></b><span class="tx">After about 2 to 3 hours of pedaling, the second battery is full, and the two swap roles. There's no charging break.</span></div>
+   <div class="ar3" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2 12h32M26 4l8 8-8 8"/></svg></div>
+   <div class="st3"><span class="n3">3</span><b>End of shift</b><span class="tx">No outlet hunting and no heavy spare packs, just reliable power from the first <span class="nw">drop-off</span> to the last.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="ch dark wide">
+ <div class="rail"><div class="num">04</div><div class="lab">What makes it different</div></div>
+ <div>
+  <h2>Charging that doesn't <mark>fight your legs.</mark></h2>
+  <div class="fgrid">
+   <div class="ph hud"><div class="cham"><img src="images/mag-drive-unit-close-up.jpg" alt="Close-up of the drive unit on the Smart E-bike with the MAG DRIVE® system"></div><b class="c1"></b><b class="c2"></b><b class="c3"></b><b class="c4"></b><span class="chip mono">MAG DRIVE® · drive unit</span></div>
+   <div class="flist">
+    <div><span class="i">F.01</span><h3>Charges as you go</h3><p>It harvests energy from your pedaling and coasting. At normal pedaling speed, its power output ranges from 100 to 250 W.</p></div>
+    <div><span class="i">F.02</span><h3>No heavy pedals</h3><p>Standard hub motors create heavy magnetic resistance when they make power. If a normal <span class="nw">e-bike</span> dies, pedaling it feels like riding through wet cement. The M1's patented circuitry makes power with near-zero magnetic resistance, so you don't have to work harder.</p></div>
+    <div><span class="i">F.03</span><h3>Two batteries that take turns</h3><p>On a typical dual-battery <span class="nw">e-bike</span>, two packs just give you a bigger tank that eventually runs empty. On the M1, one pack powers the motor while your pedaling recharges the other.</p></div>
+    <div><span class="i">F.04</span><h3>Smart battery management</h3><p>It keeps watch over charge levels, voltage and thermal load, and it balances both packs on its own. You get hands-off performance and longer battery life.</p></div>
+    <div><span class="i">F.05</span><h3>Power for your home</h3><p>At home, the M1 docks into the companion Power Trainer. Your indoor rides then become usable electricity for storage batteries or household appliances.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ch">
+ <div class="rail"><div class="num">05</div><div class="lab">Who builds with it</div></div>
+ <div>
+  <h2>Developed with a Toyota affiliate, <mark>and made for sharing and delivery too.</mark></h2>
+  <div class="ptn">
+   <div class="ptn1">
+    <div class="k mono">Co-developing since</div>
+    <div class="yr">2021</div>
+    <h3>Toyota Tsusho Nexty Electronics Group</h3>
+    <p>Hello Space has been co-developing the MAG DRIVE® system with this Toyota affiliate. Together, they completed the smart <span class="nw">e-bike</span> prototype. In 2025, that prototype ran trials in India with Toyota Tsusho NEXTY Electronics India.</p>
+   </div>
+   <div class="ptn2">
+    <div class="k mono">Signed MoU</div>
+    <div class="yr">MoU</div>
+    <h3>XERO, an Indian EV maker</h3>
+    <p>XERO (Anantshree Vehicle Pvt. Ltd.) signed an MoU, an early agreement, to co-develop and commercially manufacture smart <span class="nw">e-bikes</span> using the MAG DRIVE® system. Examples include the XERO Bolt and XERO MINK, for bike sharing, delivery EVs and fitness bikes.</p>
+    <p>The goal is to bring manufacturing costs down. Plastic molding moves the bike away from $7,000+ prototypes and toward mass-market pricing.</p>
+   </div>
+  </div>
+  <div class="biz">
+   <div class="bizt">
+    <p>Sharing businesses face another cost on top of external charging. They pay to replace and collect batteries. The MAG DRIVE® system fits most <span class="nw">e-bike</span> <span class="nw">mid-hubs</span>, and it can also connect to <span class="nw">in-wheel</span> motors.</p>
+    <p>Hello Space also offers consultations on joint development. They're open to bike-sharing businesses, manufacturers considering MAG DRIVE® for their vehicles, and local governments and facility managers.</p>
+   </div>
+   <div class="bizm">
+    <small class="mono">Made for</small>
+    <div class="ut"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg><b>Commuting and school</b></div>
+    <div class="ut"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><b>Sharing services</b></div>
+    <div class="ut"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg><b><span class="nw">Last-mile</span> delivery</b></div>
+    <div class="ut"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Security and patrol</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="ch dark">
+ <div class="rail"><div class="num">06</div><div class="lab">Also new at CES</div></div>
+ <div>
+  <h2>Turn the bike you already own <mark>into a power source.</mark></h2>
+  <div class="pt">
+   <div class="ptwrap"><div class="ptback"></div><div class="ptpic"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer attached to a bicycle"></div><span class="badge mono">New at CES</span></div>
+   <div>
+    <p>Power grids are under strain as AI demand grows, and major disasters bring the risk of blackouts. The MAG DRIVE® Power Trainer 200 is a smart trainer that attaches directly to your existing bicycle. As you pedal, an inverter routes the electricity to charge storage batteries and power household appliances. That makes it useful for everything from daily workouts to emergency blackouts.</p>
+    <p>In a one-hour company test, it generated 200 Wh, enough to run routers, laptops or phones. It works day or night, rain or shine, and it pairs with optional batteries and solar panels. It turns indoor workouts into power at half the cost of standalone competitors.</p>
+   </div>
+  </div>
+  <dl class="specs">
+   <div><dt>Price</dt><dd>$1,200</dd></div>
+   <div><dt>AC output</dt><dd>220 W, 660 W max</dd></div>
+   <div><dt>Ports</dt><dd>2 AC outlets + USB-C up to 100 W</dd></div>
+   <div><dt>Weight</dt><dd>20 kg</dd></div>
+  </dl>
+  <p class="forwho"><b>Made for</b> everyday home cyclists, fitness gyms, emergency preparedness and off-grid buyers.</p>
+ </div>
+</section>
+
+<section class="numbers">
+ <div><div class="big">1 + 6</div><p>1 granted patent, with 6 more pending</p></div>
+ <div><div class="big">About $1M</div><p>in total funding to date, across debt, project finance and equity</p></div>
+ <div><div class="big">1 of 100</div><p>startups picked nationwide for JETRO's 2023 Overseas Expansion Program</p></div>
+</section>
+
+<section class="ch">
+ <div class="rail"><div class="num">07</div><div class="lab">Our story</div></div>
+ <div>
+  <h2>From a self-powered bike concept <mark>to CES 2027.</mark></h2>
+  <p>We're a cleantech startup in Kumamoto, Japan.</p>
+  <div class="tline">
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2021</b><p>Our magnet-based self-powered bicycle concept won the DIC Award at Sony Startup Switch.</p></div></div>
+   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2022</b><p>That concept came to CES 2022, where we exhibited in the J-Startup Japan Pavilion. The same year, the JR East Award at the Ecotech Grand Prix recognized our self-powered electric mobility, which doesn't need external recharging.</p></div></div>
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2023 to 2024</b><p>Finalist spots followed at the Global Clean Mobility Award 2023 in India and, as a regional finalist, at the Startup World Cup 2024 in Hawaii.</p></div></div>
+   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2025</b><p>We demonstrated the self-powering bike at Osaka Expo.</p></div></div>
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2026</b><p>All that work led to CES 2026, where we unveiled MAG DRIVE®.</p></div></div>
+   <div class="tl2 r now"><span class="dot"></span><div class="tc"><b>2027</b><p>Now we're back with three products built on it. At CES 2027, you can ride the result.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="ch dark">
+ <div class="rail"><div class="num">08</div><div class="lab">Meet the founder</div></div>
+ <div class="founder">
+  <div class="fname">
+   <h2>Takatoshi Iwashita</h2>
+   <div class="role">CEO, Hello Space</div>
+   <div class="fline"></div>
+  </div>
+  <div class="fbio">
+   <p>Takatoshi Iwashita leads Hello Space, a deep-tech hardware and regenerative energy company in Kumamoto, Japan. His path there started in contemporary art. He worked in event direction and advertising at Kaikai Kiki Co., Ltd., the art production and artist management company founded by contemporary artist Takashi Murakami. During his year at the studio, he helped coordinate high-profile exhibitions, promotional campaigns and creative initiatives.</p>
+   <p>That experience laid the groundwork for his later ventures, which bridge technology, design and global entertainment. Today, Hello Space researches superconducting and new energy technologies, and Tokyo Cross Lab selected it as a participating startup for that work.</p>
+   <p>He holds a bachelor's degree in economics from Keio University and an MBA from Point Park University in Pittsburgh.</p>
+  </div>
+ </div>
+</section>
+
+<section class="ch">
+ <div class="rail"><div class="num">09</div><div class="lab">Multimedia</div></div>
+ <div>
+  <h2>Photos <mark>for press.</mark></h2>
+  <p>Click any image to open the full-size file<span class="ponly"> at visitingfromspace.com/hellospace</span>.</p>
+  <div class="mm">
+   <a href="images/mag-drive-smart-e-bike.jpg" target="_blank"><div class="t"><img src="images/mag-drive-smart-e-bike.jpg" alt="MAG DRIVE® Smart E-Bike"></div><span>MAG DRIVE® <span class="nw">Smart E-Bike</span></span></a>
+   <a href="images/mag-drive-power-trainer.jpg" target="_blank"><div class="t lg" style="padding:6px"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer"></div><span>MAG DRIVE® Power Trainer</span></a>
+   <a href="images/mag-drive-e-bike-prototype.jpg" target="_blank"><div class="t"><img src="images/mag-drive-e-bike-prototype.jpg" alt="Smart E-bike with the MAG DRIVE® system"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system</span></a>
+   <a href="images/mag-drive-e-bike-drive-close-up.jpg" target="_blank"><div class="t"><img src="images/mag-drive-e-bike-drive-close-up.jpg" alt="Smart E-bike with the MAG DRIVE® system, drive close-up"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system, drive close-up</span></a>
+   <a href="images/mag-drive-unit-close-up.jpg" target="_blank"><div class="t"><img src="images/mag-drive-unit-close-up.jpg" alt="Smart E-bike with the MAG DRIVE® system, drive unit close-up"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system, drive unit close-up</span></a>
+   <a href="images/hello-space-logo-dark.png" target="_blank"><div class="t lg"><img src="images/hello-space-logo-dark.png" alt="Hello Space logo"></div><span>Hello Space logo</span></a>
+   <a href="images/hello-space-logo-on-black.jpg" target="_blank"><div class="t"><img src="images/hello-space-logo-on-black.jpg" alt="Hello Space logo on black"></div><span>Hello Space logo on black</span></a>
+  </div>
+  <a class="btn" href="Hello-Space-CES-2027-Press-Fact-Sheet.pdf" download>Download the press fact sheet (PDF) <span>→</span></a>
+ </div>
+</section>
+
+<footer class="footer"><img src="images/hello-space-logo-white.png" alt="Hello Space logo"><span>Hello Space Co., Ltd. · Kumamoto and Tokyo, Japan · Santa Ana, California</span></footer>
+</div>
+</body>
+</html>
