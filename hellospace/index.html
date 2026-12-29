@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Hello Space at CES 2027 · Press Page</title>
-<meta name="description" content="At CES 2027, check out the e-bike you never have to plug in. Hello Space, LVCC, South Hall 2, Booth 35266.">
+<meta name="description" content="At CES 2027, see how 10 to 15 minutes of steady pedaling can brew a cup of coffee. Hello Space, LVCC, South Hall 2, Booth 35266.">
 <style>
 @font-face{font-family:Unb;src:url("fonts/sora-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:Unb;src:url("fonts/sora-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
@@ -17,7 +17,7 @@
 @font-face{font-family:Ins;src:url("fonts/instrument-sans-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:JBM;src:url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:JBM;src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
-:root{--vi:#8b5cf6;--vid:#6d28d9;--grad:linear-gradient(100deg,#22d3ff,#8b5cf6);--paper:#f6f5ff;--white:#fff;--ink:#0e0d1c;--mute:#5a5e6c;--line:#d6d9e0;--ind:#060c22;--ind2:#0e1a40;--iline:#22305e;--itxt:#c5cde8;--cy:#22d3ff;--cyd:#0a7fae}
+:root{--vi:#8b5cf6;--vid:#6d28d9;--grad:linear-gradient(100deg,#22d3ff,#8b5cf6);--paper:#f6f5ff;--white:#fff;--ink:#0e0d1c;--mute:#5a5e6c;--line:#d6d9e0;--ind:#060c22;--ind2:#0e1a40;--iline:#22305e;--itxt:#f0f2ff;--cy:#22d3ff;--cyd:#0a7fae}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{background:#dfe2e8;font-family:Ins,Arial,sans-serif;color:#2b2d3a;font-size:16.5px;line-height:1.62}
@@ -43,7 +43,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .dark.ch{border-top:0}
 .dark h2,.dark h3{color:#fff}
 .dark .rail .num{background:linear-gradient(135deg,#22d3ff,#b18cff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.dark .rail .lab{color:#c4bff0}
+.dark .rail .lab{color:#e4e0fd}
 .lede{font-size:17.5px;max-width:640px}
 .punch{font-family:Unb,Arial;font-weight:500;font-size:17px;color:var(--ink);margin-top:18px !important;letter-spacing:-.2px}
 /* top bar */
@@ -58,19 +58,44 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .hero>img.bg{display:block;width:100%;height:600px;object-fit:cover;object-position:50% 42%}
 .hero{background-image:url("images/planet.svg"),url("images/stars-tile.svg"),radial-gradient(ellipse at 20% 100%,rgba(192,38,211,.14),transparent 50%),radial-gradient(ellipse at 100% 100%,rgba(139,92,246,.28),transparent 55%),radial-gradient(ellipse at 0% 90%,rgba(34,211,255,.2),transparent 45%);background-size:560px 560px,480px 480px,100% 100%,100% 100%,100% 100%;background-repeat:no-repeat,repeat,no-repeat,no-repeat,no-repeat;background-position:calc(100% + 200px) calc(100% + 330px),0 0,0 0,0 0,0 0}
 .hero:after{content:"";position:absolute;left:0;right:0;top:330px;height:271px;background:linear-gradient(180deg,rgba(6,12,34,0) 0%,rgba(6,12,34,.7) 55%,rgba(6,12,34,1) 100%);pointer-events:none}
-.hin{position:relative;z-index:2;width:100%;padding:0 56px 46px;margin-top:-118px}
+.hin{position:relative;z-index:2;width:100%;padding:10px 56px 46px}
+.hero .stage{position:relative;padding:0}
+.hero .stage:before{content:"";position:absolute;left:-60px;top:-60px;width:820px;height:600px;background:radial-gradient(ellipse at 40% 45%,rgba(34,211,255,.28),rgba(139,92,246,.18) 40%,transparent 68%)}
+.split{position:relative;display:grid;grid-template-columns:400px 1fr;min-height:0}
+.htxt{position:relative;z-index:2;padding:26px 8px 22px 56px;align-self:center}
+.hero .htxt h1{font-size:35px;letter-spacing:-.9px}
+.htxt .sub{margin-top:2px;font-size:16px;line-height:1.55}
+.shot{position:relative;display:flex;align-items:flex-start;background:#fff;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)}
+.shot img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:70% 100%}
+.htxt .glow span{white-space:nowrap}
+.seam{position:absolute;left:400px;right:0;top:0;height:100%;width:calc(100% - 400px);z-index:3;filter:drop-shadow(0 0 8px rgba(34,211,255,.9));pointer-events:none}
+.hbar{position:relative;z-index:2;display:flex;gap:14px;align-items:stretch;padding:28px 56px 44px;border-top:1px solid rgba(139,92,246,.35)}
+.hbar .chip2{flex:1}
+.hbar .relay{width:280px;flex:none}
+.studio{position:relative;height:500px}
+.studio:before{content:"";position:absolute;left:-60px;top:-40px;width:820px;height:560px;background:radial-gradient(ellipse at 42% 55%,rgba(34,211,255,.26),rgba(139,92,246,.16) 42%,transparent 68%)}
+.studio img{position:absolute;left:0;top:10px;width:760px;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+.studio .chips{position:absolute;right:56px;top:70px;width:210px;z-index:2;display:flex;flex-direction:column;gap:12px}
+.chip2{background:rgba(10,12,40,.82);border:1px solid rgba(125,211,252,.4);box-shadow:0 10px 30px rgba(0,0,0,.35);border-radius:14px;padding:12px 14px;color:#fff;backdrop-filter:blur(6px)}
+.chip2 b{display:block;white-space:nowrap;font-family:Unb,Sora,sans-serif;font-size:24px;line-height:1.05;background:linear-gradient(90deg,#22d3ff,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip2 span{display:block;margin-top:4px;font-size:12.5px;line-height:1.35;color:#e9edff}
+.hero:after{display:none !important}
+.bat.chg .bar i{animation:chargeUp 6s ease-in-out infinite}
+@keyframes chargeUp{0%{width:12%}85%{width:94%}100%{width:94%}}
+.bat.chg .st em{position:static}
+
 .hero h1{color:#fff;font-size:52px;line-height:1.08;letter-spacing:-1.6px;max-width:820px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero h1 mark{background:none;color:var(--cy);padding:0}
 .glow{display:flex;align-items:center;gap:14px;margin:20px 0 18px}
 .glow i{display:block;width:150px;height:3px;background:var(--grad);box-shadow:0 0 16px 2px rgba(34,211,255,.6),0 0 22px 4px rgba(139,92,246,.4)}
-.glow span{font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:#a9a4dc}
+.glow span{font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:#d4cff7}
 .hrow{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start}
-.hero .sub{font-size:18.5px;color:#dcd9f5;max-width:520px}
+.hero .sub{font-size:18.5px;color:#f3f2ff;max-width:520px}
 .hero .sub b{color:#fff}
 .relay{position:relative;width:300px;background:rgba(8,18,48,.78);box-shadow:0 0 30px rgba(139,92,246,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(34,211,255,.45);padding:16px 18px;color:#fff}
 .relay .rt{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--cy);margin-bottom:12px;display:flex;justify-content:space-between}
 .bat+.bat{margin-top:12px}
-.bat .nm{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#bcb8e6}
+.bat .nm{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#dedaf8}
 .bar{height:12px;border:1px solid rgba(255,255,255,.5);margin:5px 0 4px;position:relative;padding:2px}
 .bar i{display:block;height:100%;background:var(--grad);box-shadow:0 0 12px rgba(34,211,255,.8);width:92%;animation:relayA 12s ease-in-out infinite}
 .bat.b .bar i{animation-delay:-6s}
@@ -97,7 +122,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .row .i{font-family:Unb,Arial;font-weight:700;color:var(--cy);font-size:20px}
 .row h3{font-size:17px}
 .row h3 small{display:inline-block;font-family:JBM,monospace;font-weight:500;font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;color:#fff;background:linear-gradient(100deg,#0ab4e6,#7c3aed);padding:2px 7px;margin-left:8px;vertical-align:3px}
-.row p{font-size:15.5px;color:#d6d3f2}
+.row p{font-size:15.5px;color:#f1f0ff}
 .pass{margin-top:30px;display:grid;grid-template-columns:1fr 230px;background:var(--white);color:var(--ink);box-shadow:0 0 40px rgba(34,211,255,.25),0 0 60px rgba(139,92,246,.25);border-top:5px solid;border-image:var(--grad) 1}
 .pmain{padding:24px 26px}
 .pk{font-family:JBM,monospace;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--cyd);display:flex;justify-content:space-between}
@@ -145,7 +170,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .flist p{grid-column:2;grid-row:1 / span 2;align-self:center}
 .flist .i{font-family:Unb,Arial;font-weight:700;font-size:15px;color:#b18cff}
 .flist h3{font-size:16px;margin-bottom:0}
-.flist p{font-size:14.6px;color:#d6d3f2}
+.flist p{font-size:14.6px;color:#f1f0ff}
 /* partners */
 .pgrid2{display:grid;grid-template-columns:1fr 1.2fr;gap:0;margin-top:24px;border:1.5px solid var(--ink);background:var(--white);box-shadow:8px 8px 0 rgba(139,92,246,.25)}
 .pcell{padding:24px 24px}
@@ -161,7 +186,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 /* partners v2 */
 .ptn{display:grid;grid-template-columns:1fr 1.15fr;gap:18px;margin-top:26px}
 .ptn1,.ptn2{padding:26px 24px;position:relative}
-.ptn1{background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);color:#ddd8ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
+.ptn1{background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);color:#f3f0ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
 .ptn1 h3{color:#fff}
 .ptn2{background:#fff;border:2px solid transparent;background-image:linear-gradient(#fff,#fff),var(--grad);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 14px 40px rgba(124,58,237,.15)}
 .ptn .k{font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--cy)}
@@ -186,23 +211,23 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .bnum b{font-family:Unb,Arial;font-weight:700;font-size:34px;line-height:1.05;letter-spacing:-1px;white-space:nowrap}
 .binfo{padding:22px 24px;display:flex;flex-direction:column;justify-content:center}
 .bwhere{font-family:Unb,Arial;font-weight:700;font-size:18px;color:#fff;margin-bottom:8px}
-.binfo p{font-size:15.3px;color:#d6d3f2}
+.binfo p{font-size:15.3px;color:#f1f0ff}
 .bmeet{grid-column:1 / -1;padding:16px 24px;border-top:1px solid var(--iline);display:flex;flex-wrap:wrap;align-items:center;gap:12px 34px}
 .bmeet small{width:100%}
 .bmeet small{font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;color:#b18cff}
 .pp{display:flex;align-items:center;gap:12px}
 .av{flex:none;width:38px;height:38px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-family:Unb,Arial;font-weight:700;font-size:13px;color:#fff}
 .pp b{display:block;color:#fff;font-size:14.5px;line-height:1.25}
-.pp em{display:block;font-style:normal;font-size:12.8px;color:#b9b5e0;line-height:1.3}
+.pp em{display:block;font-style:normal;font-size:12.8px;color:#dedaf8;line-height:1.3}
 .bento{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-top:26px}
 .sb{background:#fff;padding:22px;box-shadow:0 10px 30px rgba(124,58,237,.10);border:1px solid #e6e1fa;display:flex;gap:16px;align-items:flex-start}
-.sb.big1{grid-row:span 2;flex-direction:column;justify-content:center;background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);border:0;color:#ddd8ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
+.sb.big1{grid-row:span 2;flex-direction:column;justify-content:center;background:linear-gradient(150deg,#081538,#11265e 65%,#3a1f86);border:0;color:#f3f0ff;box-shadow:0 14px 40px rgba(91,33,182,.35)}
 .sic{flex:none;width:44px;height:44px;background:var(--grad);display:flex;align-items:center;justify-content:center}
 .sic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .sb .big{font-family:Unb,Arial;font-weight:700;font-size:40px;line-height:1;letter-spacing:-1.5px;color:var(--vid)}
 .sb.big1 .big{font-size:64px;color:#fff;margin-top:8px}
 .sb p{font-size:14.8px;margin-top:8px;color:var(--mute)}
-.sb.big1 p{font-size:16px;color:#ddd8ff;margin-top:12px}
+.sb.big1 p{font-size:16px;color:#f3f0ff;margin-top:12px}
 .steps3{display:grid;grid-template-columns:1fr 44px 1fr 44px 1fr;gap:8px;margin-top:26px;align-items:start}
 .st3 .n3{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--grad);color:#fff;font-family:Unb,Arial;font-weight:700;font-size:19px;box-shadow:0 6px 18px rgba(124,58,237,.35);margin-bottom:12px}
 .st3 b{display:block;font-family:Unb,Arial;font-weight:700;font-size:15.5px;color:var(--ink);margin-bottom:6px}
@@ -240,7 +265,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .badge{position:absolute;top:-12px;right:4px;z-index:2;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--ink);background:#fff;border:2px solid var(--ink);padding:5px 10px;transform:rotate(3deg);box-shadow:4px 4px 0 var(--cy)}
 .specs{margin-top:18px;border-top:1px solid var(--iline)}
 .specs div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--iline);font-size:15px}
-.specs dt{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:#a9a4dc;padding-top:3px}
+.specs dt{font-family:JBM,monospace;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:#d4cff7;padding-top:3px}
 .specs dd{color:#fff;font-weight:600}
 .forwho{margin-top:16px;font-size:15px}
 .forwho b{color:#fff}
@@ -279,7 +304,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .btn{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:linear-gradient(100deg,#0ab4e6,#7c3aed);box-shadow:0 8px 24px rgba(124,58,237,.3);color:#fff;text-decoration:none;font-family:JBM,monospace;font-weight:500;letter-spacing:.8px;font-size:13.5px;text-transform:uppercase;padding:15px 22px}
 .btn>span{color:#fff;font-size:17px}
 .btn:hover{background:var(--ind2)}
-.footer{border-top:3px solid;border-image:var(--grad) 1;background:var(--ink);color:#9a98b8;display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:JBM,monospace;font-size:11.5px;letter-spacing:.6px;padding:20px 56px}
+.footer{border-top:3px solid;border-image:var(--grad) 1;background:var(--ink);color:#cfcde6;display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:JBM,monospace;font-size:11.5px;letter-spacing:.6px;padding:20px 56px}
 .footer img{height:22px;width:auto}
 .ponly{display:none}
 .nw{white-space:nowrap}
@@ -293,7 +318,15 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .rail .lab{margin-top:0;border-top:0;padding-top:0;max-width:none}
  .top{padding-left:32px;padding-right:32px}
  .hin{padding:0 32px 36px}
- .hero>img.bg{height:480px}
+ .split{grid-template-columns:350px 1fr;min-height:0}
+ .seam{left:350px;width:calc(100% - 350px)}
+ .htxt{padding:22px 6px 20px 32px}
+ .hero .htxt h1{font-size:28px}
+ .htxt .sub{font-size:15px}
+ .hbar{padding:22px 32px 36px;flex-wrap:wrap}
+ .hbar .relay{width:100%}
+ .studio img{width:640px}
+ .studio .chips{right:32px}
  .hero:after{top:250px;height:231px}
  .numbers{padding:0 32px}
  .hero h1{font-size:38px}
@@ -312,7 +345,25 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .top{flex-direction:column;padding:16px 20px}
  .where .d{font-size:10.5px;padding:7px 10px}
  .where .b{font-size:16px;padding:7px 12px}
- .hero>img.bg{height:280px}
+ .hero .stage{padding:0}
+ .split{grid-template-columns:1fr;min-height:0}
+ .shot img{width:100%;margin-left:0;height:100%;object-fit:cover;object-position:40% 50%}
+ .shot{order:-1;height:250px;clip-path:polygon(0 0,100% 0,100% 86%,0 100%)}
+ .seam{display:none}
+ .htxt{padding:22px 20px 10px}
+ .hero .htxt h1{font-size:30px}
+ .hbar{padding:14px 20px 0;gap:8px}
+ .hbar .chip2{flex:1 1 30%;padding:9px 10px}
+ .hbar .chip2 b{font-size:16px}
+ .hbar .chip2 span{font-size:11px}
+ .hbar .relay{margin:12px -20px 0}
+ .studio:before{width:100%;left:0}
+ .studio img{position:relative;top:0;width:100%}
+ .studio .chips{position:relative;right:auto;top:auto;width:auto;margin:-6px 14px 0}
+ .studio .chips{flex-direction:row;padding:0;gap:8px}
+ .chip2{flex:1;padding:9px 10px}
+ .chip2 b{font-size:16px}
+ .chip2 span{font-size:11px}
  .hero:after{display:none}
  .hin{padding:28px 20px 0;margin-top:0}
  .glow i{width:70px}
@@ -365,7 +416,9 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .ch{padding:40px 16px}
  .hin{padding:26px 16px 0}
  .relay{margin:0 -16px}
- .hero h1{font-size:27px}
+ .hero .htxt h1{font-size:27px}
+ .shot{height:220px}
+ .hbar{padding:14px 16px 0}
  h2{font-size:21px}
  .where .d{display:none}
  .pgrid{grid-template-columns:1fr}
@@ -385,49 +438,54 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 </header>
 
 <section class="hero">
- <img class="bg" src="images/mag-drive-smart-e-bike.jpg" alt="MAG DRIVE® Smart E-Bike">
- <div class="hin">
-  <h1>At CES 2027, check out the <span class="nw">e-bike</span> <mark>you never have to plug&nbsp;in.</mark></h1>
-  <div class="glow"><i></i><span class="mono">Pedal into deep space.</span></div>
-  <div class="hrow">
-   <p class="sub">How? On the MAG DRIVE® M1, one battery powers the motor while your pedaling recharges the other. Then they swap, with <b>near-zero drag</b> on your legs.</p>
-   <div class="relay mono" aria-hidden="true">
-   <div class="rt"><span>The relay</span><span>MAG DRIVE®</span></div>
-   <div class="bat a"><span class="nm">Battery A</span><div class="bar"><i></i></div><span class="st"><em class="s1">Powering the motor</em><em class="s2">Recharging as you pedal</em></span></div>
-   <div class="bat b"><span class="nm">Battery B</span><div class="bar"><i></i></div><span class="st"><em class="s1">Powering the motor</em><em class="s2">Recharging as you pedal</em></span></div>
+ <div class="split">
+  <div class="htxt">
+   <h1>Ten to 15 minutes of steady pedaling makes enough power to <mark>brew a cup of coffee.</mark></h1>
+   <div class="glow"><i></i><span class="mono">Pedal into deep space.</span></div>
+   <p class="sub">The MAG DRIVE® Power Trainer 200 turns the bike you already own into a generator, with <b>near-zero drag</b> on your legs. At CES 2027, come watch it brew Nespresso coffee live at our booth.</p>
   </div>
+  <div class="shot"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer 200 with a bicycle mounted on it"></div>
+  <svg class="seam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><line x1="22" y1="0" x2="0" y2="100" stroke="url(#sg)" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
+ </div>
+ <div class="hbar">
+  <div class="chip2"><b>~200 Wh</b><span>of power for every hour of riding</span></div>
+  <div class="chip2"><b>660 W</b><span>peak output during sprints</span></div>
+  <div class="chip2"><b>Near-zero</b><span>drag on your legs</span></div>
+  <div class="relay mono" aria-hidden="true">
+   <div class="rt"><span>Pedal power</span><span>MAG DRIVE®</span></div>
+   <div class="bat a chg"><span class="nm">Battery station</span><div class="bar"><i></i></div><span class="st"><em>Charging as you pedal</em></span></div>
   </div>
  </div>
 </section>
 
 <section class="ch">
- <div class="rail"><div class="num">01</div><div class="lab">Introducing the MAG DRIVE® M1</div></div>
+ <div class="rail"><div class="num">01</div><div class="lab">Introducing the Power Trainer 200</div></div>
  <div class="intro">
   <div>
-   <h2>Most <span class="nw">e-bikes</span> need a wall outlet, <mark>but the M1 charges while you ride.</mark></h2>
-   <p>Most <span class="nw">e-bikes</span> follow the same routine. You plug them into a wall, drain the battery, and plug them back in. Even the few bikes that call themselves "regenerative" only catch a tiny trickle of energy when you brake or coast downhill.</p>
-   <p>Hello Space built the MAG DRIVE® M1 to break that routine. Instead of waiting for you to brake, it keeps recharging its batteries the whole time you ride.</p>
-   <p class="punch">The ride itself becomes the charger.</p>
+   <h2>Most exercise bikes use power, <mark>but this one makes it.</mark></h2>
+   <p>Most people don't think twice about plugging an exercise bike into the wall to burn calories. But they're paying a utility bill to waste energy.</p>
+   <p>The MAG DRIVE® Power Trainer 200 is a smart trainer that attaches directly to the bike you already own. As you pedal, it turns your effort into electricity and stores it in a battery. You can then use that power to run appliances around your home.</p>
+   <p class="punch">Your workout becomes your power supply.</p>
   </div>
-  <div class="porthole"><div class="orbit"><i></i></div><div class="ring"><img src="images/mag-drive-e-bike-drive-close-up.jpg" alt="Close-up of the drive on the Smart E-bike with the MAG DRIVE® system"></div><span class="chip mono">Smart <span class="nw">E-bike</span> drive</span></div>
+  <div class="porthole"><div class="orbit"><i></i></div><div class="ring"><img src="images/mag-drive-power-trainer-unit.jpg" alt="Close-up of the MAG DRIVE® Power Trainer 200"></div><span class="chip mono">Power Trainer 200</span></div>
  </div>
 </section>
 
 <section class="ch dark" id="new">
  <div class="rail"><div class="num">02</div><div class="lab">What's new at CES 2027</div></div>
  <div>
-  <h2>Three MAG DRIVE® products, <mark>and you can test ride them.</mark></h2>
-  <p class="lede">Hello Space is back at CES to announce its product lineup, ahead of an Indiegogo campaign in 2027.</p>
+  <h2>Two new MAG DRIVE® products, <mark>and you can test ride them.</mark></h2>
+  <p class="lede">Hello Space is back at CES for a second year in a row, after debuting its MAG DRIVE® technology at CES 2026.</p>
   <div class="rows">
-   <div class="row"><span class="i">01</span><h3>MAG DRIVE® M1</h3><p>The self-charging <span class="nw">e-bike</span>, with two batteries that recharge as you ride.</p></div>
-   <div class="row"><span class="i">02</span><h3>MAG DRIVE® Power Trainer 200 <small>New at CES</small></h3><p>A smart trainer that turns the bike you already own into a source of home power.</p></div>
-   <div class="row"><span class="i">03</span><h3>MAG DRIVE® Power Training Bike 200</h3><p>Watch it generate energy live at the booth.</p></div>
+   <div class="row"><span class="i">01</span><h3>MAG DRIVE® Power Trainer 200 <small>New at CES</small></h3><p>A smart trainer that turns the bike you already own into a home generator. It launches on Kickstarter in February 2027.</p></div>
+   <div class="row"><span class="i">02</span><h3>MAG DRIVE <span class="nw">Smart E-bike</span> S1 <small>New at CES</small></h3><p>A <span class="nw">self-charging</span> <span class="nw">e-bike</span> for <span class="nw">bike-share</span> companies. Riders recharge it as they pedal, so it stays on the street without being picked up or plugged in.</p></div>
+   <div class="row"><span class="i">03</span><h3>Live coffee demo</h3><p>Watch the Power Training Bike generate the energy to brew Nespresso coffee on site.</p></div>
   </div>
   <div class="booth2">
    <div class="bnum"><small class="mono">LVCC, South Hall 2</small><b>Booth 35266</b></div>
    <div class="binfo">
     <div class="bwhere">January 6 to 9, 2027</div>
-    <p>You can see prototypes of all three products, try them out and take them for a test ride.</p>
+    <p>You can see prototypes of the Power Trainer 200 and the <span class="nw">Smart E-bike</span> S1, try them out and take them for a test ride.</p>
    </div>
    <div class="bmeet">
     <small class="mono">Who you'll meet</small>
@@ -441,22 +499,14 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 <section class="ch">
  <div class="rail"><div class="num">03</div><div class="lab">Why it matters</div></div>
  <div>
-  <h2>Wall charging costs riders <mark>time, money and safety.</mark></h2>
+  <h2>Outages are rising, and the backup batteries you rely on <mark>will eventually need a way to recharge.</mark></h2>
   <div class="bento">
-   <div class="sb big1"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span><div class="big">$57.5B</div><p>is the expected size of the global <span class="nw">e-bike</span> market in 2026, says Global Market Insights. Virtually every one of those bikes depends on wall outlets.</p></div>
-   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3.5"/><circle cx="18" cy="17" r="3.5"/><path d="M6 17l4-8h5l3 8M10 9l2 8M14 6h3"/></svg></span><div><div class="big">65,000</div><p>is the NYC Council's estimate of <span class="nw">e-bike</span> delivery workers in New York City alone.</p></div></div>
-   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-3.8 2.5-5 .3 1.6 1 2.5 2 3 0-3 .5-5.5.5-8z"/></svg></span><div><div class="big">421</div><p><span class="nw">lithium-ion</span> battery fires hit New York City in 2026, as of November 13. That's up from 292 in 2025, the FDNY says.</p></div></div>
+   <div class="sb big1"><span class="sic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><div class="big">$67B+</div><p>is what major power outages cost U.S. homes and businesses each year, on average, from 2018 to 2024, says Oak Ridge National Laboratory.</p></div>
+   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><path d="M6 15a5 5 0 1 1 1.5-9.8A6 6 0 0 1 18 8a4 4 0 0 1 0 8"/><path d="M12 13l-2 4h3l-2 4"/></svg></span><div><div class="big">2x</div><p>Weather-related major outages have roughly doubled over the past decade, says Climate Central.</p></div></div>
+   <div class="sb"><span class="sic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 11v2M7 10v4M11 10v4"/></svg></span><div><div class="big">$4.2B</div><p>was spent worldwide on portable power stations in 2025, and nearly half of it was for emergency power, says Grand View Research.</p></div></div>
   </div>
   <div class="ex">
-   <p>For couriers whose workday happens on a bike, battery downtime cuts directly into earnings. A standard 400 to 600 Wh battery typically takes 3 to 6 hours to charge, and a spare typically costs $300 to $700 in the U.S.</p>
-   <p>Picture a courier riding the M1 for a full shift instead.</p>
-  </div>
-  <div class="steps3">
-   <div class="st3"><span class="n3">1</span><b>Start of shift</b><span class="tx">One battery powers the motor, and the other recharges as the courier pedals.</span></div>
-   <div class="ar3" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2 12h32M26 4l8 8-8 8"/></svg></div>
-   <div class="st3"><span class="n3">2</span><b><span class="nw">Mid-shift</span></b><span class="tx">After about 2 to 3 hours of pedaling, the second battery is full, and the two swap roles. There's no charging break.</span></div>
-   <div class="ar3" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M2 12h32M26 4l8 8-8 8"/></svg></div>
-   <div class="st3"><span class="n3">3</span><b>End of shift</b><span class="tx">No outlet hunting and no heavy spare packs, just reliable power from the first <span class="nw">drop-off</span> to the last.</span></div>
+   <p>Electricity-draining indoor trainers pull power from the wall, and typical <span class="nw">self-generating</span> trainers produce very little. The Power Trainer 200 solves that charging gap by turning any bike into a clean, <span class="nw">fuel-free</span> generator.</p>
   </div>
  </div>
 </section>
@@ -466,20 +516,48 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  <div>
   <h2>Charging that doesn't <mark>fight your legs.</mark></h2>
   <div class="fgrid">
-   <div class="ph hud"><div class="cham"><img src="images/mag-drive-unit-close-up.jpg" alt="Close-up of the drive unit on the Smart E-bike with the MAG DRIVE® system"></div><b class="c1"></b><b class="c2"></b><b class="c3"></b><b class="c4"></b><span class="chip mono">MAG DRIVE® · drive unit</span></div>
+   <div class="ph hud"><div class="cham"><img src="images/mag-drive-unit-close-up.jpg" alt="Close-up of a MAG DRIVE® drive unit"></div><b class="c1"></b><b class="c2"></b><b class="c3"></b><b class="c4"></b><span class="chip mono">MAG DRIVE® · drive unit</span></div>
    <div class="flist">
-    <div><span class="i">F.01</span><h3>Charges as you go</h3><p>It harvests energy from your pedaling and coasting. At normal pedaling speed, its power output ranges from 100 to 250 W.</p></div>
-    <div><span class="i">F.02</span><h3>No heavy pedals</h3><p>Standard hub motors create heavy magnetic resistance when they make power. If a normal <span class="nw">e-bike</span> dies, pedaling it feels like riding through wet cement. The M1's patented circuitry makes power with near-zero magnetic resistance, so you don't have to work harder.</p></div>
-    <div><span class="i">F.03</span><h3>Two batteries that take turns</h3><p>On a typical dual-battery <span class="nw">e-bike</span>, two packs just give you a bigger tank that eventually runs empty. On the M1, one pack powers the motor while your pedaling recharges the other.</p></div>
-    <div><span class="i">F.04</span><h3>Smart battery management</h3><p>It keeps watch over charge levels, voltage and thermal load, and it balances both packs on its own. You get hands-off performance and longer battery life.</p></div>
-    <div><span class="i">F.05</span><h3>Power for your home</h3><p>At home, the M1 docks into the companion Power Trainer. Your indoor rides then become usable electricity for storage batteries or household appliances.</p></div>
+    <div><span class="i">F.01</span><h3>Steady power, big peaks</h3><p>It turns every steady hour of riding into roughly 200 <span class="nw">watt-hours</span> of usable electricity, and it peaks up to 660 W during sprints.</p></div>
+    <div><span class="i">F.02</span><h3>Works with almost any bike</h3><p>You mount the bike you already own in minutes. There's no stationary frame to buy, which saves space and money compared to a standalone exercise bike.</p></div>
+    <div><span class="i">F.03</span><h3>Backup power built in</h3><p>It connects directly to portable power stations and battery storage, so a normal workout keeps <span class="nw">Wi-Fi</span> routers, lights, phones and laptops running during storms and outages.</p></div>
+    <div><span class="i">F.04</span><h3>No heavy pedals</h3><p>Its patented MAG DRIVE® design removes the heavy drag typical of regenerative bikes. You get a smooth, natural pedal stroke while it keeps generating power.</p></div>
+    <div><span class="i">F.05</span><h3>Cleaner workouts</h3><p>Instead of pulling power from the wall, it helps lower your everyday grid draw and carbon footprint every time you exercise.</p></div>
    </div>
   </div>
+  <dl class="specs">
+   <div><dt>Price</dt><dd>$1,200</dd></div>
+   <div><dt>Launch</dt><dd>Kickstarter, February 2027</dd></div>
+   <div><dt>AC output</dt><dd>220 W, 660 W max</dd></div>
+   <div><dt>Ports</dt><dd>2 AC outlets + <span class="nw">USB-C</span> up to 100 W</dd></div>
+   <div><dt>Weight</dt><dd>20 kg</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section class="ch dark">
+ <div class="rail"><div class="num">05</div><div class="lab">Also new at CES</div></div>
+ <div>
+  <h2>Shared <span class="nw">e-bikes</span> that stay on the road, <mark>with no vans to collect dead ones.</mark></h2>
+  <div class="pt">
+   <div class="ptwrap"><div class="ptback"></div><div class="ptpic"><img src="images/mag-drive-smart-e-bike.jpg" alt="MAG DRIVE® Smart E-Bike"></div><span class="badge mono">New at CES</span></div>
+   <div>
+    <p>The MAG DRIVE <span class="nw">Smart E-bike</span> S1 is a <span class="nw">self-charging</span> <span class="nw">e-bike</span> for <span class="nw">bike-share</span> companies. It carries two batteries. While one battery powers the ride, normal pedaling recharges the other battery to full in 2 to 3 hours. Then the two switch places mid-ride, so nobody has to swap batteries or plug the bike into a wall.</p>
+    <p>That matters to the companies that run these bikes. Because the bikes recharge themselves, they don't have to send out vans to collect and recharge dead ones. Each S1 also comes with GPS tracking, smart sensors, an automatic smart lock and <span class="nw">carbon-offset</span> tracking, so they can follow every bike in real time.</p>
+   </div>
+  </div>
+  <dl class="specs">
+   <div><dt>Batteries</dt><dd>2 × 36V 11.6Ah, about 835 Wh total</dd></div>
+   <div><dt>Range</dt><dd>Up to 55 miles (80 km) of baseline range, virtually unlimited with recharging</dd></div>
+   <div><dt>Riding</dt><dd>3 assist levels + throttle, <span class="nw">7-speed</span> Shimano</dd></div>
+   <div><dt>Speed modes</dt><dd>6 km/h sidewalk, 20 km/h roadway</dd></div>
+   <div><dt>Availability</dt><dd>Pre-orders open for <span class="nw">bike-share</span> companies</dd></div>
+  </dl>
  </div>
 </section>
 
 <section class="ch">
- <div class="rail"><div class="num">05</div><div class="lab">Who builds with it</div></div>
+ <div class="rail"><div class="num">06</div><div class="lab">Who builds with it</div></div>
  <div>
   <h2>Developed with a Toyota affiliate, <mark>and made for sharing and delivery too.</mark></h2>
   <div class="ptn">
@@ -512,31 +590,10 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  </div>
 </section>
 
-<section class="ch dark">
- <div class="rail"><div class="num">06</div><div class="lab">Also new at CES</div></div>
- <div>
-  <h2>Turn the bike you already own <mark>into a power source.</mark></h2>
-  <div class="pt">
-   <div class="ptwrap"><div class="ptback"></div><div class="ptpic"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer attached to a bicycle"></div><span class="badge mono">New at CES</span></div>
-   <div>
-    <p>Power grids are under strain as AI demand grows, and major disasters bring the risk of blackouts. The MAG DRIVE® Power Trainer 200 is a smart trainer that attaches directly to your existing bicycle. As you pedal, an inverter routes the electricity to charge storage batteries and power household appliances. That makes it useful for everything from daily workouts to emergency blackouts.</p>
-    <p>In a one-hour company test, it generated 200 Wh, enough to run routers, laptops or phones. It works day or night, rain or shine, and it pairs with optional batteries and solar panels. It turns indoor workouts into power at half the cost of standalone competitors.</p>
-   </div>
-  </div>
-  <dl class="specs">
-   <div><dt>Price</dt><dd>$1,200</dd></div>
-   <div><dt>AC output</dt><dd>220 W, 660 W max</dd></div>
-   <div><dt>Ports</dt><dd>2 AC outlets + USB-C up to 100 W</dd></div>
-   <div><dt>Weight</dt><dd>20 kg</dd></div>
-  </dl>
-  <p class="forwho"><b>Made for</b> everyday home cyclists, fitness gyms, emergency preparedness and off-grid buyers.</p>
- </div>
-</section>
-
 <section class="numbers">
  <div><div class="big">1 + 6</div><p>1 granted patent, with 6 more pending</p></div>
- <div><div class="big">About $1M</div><p>in total funding to date, across debt, project finance and equity</p></div>
- <div><div class="big">1 of 100</div><p>startups picked nationwide for JETRO's 2023 Overseas Expansion Program</p></div>
+ <div><div class="big">~7x</div><p>the power output of competing <span class="nw">self-powered</span> systems, Hello Space says</p></div>
+ <div><div class="big">3rd CES</div><p>after exhibiting at CES 2022 and CES 2026</p></div>
 </section>
 
 <section class="ch">
@@ -545,12 +602,13 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
   <h2>From a self-powered bike concept <mark>to CES 2027.</mark></h2>
   <p>We're a cleantech startup in Kumamoto, Japan.</p>
   <div class="tline">
-   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2021</b><p>Our magnet-based self-powered bicycle concept won the DIC Award at Sony Startup Switch.</p></div></div>
-   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2022</b><p>That concept came to CES 2022, where we exhibited in the J-Startup Japan Pavilion. The same year, the JR East Award at the Ecotech Grand Prix recognized our self-powered electric mobility, which doesn't need external recharging.</p></div></div>
-   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2023 to 2024</b><p>Finalist spots followed at the Global Clean Mobility Award 2023 in India and, as a regional finalist, at the Startup World Cup 2024 in Hawaii.</p></div></div>
-   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2025</b><p>We demonstrated the self-powering bike at Osaka Expo.</p></div></div>
-   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2026</b><p>All that work led to CES 2026, where we unveiled MAG DRIVE®.</p></div></div>
-   <div class="tl2 r now"><span class="dot"></span><div class="tc"><b>2027</b><p>Now we're back with three products built on it. At CES 2027, you can ride the result.</p></div></div>
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2020</b><p>Kumamoto's <span class="nw">Next-Generation</span> Venture Creation Support Consortium Project selected us.</p></div></div>
+   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2021</b><p>Our <span class="nw">magnet-based</span> self-powered bicycle concept won the DIC Award at Sony Startup Switch.</p></div></div>
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2022</b><p>That concept came to CES 2022, where we exhibited in the <span class="nw">J-Startup</span> Japan Pavilion. The same year, we won the JR East Award at the Ecotech Grand Prix.</p></div></div>
+   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2023 to 2024</b><p>Finalist spots followed at the Global Clean Mobility Award 2023 in India and, as a regional finalist, at the Startup World Cup 2024 in Hawaii.</p></div></div>
+   <div class="tl2 l"><span class="dot"></span><div class="tc"><b>2025</b><p>We demonstrated the <span class="nw">self-powering</span> bike at the <span class="nw">Osaka-Kansai</span> Expo.</p></div></div>
+   <div class="tl2 r"><span class="dot"></span><div class="tc"><b>2026</b><p>We unveiled MAG DRIVE® at CES 2026. We also won the Mitsui Sumitomo Insurance Award at THE POINT.KUMAMOTO 2026, opened a permanent exhibit at JR East's Global Benefit Showroom, and was selected for the Tokyo Metropolitan Government's Tokyo Cross Lab.</p></div></div>
+   <div class="tl2 l now"><span class="dot"></span><div class="tc"><b>2027</b><p>Now we're back with two new products built on MAG DRIVE®. At CES 2027, you can ride them.</p></div></div>
   </div>
  </div>
 </section>
@@ -564,8 +622,8 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
    <div class="fline"></div>
   </div>
   <div class="fbio">
-   <p>Takatoshi Iwashita leads Hello Space, a deep-tech hardware and regenerative energy company in Kumamoto, Japan. His path there started in contemporary art. He worked in event direction and advertising at Kaikai Kiki Co., Ltd., the art production and artist management company founded by contemporary artist Takashi Murakami. During his year at the studio, he helped coordinate high-profile exhibitions, promotional campaigns and creative initiatives.</p>
-   <p>That experience laid the groundwork for his later ventures, which bridge technology, design and global entertainment. Today, Hello Space researches superconducting and new energy technologies, and Tokyo Cross Lab selected it as a participating startup for that work.</p>
+   <p>Takatoshi Iwashita leads Hello Space, a <span class="nw">deep-tech</span> hardware and regenerative energy company in Kumamoto, Japan. His path there started in contemporary art. He worked in event direction and advertising at Kaikai Kiki Co., Ltd., the art production and artist management company founded by contemporary artist Takashi Murakami. During his year at the studio, he helped coordinate <span class="nw">high-profile</span> exhibitions, promotional campaigns and creative initiatives.</p>
+   <p>That experience laid the groundwork for his later ventures, which bridge technology, design and global entertainment. Today, Hello Space researches superconducting and new energy technologies.</p>
    <p>He holds a bachelor's degree in economics from Keio University and an MBA from Point Park University in Pittsburgh.</p>
   </div>
  </div>
@@ -577,8 +635,8 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
   <h2>Photos <mark>for press.</mark></h2>
   <p>Click any image to open the full-size file<span class="ponly"> at visitingfromspace.com/hellospace</span>.</p>
   <div class="mm">
+   <a href="images/mag-drive-power-trainer.jpg" target="_blank"><div class="t lg" style="padding:6px"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer 200"></div><span>MAG DRIVE® Power Trainer 200</span></a>
    <a href="images/mag-drive-smart-e-bike.jpg" target="_blank"><div class="t"><img src="images/mag-drive-smart-e-bike.jpg" alt="MAG DRIVE® Smart E-Bike"></div><span>MAG DRIVE® <span class="nw">Smart E-Bike</span></span></a>
-   <a href="images/mag-drive-power-trainer.jpg" target="_blank"><div class="t lg" style="padding:6px"><img src="images/mag-drive-power-trainer.jpg" alt="MAG DRIVE® Power Trainer"></div><span>MAG DRIVE® Power Trainer</span></a>
    <a href="images/mag-drive-e-bike-prototype.jpg" target="_blank"><div class="t"><img src="images/mag-drive-e-bike-prototype.jpg" alt="Smart E-bike with the MAG DRIVE® system"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system</span></a>
    <a href="images/mag-drive-e-bike-drive-close-up.jpg" target="_blank"><div class="t"><img src="images/mag-drive-e-bike-drive-close-up.jpg" alt="Smart E-bike with the MAG DRIVE® system, drive close-up"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system, drive close-up</span></a>
    <a href="images/mag-drive-unit-close-up.jpg" target="_blank"><div class="t"><img src="images/mag-drive-unit-close-up.jpg" alt="Smart E-bike with the MAG DRIVE® system, drive unit close-up"></div><span><span class="nw">Smart E-bike</span> with the MAG DRIVE® system, drive unit close-up</span></a>
