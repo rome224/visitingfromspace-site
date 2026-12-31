@@ -73,10 +73,6 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .hbar{position:relative;z-index:2;display:flex;gap:14px;align-items:stretch;padding:28px 56px 44px;border-top:1px solid rgba(139,92,246,.35)}
 .hbar .chip2{flex:1}
 .hbar .relay{width:280px;flex:none}
-.studio{position:relative;height:500px}
-.studio:before{content:"";position:absolute;left:-60px;top:-40px;width:820px;height:560px;background:radial-gradient(ellipse at 42% 55%,rgba(34,211,255,.26),rgba(139,92,246,.16) 42%,transparent 68%)}
-.studio img{position:absolute;left:0;top:10px;width:760px;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
-.studio .chips{position:absolute;right:56px;top:70px;width:210px;z-index:2;display:flex;flex-direction:column;gap:12px}
 .chip2{background:rgba(10,12,40,.82);border:1px solid rgba(125,211,252,.4);box-shadow:0 10px 30px rgba(0,0,0,.35);border-radius:14px;padding:12px 14px;color:#fff;backdrop-filter:blur(6px)}
 .chip2 b{display:block;white-space:nowrap;font-family:Unb,Sora,sans-serif;font-size:24px;line-height:1.05;background:linear-gradient(90deg,#22d3ff,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent}
 .chip2>span{display:block;margin-top:4px;font-size:12.5px;line-height:1.35;color:#e9edff}
@@ -90,7 +86,16 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .glow{display:flex;align-items:center;gap:14px;margin:20px 0 18px}
 .glow i{display:block;width:150px;height:3px;background:var(--grad);box-shadow:0 0 16px 2px rgba(34,211,255,.6),0 0 22px 4px rgba(139,92,246,.4)}
 .glow span{font-size:11.5px;letter-spacing:1.8px;text-transform:uppercase;color:#d4cff7}
-.hrow{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start}
+.hgrid{position:relative;display:grid;grid-template-columns:1fr 220px;align-items:center;gap:20px;padding:34px 56px 0 30px}
+.hpic{position:relative}
+.hpic:before{content:"";position:absolute;left:4%;right:0;top:2%;bottom:6%;border-radius:50%;background:radial-gradient(ellipse at 50% 55%,rgba(91,116,214,.75) 0%,rgba(46,63,158,.45) 38%,rgba(139,92,246,.18) 60%,transparent 74%)}
+.hpic:after{content:"";position:absolute;left:12%;right:6%;bottom:1%;height:12%;border-radius:50%;background:radial-gradient(ellipse,rgba(34,211,255,.55),transparent 70%);filter:blur(8px)}
+.hpic img{position:relative;z-index:1;display:block;width:100%;height:auto;filter:drop-shadow(0 0 1px rgba(210,225,255,.95)) drop-shadow(0 0 22px rgba(120,170,255,.4))}
+.hchips{position:relative;z-index:2;display:flex;flex-direction:column;gap:14px}
+.hchips .chip2{padding:16px 16px}
+.hchips .chip2 b{font-size:28px}
+.hin{position:relative;z-index:2;width:100%;padding:26px 56px 46px}
+.hrow{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start;margin-top:20px}
 .hero .sub{font-size:18.5px;color:#f3f2ff;max-width:520px}
 .hero .sub b{color:#fff}
 .relay{position:relative;width:300px;background:rgba(8,18,48,.78);box-shadow:0 0 30px rgba(139,92,246,.35);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(34,211,255,.45);padding:16px 18px;color:#fff}
@@ -111,7 +116,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 /* intro */
 .intro{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;align-items:start}
 .porthole{position:relative;width:310px;height:310px;margin:10px auto 0}
-.ring.studio img{box-sizing:border-box;display:block;object-fit:contain;padding:22px;background:radial-gradient(circle at 50% 45%,#ffffff 0%,#eef0ff 60%,#dcdcfb 100%)}
+.ring.pts img{box-sizing:border-box;display:block;object-fit:contain;padding:22px;background:radial-gradient(circle at 50% 45%,#ffffff 0%,#eef0ff 60%,#dcdcfb 100%)}
 .hiw{margin:22px 0 0;position:relative;z-index:1}
 .hiw img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(125,211,252,.35);box-shadow:0 16px 40px rgba(0,0,0,.4)}
 .hiw figcaption{margin-top:8px;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:#d4cff7}
@@ -122,8 +127,8 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 .gym{margin-top:14px;font-size:16px;line-height:1.6}
 .ring{position:absolute;inset:22px;border-radius:50%;padding:6px;background:conic-gradient(from 200deg,#22d3ff,#8b5cf6,#22d3ff);box-shadow:0 0 40px rgba(139,92,246,.45)}
 .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--paper)}
-.porthole .ring.studio{height:calc(100% - 44px)}
-.porthole .ring.studio img{height:100%;min-height:0}
+.porthole .ring.pts{height:calc(100% - 44px)}
+.porthole .ring.pts img{height:100%;min-height:0}
 .orbit{position:absolute;inset:0;border:1.5px dashed rgba(124,58,237,.45);border-radius:50%;animation:spin 26s linear infinite}
 .orbit i{position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--grad);box-shadow:0 0 14px rgba(34,211,255,.9)}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -329,7 +334,9 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .rail .num{font-size:34px}
  .rail .lab{margin-top:0;border-top:0;padding-top:0;max-width:none}
  .top{padding-left:32px;padding-right:32px}
- .hin{padding:0 32px 36px}
+ .hin{padding:22px 32px 36px}
+ .hgrid{grid-template-columns:1fr 190px;padding:28px 32px 0 16px}
+ .hchips .chip2 b{font-size:22px}
  .split{grid-template-columns:350px 1fr;min-height:0}
  .seam{left:350px;width:calc(100% - 350px)}
  .htxt{padding:22px 6px 20px 32px}
@@ -337,8 +344,6 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .htxt .sub{font-size:15px}
  .hbar{padding:22px 32px 36px;flex-wrap:wrap}
  .hbar .relay{width:100%}
- .studio img{width:640px}
- .studio .chips{right:32px}
  .hero:after{top:250px;height:231px}
  .numbers{padding:0 32px}
  .hero h1{font-size:38px}
@@ -369,15 +374,16 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
  .hbar .chip2 b{font-size:16px}
  .hbar .chip2>span{font-size:11px}
  .hbar .relay{margin:12px -20px 0}
- .studio:before{width:100%;left:0}
- .studio img{position:relative;top:0;width:100%}
- .studio .chips{position:relative;right:auto;top:auto;width:auto;margin:-6px 14px 0}
- .studio .chips{flex-direction:row;padding:0;gap:8px}
  .chip2{flex:1;padding:9px 10px}
  .chip2 b{font-size:16px}
  .chip2>span{font-size:11px}
  .hero:after{display:none}
- .hin{padding:28px 20px 0;margin-top:0}
+ .hin{padding:24px 20px 0;margin-top:0}
+ .hgrid{grid-template-columns:1fr;padding:18px 12px 0;gap:12px}
+ .hchips{flex-direction:row;gap:8px;padding:0 8px}
+ .hchips .chip2{flex:1;padding:9px 10px}
+ .hchips .chip2 b{font-size:16px}
+ .hchips .chip2>span{font-size:11px}
  .glow i{width:70px}
  .hero h1{font-size:30px;letter-spacing:-.6px}
  .hero .sub{font-size:16.5px}
@@ -451,21 +457,22 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
 </header>
 
 <section class="hero">
- <div class="split">
-  <div class="htxt">
-   <h1>One hour of riding makes enough power to <mark>run your Wi-Fi for a full day.</mark></h1>
-   <p class="sub">The MAG DRIVE® Power Trainer turns the bike you already own into a generator, with <b>near-zero drag</b> on your legs. At CES 2027, come watch it brew Nespresso coffee live at our booth.</p>
+ <div class="hgrid">
+  <div class="hpic"><img src="images/mag-drive-power-trainer-ecoflow.webp" alt="MAG DRIVE® Power Trainer with a bicycle mounted on it, connected to an EcoFlow portable power station"></div>
+  <div class="hchips">
+   <div class="chip2"><b>200 Wh</b><span>of power from one <span class="nw">1-hour</span> workout</span></div>
+   <div class="chip2"><b>24 hours</b><span>of home <span class="nw">Wi-Fi</span> from that one hour</span></div>
+   <div class="chip2"><b>10+ phones</b><span>fully charged from that one hour</span></div>
   </div>
-  <div class="shot"><img src="images/mag-drive-power-trainer-ecoflow.webp" alt="MAG DRIVE® Power Trainer with a bicycle mounted on it, connected to an EcoFlow portable power station"></div>
-  <svg class="seam" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><line x1="22" y1="0" x2="0" y2="100" stroke="url(#sg)" stroke-width="4" vector-effect="non-scaling-stroke"/></svg>
  </div>
- <div class="hbar">
-  <div class="chip2"><b>200 Wh</b><span>of power from one <span class="nw">1-hour</span> workout</span></div>
-  <div class="chip2"><b>24 hours</b><span>of home <span class="nw">Wi-Fi</span> from that one hour</span></div>
-  <div class="chip2"><b>10+ phones</b><span>fully charged from that one hour</span></div>
-  <div class="relay mono" aria-hidden="true">
-   <div class="rt"><span>Pedal power</span><span>MAG DRIVE®</span></div>
-   <div class="bat a chg"><span class="nm">Battery station</span><div class="bar"><i></i></div><span class="st"><em>Charging as you pedal</em></span></div>
+ <div class="hin">
+  <h1>One hour of riding makes enough power to <mark>run your Wi-Fi for a full day.</mark></h1>
+  <div class="hrow">
+   <p class="sub">The MAG DRIVE® Power Trainer turns the bike you already own into a generator, with <b>near-zero drag</b> on your legs. At CES 2027, come watch it brew Nespresso coffee live at our booth.</p>
+   <div class="relay mono" aria-hidden="true">
+    <div class="rt"><span>Pedal power</span><span>MAG DRIVE®</span></div>
+    <div class="bat a chg"><span class="nm">Battery station</span><div class="bar"><i></i></div><span class="st"><em>Charging as you pedal</em></span></div>
+   </div>
   </div>
  </div>
 </section>
@@ -479,7 +486,7 @@ mark{background:linear-gradient(transparent 58%,rgba(34,211,255,.6) 58%,rgba(139
    <p>The MAG DRIVE® Power Trainer is a smart trainer that attaches directly to the bike you already own. As you pedal, it turns your effort into electricity and stores it in a battery. You can then use that power to run appliances around your home.</p>
    <p class="punch">Your workout becomes your power supply.</p>
   </div>
-  <div class="porthole"><div class="orbit"><i></i></div><div class="ring studio"><img src="images/mag-drive-power-trainer-studio.webp" alt="The MAG DRIVE® Power Trainer and its inverter box"></div><span class="chip mono">Power Trainer</span></div>
+  <div class="porthole"><div class="orbit"><i></i></div><div class="ring pts"><img src="images/mag-drive-power-trainer-studio.webp" alt="The MAG DRIVE® Power Trainer and its inverter box"></div><span class="chip mono">Power Trainer</span></div>
  </div>
 </section>
 
